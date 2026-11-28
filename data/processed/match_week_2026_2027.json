@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-11-28T19:57:49.864384",
+  "generated_at": "2026-11-28T21:45:47.479355",
   "week": 13,
   "matches": [
     {
@@ -54,8 +54,8 @@
       "date": "28 Kas",
       "home_team": "SAMSUNSPOR A.Ş.",
       "away_team": "GENÇLERBİRLİĞİ",
-      "is_played": false,
-      "actual_score": null,
+      "is_played": true,
+      "actual_score": "3 - 1",
       "predicted": "draw",
       "published_pick": null,
       "publication_decision": "WEAK",
@@ -66,30 +66,19 @@
       "home_win_probability": 0.227,
       "draw_probability": 0.339,
       "away_win_probability": 0.433,
-      "data_confidence": "MEDIUM",
+      "data_confidence": "PLAYED",
       "recommended_scoreline": "0-0",
       "expected_home_goals": 0.72,
       "expected_away_goals": 1.12,
-      "signals": {
-        "over_2_5_probability": 0.28,
-        "btts_probability": 0.346,
-        "expected_total_cards": 3.5,
-        "red_card_risk": 0.167,
-        "home_card_data_available": true,
-        "away_card_data_available": true,
-        "no_goal_probability": 0.159,
-        "home_scores_first_probability": 0.329,
-        "away_scores_first_probability": 0.512,
-        "likely_goal_band": "76-90+"
-      }
+      "signals": null
     },
     {
       "match_id": "317892",
       "date": "28 Kas",
       "home_team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
       "away_team": "AMED SPORTİF FAALİYETLER",
-      "is_played": false,
-      "actual_score": null,
+      "is_played": true,
+      "actual_score": "1 - 2",
       "predicted": "away",
       "published_pick": null,
       "publication_decision": "NO_STRONG_PICK",
@@ -100,22 +89,11 @@
       "home_win_probability": 0.113,
       "draw_probability": 0.205,
       "away_win_probability": 0.682,
-      "data_confidence": "LOW_NEW_TEAM",
+      "data_confidence": "PLAYED",
       "recommended_scoreline": "0-1",
       "expected_home_goals": 0.63,
       "expected_away_goals": 1.93,
-      "signals": {
-        "over_2_5_probability": 0.471,
-        "btts_probability": 0.4,
-        "expected_total_cards": 3.1,
-        "red_card_risk": 0.13,
-        "home_card_data_available": true,
-        "away_card_data_available": true,
-        "no_goal_probability": 0.077,
-        "home_scores_first_probability": 0.227,
-        "away_scores_first_probability": 0.696,
-        "likely_goal_band": "76-90+"
-      }
+      "signals": null
     },
     {
       "match_id": "317897",
@@ -290,41 +268,41 @@
   ],
   "last_week": {
     "week": 13,
-    "evaluated_matches": 2,
+    "evaluated_matches": 4,
     "exact_score": {
-      "evaluated": 2,
+      "evaluated": 4,
       "correct": 0,
       "missing": 0,
       "accuracy": 0.0
     },
-    "correct": 1,
+    "correct": 2,
     "accuracy": 0.5,
     "actual_draws": 0,
     "draws_caught": 0,
     "draw_recall": null,
-    "high_conf_matches": 0,
-    "high_conf_correct": 0,
-    "high_conf_accuracy": null,
-    "brier_score": 0.514,
-    "log_loss": 0.881,
+    "high_conf_matches": 1,
+    "high_conf_correct": 1,
+    "high_conf_accuracy": 1.0,
+    "brier_score": 0.521,
+    "log_loss": 0.9069,
     "confidence_breakdown": {
       "HIGH": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null,
-        "avg_stated_probability": null,
-        "calibration_gap": null,
-        "brier_score": null,
-        "log_loss": null
-      },
-      "MEDIUM": {
         "matches": 1,
         "correct": 1,
         "accuracy": 1.0,
-        "avg_stated_probability": 0.446,
-        "calibration_gap": 0.554,
-        "brier_score": 0.4604,
-        "log_loss": 0.8074
+        "avg_stated_probability": 0.682,
+        "calibration_gap": 0.318,
+        "brier_score": 0.1559,
+        "log_loss": 0.3827
+      },
+      "MEDIUM": {
+        "matches": 2,
+        "correct": 1,
+        "accuracy": 0.5,
+        "avg_stated_probability": 0.3925,
+        "calibration_gap": 0.1075,
+        "brier_score": 0.6802,
+        "log_loss": 1.1451
       },
       "LOW": {
         "matches": 1,
@@ -348,28 +326,28 @@
         }
       },
       "draw": {
-        "matches": 1,
+        "matches": 2,
         "correct": 0,
         "accuracy": 0.0,
         "actual": {
-          "home": 1,
+          "home": 2,
           "draw": 0,
           "away": 0
         }
       },
       "away": {
-        "matches": 1,
-        "correct": 1,
+        "matches": 2,
+        "correct": 2,
         "accuracy": 1.0,
         "actual": {
           "home": 0,
           "draw": 0,
-          "away": 1
+          "away": 2
         }
       }
     },
     "selective_publication_diagnostic": {
-      "population_matches": 2,
+      "population_matches": 4,
       "published_matches": 0,
       "correct": 0,
       "accuracy": null,
@@ -377,11 +355,11 @@
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 0,
+      "population_matches": 2,
       "published_matches": 0,
       "correct": 0,
       "accuracy": null,
-      "coverage": null,
+      "coverage": 0.0,
       "prospective_only": true
     }
   }
