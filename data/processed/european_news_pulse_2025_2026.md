@@ -1,11 +1,12 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-11-28T21:45:50.544905+00:00
-Toplam ilgili haber: 24
+Üretim zamanı: 2026-11-29T03:04:38.477823+00:00
+Toplam ilgili haber: 26
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [FIFA'ya göre suçlu Gürcüler](https://www.aksam.com.tr/spor/fifaya-gore-suclu-gurculer/haber-1718226) — Aksam Spor · 2026-11-29T01:33:00+03:00 · turnuva=— · kulüp=—
 - [Kanarya'da kanat kararı! Fenerbahçe'nin Erzurumspor maçı muhtemel 11'i](https://www.takvim.com.tr/spor/fenerbahce/2026/11/28/canli-kanaryada-kanat-karari-fenerbahcenin-erzurumspor-maci-muhtemel-11i) — Takvim Spor · 2026-11-29T00:14:32+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi](https://www.cnnturk.com/spor/futbol/osimhen-besiktas-macinda-oynayacak-mi-victor-osimhen-derbide-oynayacak-mi-besiktas-derbisinde-forma-giyebilecek-mi-3499092) — CNN Türk Spor · 2026-11-28T17:38:52+00:00 · turnuva=CL · kulüp=Galatasaray, Beşiktaş
 - [Fenerbahçe aradığı çift yönlü orta sahayı buldu! Şampiyonlar Ligi'nde tribünden izlendi](https://www.hurriyet.com.tr/sporarena/fenerbahce-aradigi-cift-yonlu-orta-sahayi-buldu-sampiyonlar-liginde-tribunden-izlendi-43394330) — Hürriyet Spor · 2026-11-28T11:59:37+00:00 · turnuva=CL · kulüp=Fenerbahçe
@@ -30,3 +31,4 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Fırtına Bulgaristan'da geri döndü! Trabzonspor CSKA Sofya'yı 2-1 yendi](https://www.takvim.com.tr/spor/trabzonspor/2026/11/25/canli-cska-sofya-trabzonspor-konferans-ligi-maci) — Takvim Spor · 2026-11-26T05:23:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Kartal işgalcileri dize getirdi! Beşiktaş Hapoel Beer Sheva'yı Olaitan ve Orkun ile yıktı](https://www.takvim.com.tr/spor/besiktas/2026/11/25/canli-besiktas-hapoel-beer-sheva-avrupa-ligi-maci) — Takvim Spor · 2026-11-26T04:42:16+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Londra'nın efendisi Fenerbahçe! Shakhtar Donetsk'e Vedat Muriç yetti](https://www.takvim.com.tr/spor/fenerbahce/2026/11/25/canli-shakhtar-fenerbahce-uefa-sampiyonlar-ligi-maci) — Takvim Spor · 2026-11-25T11:03:08+03:00 · turnuva=CL · kulüp=Fenerbahçe
+- [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
