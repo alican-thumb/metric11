@@ -1,18 +1,18 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-11-29T13:01:34.201726+00:00
-Toplam ilgili haber: 24
+Üretim zamanı: 2026-11-29T15:31:35.090999+00:00
+Toplam ilgili haber: 23
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
-- [FB ERZ MAÇ KADROSU VE EKSİKLER| Fenerbahçe Erzurumspor Maç Kadrosunda Kimler Eksik? FB Maç Kadrosu Nasıl? Süper Lig Fenerbahçe Erzurumspor İlk 11'ler](https://www.cnnturk.com/spor/futbol/fb-erz-mac-kadrosu-ve-eksikler-fenerbahce-erzurumspor-mac-kadrosunda-kimler-eksik-fb-mac-kadrosu-nasil-super-lig-fenerbahce-3499303) — CNN Türk Spor · 2026-11-29T15:33:27+00:00 · turnuva=CL · kulüp=Fenerbahçe
-- [Gaziantep FK, Aliağa Futbol maçının mesaisi başladı](https://www.aksam.com.tr/spor/gaziantep-fk-aliaga-futbol-macinin-mesaisi-basladi/haber-1718356) — Aksam Spor · 2026-11-29T14:46:00+03:00 · turnuva=— · kulüp=Gaziantep
+- [FB ERZ MAÇ KADROSU VE EKSİKLER| Fenerbahçe Erzurumspor Maç Kadrosunda Kimler Eksik? FB Maç Kadrosu Nasıl? Süper Lig Fenerbahçe Erzurumspor İlk 11'ler](https://www.cnnturk.com/spor/futbol/fb-erz-mac-kadrosu-ve-eksikler-fenerbahce-erzurumspor-mac-kadrosunda-kimler-eksik-fb-mac-kadrosu-nasil-super-lig-fenerbahce-3499303) — CNN Türk Spor · 2026-11-29T18:06:21+00:00 · turnuva=CL · kulüp=Fenerbahçe
+- [FENERBAHÇE ERZURUMSPOR CANLI İZLE ŞİFRESİZ| FB ERZ Maçı Nereden İzlenir? İşte Canlı Yayın Ekranı ve Fenerbahçe Erzurumspor Maç Kadroları](https://www.cnnturk.com/spor/futbol/fenerbahce-erzurumspor-canli-izle-sifresiz-fb-erz-maci-nereden-izlenir-iste-canli-yayin-ekrani-ve-fenerbahce-erzurumspor-mac-3499333) — CNN Türk Spor · 2026-11-29T18:05:34+00:00 · turnuva=CL · kulüp=Fenerbahçe
+- [Kadıköy'de ilk 11'ler belli oldu](https://www.haberturk.com/spor/fenerbahce-ligde-cikis-ariyor-fenerbahce-erzurumspor-fk-maci-saat-kacta-hangi-kanalda-iste-fb-erzurum-muhtemel-11-ler-3930947) — Haberturk Spor · 2026-11-29T15:04:15+00:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Beşiktaş'ı nasıl bir yol bekliyor? Gözler UEFA'da...](https://www.cnnturk.com/spor/futbol/besiktasi-nasil-bir-yol-bekliyor-gozler-uefada-3499242) — CNN Türk Spor · 2026-11-29T10:05:34+00:00 · turnuva=— · kulüp=Beşiktaş
-- [Fenerbahçe ligde çıkış arıyor!](https://www.haberturk.com/spor/fenerbahce-ligde-cikis-ariyor-fenerbahce-erzurumspor-fk-maci-saat-kacta-hangi-kanalda-iste-fb-erzurum-muhtemel-11-ler-3930947) — Haberturk Spor · 2026-11-29T09:42:41+00:00 · turnuva=CL · kulüp=Fenerbahçe
 - [OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi](https://www.cnnturk.com/spor/futbol/osimhen-besiktas-macinda-oynayacak-mi-victor-osimhen-derbide-oynayacak-mi-besiktas-derbisinde-forma-giyebilecek-mi-3499092) — CNN Türk Spor · 2026-11-29T09:10:11+00:00 · turnuva=CL · kulüp=Galatasaray, Beşiktaş
 - [Beşiktaş ceza alacak mı? Gözler UEFA'nın adaletinde!](https://www.hurriyet.com.tr/sporarena/besiktas-ceza-alacak-mi-gozler-uefanin-adaletinde-43394789) — Hürriyet Spor · 2026-11-29T04:00:00+00:00 · turnuva=— · kulüp=Beşiktaş
-- [Kanarya'da kanat kararı! Fenerbahçe'nin Erzurumspor maçı muhtemel 11'i](https://www.takvim.com.tr/spor/fenerbahce/2026/11/28/canli-kanaryada-kanat-karari-fenerbahcenin-erzurumspor-maci-muhtemel-11i) — Takvim Spor · 2026-11-29T00:14:32+03:00 · turnuva=CL · kulüp=Fenerbahçe
+- [Kanarya'da kanat kararı! Fenerbahçe'nin Erzurumspor maçı ilk 11'i](https://www.takvim.com.tr/spor/fenerbahce/2026/11/28/canli-fenerbahce-erzurumspor-fk-super-lig-maci) — Takvim Spor · 2026-11-29T00:14:32+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Taraftarlar Batum'daki olayları anlattı](https://www.haberturk.com/spor/foto/yaralanan-6-besiktas-taraftari-batum-daki-yasadiklarin-anlatti-3930781) — Haberturk Spor · 2026-11-28T07:51:47+00:00 · turnuva=EL · kulüp=Beşiktaş
 - [UEFA'dan Fenerbahçe'ye özür ve teşekkür! İşte o mesaj](https://www.takvim.com.tr/spor/fenerbahce/2026/11/28/uefadan-fenerbahceye-ozur-mektubu-hatasini-kabul-etti) — Takvim Spor · 2026-11-28T07:46:34+03:00 · turnuva=— · kulüp=Fenerbahçe
 - [Hem sahada hem vicdanlarda kazandı! Siyonistleri deviren Beşiktaş kafilesi yurda döndü: Orkun Kökçü'den UEFA soruşturmasına açıklama](https://www.takvim.com.tr/guncel/2026/11/27/batumdaki-zaferin-ardindan-besiktas-kafilesinin-donusu) — Takvim Spor · 2026-11-27T15:30:05+03:00 · turnuva=EL · kulüp=Beşiktaş
@@ -28,5 +28,4 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Gürcistan'da dik duruş! Siyonistleri sahaya gömen Beşiktaş'a destek mesajları... Ankara'nın girişimiyle 16 Kara Kartal serbest](https://www.takvim.com.tr/guncel/2026/11/27/canli-gurcistan-polisi-filistin-bayragi-acan-taraftara-saldirdi-pes-pese-tepkiler) — Takvim Spor · 2026-11-26T20:15:28+03:00 · turnuva=— · kulüp=Beşiktaş
 - [Fırtına Bulgaristan'da geri döndü! Trabzonspor CSKA Sofya'yı 2-1 yendi](https://www.takvim.com.tr/spor/trabzonspor/2026/11/25/canli-cska-sofya-trabzonspor-konferans-ligi-maci) — Takvim Spor · 2026-11-26T05:23:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Kartal işgalcileri dize getirdi! Beşiktaş Hapoel Beer Sheva'yı Olaitan ve Orkun ile yıktı](https://www.takvim.com.tr/spor/besiktas/2026/11/25/canli-besiktas-hapoel-beer-sheva-avrupa-ligi-maci) — Takvim Spor · 2026-11-26T04:42:16+03:00 · turnuva=EL · kulüp=Beşiktaş
-- [Londra'nın efendisi Fenerbahçe! Shakhtar Donetsk'e Vedat Muriç yetti](https://www.takvim.com.tr/spor/fenerbahce/2026/11/25/canli-shakhtar-fenerbahce-uefa-sampiyonlar-ligi-maci) — Takvim Spor · 2026-11-25T11:03:08+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
