@@ -1,22 +1,20 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-11-29T07:17:55.159877+00:00
-Toplam ilgili haber: 26
+Üretim zamanı: 2026-11-29T13:01:34.201726+00:00
+Toplam ilgili haber: 24
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
-- [FIFA'ya göre suçlu Gürcüler](https://www.aksam.com.tr/spor/fifaya-gore-suclu-gurculer/haber-1718226) — Aksam Spor · 2026-11-29T01:33:00+03:00 · turnuva=— · kulüp=—
+- [FB ERZ MAÇ KADROSU VE EKSİKLER| Fenerbahçe Erzurumspor Maç Kadrosunda Kimler Eksik? FB Maç Kadrosu Nasıl? Süper Lig Fenerbahçe Erzurumspor İlk 11'ler](https://www.cnnturk.com/spor/futbol/fb-erz-mac-kadrosu-ve-eksikler-fenerbahce-erzurumspor-mac-kadrosunda-kimler-eksik-fb-mac-kadrosu-nasil-super-lig-fenerbahce-3499303) — CNN Türk Spor · 2026-11-29T15:33:27+00:00 · turnuva=CL · kulüp=Fenerbahçe
+- [Gaziantep FK, Aliağa Futbol maçının mesaisi başladı](https://www.aksam.com.tr/spor/gaziantep-fk-aliaga-futbol-macinin-mesaisi-basladi/haber-1718356) — Aksam Spor · 2026-11-29T14:46:00+03:00 · turnuva=— · kulüp=Gaziantep
+- [Beşiktaş'ı nasıl bir yol bekliyor? Gözler UEFA'da...](https://www.cnnturk.com/spor/futbol/besiktasi-nasil-bir-yol-bekliyor-gozler-uefada-3499242) — CNN Türk Spor · 2026-11-29T10:05:34+00:00 · turnuva=— · kulüp=Beşiktaş
+- [Fenerbahçe ligde çıkış arıyor!](https://www.haberturk.com/spor/fenerbahce-ligde-cikis-ariyor-fenerbahce-erzurumspor-fk-maci-saat-kacta-hangi-kanalda-iste-fb-erzurum-muhtemel-11-ler-3930947) — Haberturk Spor · 2026-11-29T09:42:41+00:00 · turnuva=CL · kulüp=Fenerbahçe
+- [OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi](https://www.cnnturk.com/spor/futbol/osimhen-besiktas-macinda-oynayacak-mi-victor-osimhen-derbide-oynayacak-mi-besiktas-derbisinde-forma-giyebilecek-mi-3499092) — CNN Türk Spor · 2026-11-29T09:10:11+00:00 · turnuva=CL · kulüp=Galatasaray, Beşiktaş
+- [Beşiktaş ceza alacak mı? Gözler UEFA'nın adaletinde!](https://www.hurriyet.com.tr/sporarena/besiktas-ceza-alacak-mi-gozler-uefanin-adaletinde-43394789) — Hürriyet Spor · 2026-11-29T04:00:00+00:00 · turnuva=— · kulüp=Beşiktaş
 - [Kanarya'da kanat kararı! Fenerbahçe'nin Erzurumspor maçı muhtemel 11'i](https://www.takvim.com.tr/spor/fenerbahce/2026/11/28/canli-kanaryada-kanat-karari-fenerbahcenin-erzurumspor-maci-muhtemel-11i) — Takvim Spor · 2026-11-29T00:14:32+03:00 · turnuva=CL · kulüp=Fenerbahçe
-- [OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi](https://www.cnnturk.com/spor/futbol/osimhen-besiktas-macinda-oynayacak-mi-victor-osimhen-derbide-oynayacak-mi-besiktas-derbisinde-forma-giyebilecek-mi-3499092) — CNN Türk Spor · 2026-11-28T17:38:52+00:00 · turnuva=CL · kulüp=Galatasaray, Beşiktaş
-- [Fenerbahçe aradığı çift yönlü orta sahayı buldu! Şampiyonlar Ligi'nde tribünden izlendi](https://www.hurriyet.com.tr/sporarena/fenerbahce-aradigi-cift-yonlu-orta-sahayi-buldu-sampiyonlar-liginde-tribunden-izlendi-43394330) — Hürriyet Spor · 2026-11-28T11:59:37+00:00 · turnuva=CL · kulüp=Fenerbahçe
-- [Beşiktaş’ta Doğan Alemdar tam not aldı](https://www.cnnturk.com/spor/futbol/besiktasta-dogan-alemdar-tam-not-aldi-3499048) — CNN Türk Spor · 2026-11-28T09:39:41+00:00 · turnuva=EL · kulüp=Beşiktaş
 - [Taraftarlar Batum'daki olayları anlattı](https://www.haberturk.com/spor/foto/yaralanan-6-besiktas-taraftari-batum-daki-yasadiklarin-anlatti-3930781) — Haberturk Spor · 2026-11-28T07:51:47+00:00 · turnuva=EL · kulüp=Beşiktaş
 - [UEFA'dan Fenerbahçe'ye özür ve teşekkür! İşte o mesaj](https://www.takvim.com.tr/spor/fenerbahce/2026/11/28/uefadan-fenerbahceye-ozur-mektubu-hatasini-kabul-etti) — Takvim Spor · 2026-11-28T07:46:34+03:00 · turnuva=— · kulüp=Fenerbahçe
-- [Ziraat Türkiye Kupası'nda 5. eleme turu kura çekimi, 4 Aralık'ta yapılacak](https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-5-eleme-turu-kura-cekimi-4-aralikta-yapilacak/4140844) — Anadolu Ajansı Spor · 2026-11-27T20:46:29+03:00 · turnuva=— · kulüp=—
-- [UEFA'dan Beşiktaş'a küstah soruşturma](https://www.cnnturk.com/video/spor/futbol/uefadan-besiktasa-kustah-sorusturma-3498958) — CNN Türk Spor · 2026-11-27T18:57:44+00:00 · turnuva=— · kulüp=Beşiktaş
-- [UEFA'dan Beşiktaş-Hapoel Beer-Sheva maçına soruşturma](https://www.aa.com.tr/tr/spor/uefadan-besiktas-hapoel-beer-sheva-macina-sorusturma/4140590) — Anadolu Ajansı Spor · 2026-11-27T17:30:31+03:00 · turnuva=EL · kulüp=Beşiktaş
-- [Filistin bayrağı açan Beşiktaşlılar o anları anlattı: 'Polisler düşman görmüş gibi etrafımızı sardı!'](https://www.hurriyet.com.tr/sporarena/filistin-bayragi-acan-besiktaslilar-o-anlari-anlatti-polisler-dusman-gormus-gibi-etrafimizi-sardi-43393567) — Hürriyet Spor · 2026-11-27T15:40:00+00:00 · turnuva=EL · kulüp=Beşiktaş
 - [Hem sahada hem vicdanlarda kazandı! Siyonistleri deviren Beşiktaş kafilesi yurda döndü: Orkun Kökçü'den UEFA soruşturmasına açıklama](https://www.takvim.com.tr/guncel/2026/11/27/batumdaki-zaferin-ardindan-besiktas-kafilesinin-donusu) — Takvim Spor · 2026-11-27T15:30:05+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Arda Güler'den Beşiktaş'a galibiyet sonrası destek!](https://www.takvim.com.tr/spor/besiktas/2026/11/27/arda-gulerden-besiktasa-begeni) — Takvim Spor · 2026-11-27T14:34:02+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Fenerbahçe'ye Devler Ligi'nden dev gelir! Kasa doldu taştı](https://www.takvim.com.tr/spor/fenerbahce/2026/11/27/fenerbahcenin-sampiyonlar-ligi-geliri-artti) — Takvim Spor · 2026-11-27T13:09:19+03:00 · turnuva=CL · kulüp=Fenerbahçe
