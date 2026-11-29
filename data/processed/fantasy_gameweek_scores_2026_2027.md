@@ -1,7 +1,7 @@
 # Kadro Kur — Haftalık Puanlar
 
 - Puanlanan hafta sayısı: 13
-- Toplamda puan alan oyuncu: 506
+- Toplamda puan alan oyuncu: 509
 - En yüksek puanlı 5 oyuncu:
   - STEFAN SAVIC (TRABZONSPOR A.Ş.): 57 puan
   - ADRIAN DAWID BENEDYCZAK (KASIMPAŞA A.Ş.): 45 puan
