@@ -4,16 +4,16 @@ Oynanan her maçın sonucu, tahmin motorunun takım formu/Elo durumunu ilerletir
 
 ## Genel Karne
 
-- Değerlendirilen maç: **114**
-- Maç sonucu (ev / beraberlik / deplasman): **54/114** (%47)
-- Tam skor: **7/114** (%6); karşılaştırılamayan maç: 0.
+- Değerlendirilen maç: **115**
+- Maç sonucu (ev / beraberlik / deplasman): **55/115** (%48)
+- Tam skor: **7/115** (%6); karşılaştırılamayan maç: 0.
 - Beraberlik yakalama: **3/17** (%18)
-- Yüksek güvenli maç isabeti: **32/46** (%70)
-- Güçlü seçim tanı metriği: **25/36** (%69), kapsam %32
-- İleriye dönük kilitli güçlü seçim: **1/1** (%100), kapsam %25
-- Maç öncesinde kaydı doğrulanabilen: **4/114 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
-- Brier score: **0.588** (düşük daha iyi; 2025-26 referans 0.600)
-- Log loss: **0.989** (düşük daha iyi; 2025-26 referans 1.005)
+- Yüksek güvenli maç isabeti: **33/47** (%70)
+- Güçlü seçim tanı metriği: **25/36** (%69), kapsam %31
+- İleriye dönük kilitli güçlü seçim: **1/1** (%100), kapsam %20
+- Maç öncesinde kaydı doğrulanabilen: **5/115 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
+- Brier score: **0.586** (düşük daha iyi; 2025-26 referans 0.600)
+- Log loss: **0.985** (düşük daha iyi; 2025-26 referans 1.005)
 
 _Tanı metriği bugünkü yayın politikasını geçmiş maçlara uygular ve ürün iddiası değildir. İleriye dönük metrik, karar maçtan önce snapshot'a kilitlendikten sonra birikir._
 
@@ -23,7 +23,7 @@ _"Beyan edilen ort. olasılık" ile "İsabet" arasındaki fark büyükse (özell
 
 | Güven bandı | Maç | İsabet | Beyan edilen ort. olasılık | Brier | Log loss | Referans (2025-26: isabet / brier / logloss) |
 | --- | --- | --- | --- | --- | --- | --- |
-| HIGH | 46 | 32/46 (%70) | %62 | 0.455 | 0.805 | %64 / 0.516 / 0.885 |
+| HIGH | 47 | 33/47 (%70) | %62 | 0.451 | 0.799 | %64 / 0.516 / 0.885 |
 | MEDIUM | 34 | 10/34 (%29) | %46 | 0.710 | 1.156 | %54 / 0.619 / 1.032 |
 | LOW | 34 | 12/34 (%35) | %36 | 0.647 | 1.071 | %48 / 0.670 / 1.103 |
 
@@ -33,13 +33,13 @@ _Model hangi tarafı seçtiğinde ne oldu? Belirli bir seçimde (ör. deplasman 
 
 | Seçim | Maç | İsabet | Gerçekleşen (Ev / X / Dep) |
 | --- | --- | --- | --- |
-| Ev | 56 | 32/56 (%57) | 32 / 7 / 17 |
+| Ev | 57 | 33/57 (%58) | 33 / 7 / 17 |
 | Beraberlik | 18 | 3/18 (%17) | 8 / 3 / 7 |
 | Deplasman | 40 | 19/40 (%48) | 14 / 7 / 19 |
 
 [Olasılık kovaları ve seçici yayın politikası →](prediction_calibration_audit_2026_2027.html)
 
-## Hafta 13 — 3/6 isabet (%50)
+## Hafta 13 — 4/7 isabet (%57)
 
 | Maç | Skor | Tahmin | Sonuç | Güven |
 | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ _Model hangi tarafı seçtiğinde ne oldu? Belirli bir seçimde (ör. deplasman 
 | GAZİANTEP FUTBOL KULÜBÜ A.Ş. - AMED SPORTİF FAALİYETLER | 1 - 2 | Deplasman | ✅ | HIGH |
 | ARCA ÇORUM FK - KOCAELİSPOR | 0 - 1 | Beraberlik | ❌ | LOW |
 | EYÜPSPOR - İSTANBUL BAŞAKŞEHİR FK | 1 - 5 | Deplasman | ✅ | HIGH |
+| FENERBAHÇE A.Ş. - ERZURUMSPOR FK | 3 - 0 | Ev | ✅ | HIGH |
 
 ## Hafta 12 — 3/9 isabet (%33)
 

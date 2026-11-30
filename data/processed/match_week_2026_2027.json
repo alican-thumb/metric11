@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-11-30T08:08:32.559198",
+  "generated_at": "2026-11-30T11:33:08.274998",
   "week": 13,
   "matches": [
     {
@@ -146,8 +146,8 @@
       "date": "29 Kas",
       "home_team": "FENERBAHÇE A.Ş.",
       "away_team": "ERZURUMSPOR FK",
-      "is_played": false,
-      "actual_score": null,
+      "is_played": true,
+      "actual_score": "3 - 0",
       "predicted": "home",
       "published_pick": null,
       "publication_decision": "NO_STRONG_PICK",
@@ -158,22 +158,11 @@
       "home_win_probability": 0.588,
       "draw_probability": 0.266,
       "away_win_probability": 0.146,
-      "data_confidence": "LOW_NEW_TEAM",
+      "data_confidence": "PLAYED",
       "recommended_scoreline": "1-0",
       "expected_home_goals": 1.46,
       "expected_away_goals": 0.58,
-      "signals": {
-        "over_2_5_probability": 0.334,
-        "btts_probability": 0.338,
-        "expected_total_cards": 2.6,
-        "red_card_risk": 0.043,
-        "home_card_data_available": true,
-        "away_card_data_available": true,
-        "no_goal_probability": 0.13,
-        "home_scores_first_probability": 0.623,
-        "away_scores_first_probability": 0.247,
-        "likely_goal_band": "76-90+"
-      }
+      "signals": null
     },
     {
       "match_id": "317896",
@@ -246,32 +235,32 @@
   ],
   "last_week": {
     "week": 13,
-    "evaluated_matches": 6,
+    "evaluated_matches": 7,
     "exact_score": {
-      "evaluated": 6,
+      "evaluated": 7,
       "correct": 0,
       "missing": 0,
       "accuracy": 0.0
     },
-    "correct": 3,
-    "accuracy": 0.5,
+    "correct": 4,
+    "accuracy": 0.5714,
     "actual_draws": 0,
     "draws_caught": 0,
     "draw_recall": null,
-    "high_conf_matches": 2,
-    "high_conf_correct": 2,
+    "high_conf_matches": 3,
+    "high_conf_correct": 3,
     "high_conf_accuracy": 1.0,
-    "brier_score": 0.4975,
-    "log_loss": 0.8694,
+    "brier_score": 0.4638,
+    "log_loss": 0.8211,
     "confidence_breakdown": {
       "HIGH": {
-        "matches": 2,
-        "correct": 2,
+        "matches": 3,
+        "correct": 3,
         "accuracy": 1.0,
-        "avg_stated_probability": 0.664,
-        "calibration_gap": 0.336,
-        "brier_score": 0.1754,
-        "log_loss": 0.4098
+        "avg_stated_probability": 0.6387,
+        "calibration_gap": 0.3613,
+        "brier_score": 0.2042,
+        "log_loss": 0.4502
       },
       "MEDIUM": {
         "matches": 2,
@@ -294,11 +283,11 @@
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null,
+        "matches": 1,
+        "correct": 1,
+        "accuracy": 1.0,
         "actual": {
-          "home": 0,
+          "home": 1,
           "draw": 0,
           "away": 0
         }
@@ -325,19 +314,19 @@
       }
     },
     "selective_publication_diagnostic": {
-      "population_matches": 6,
+      "population_matches": 7,
       "published_matches": 1,
       "correct": 1,
       "accuracy": 1.0,
-      "coverage": 0.1667,
+      "coverage": 0.1429,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 4,
+      "population_matches": 5,
       "published_matches": 1,
       "correct": 1,
       "accuracy": 1.0,
-      "coverage": 0.25,
+      "coverage": 0.2,
       "prospective_only": true
     }
   }
