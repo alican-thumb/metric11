@@ -22,14 +22,14 @@
 | 8 | KASIMPAŞA A.Ş. | YÜKSEK | 48.1 | 1.769 | 1.615 | 1.154 | Kaleci / istikrar |
 | 9 | ÇAYKUR RİZESPOR A.Ş. | YÜKSEK | 45.7 | 1.538 | 1.385 | 1.385 | Kaleci / istikrar |
 | 10 | ÇORUM FK | YÜKSEK | 43.4 | 1.231 | 1.769 | 2.0 | Kaleci / istikrar |
-| 11 | GÖZTEPE A.Ş. | YÜKSEK | 39.0 | 1.5 | 1.917 | 1.583 | 6 numara / savunma emniyeti |
+| 11 | GÖZTEPE A.Ş. | YÜKSEK | 41.5 | 1.385 | 1.769 | 1.538 | 6 numara / savunma emniyeti |
 | 12 | KOCAELİSPOR | YÜKSEK | 38.1 | 1.769 | 1.231 | 0.846 | Santrfor / skor yükü |
 | 13 | RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ | NORMAL | 27.6 | 1.769 | 2.154 | 1.538 | Sol açık / çizgi kırıcı |
 | 14 | AMED SFK | NORMAL | 21.4 | 2.0 | 2.308 | 1.385 | Kaleci / istikrar |
-| 15 | BEŞİKTAŞ A.Ş. | STABİL | 18.4 | 2.083 | 2.25 | 1.167 | Sol açık / çizgi kırıcı |
+| 15 | BEŞİKTAŞ A.Ş. | NORMAL | 20.3 | 2.0 | 2.154 | 1.154 | Sol açık / çizgi kırıcı |
 | 16 | FENERBAHÇE A.Ş. | STABİL | 17.8 | 1.769 | 2.615 | 0.923 | Sol açık / çizgi kırıcı |
-| 17 | GALATASARAY A.Ş. | STABİL | 11.2 | 2.583 | 2.417 | 1.333 | Sol açık / çizgi kırıcı |
-| 18 | TRABZONSPOR A.Ş. | STABİL | 9.7 | 2.333 | 2.25 | 0.667 | Sol açık / çizgi kırıcı |
+| 17 | GALATASARAY A.Ş. | STABİL | 13.7 | 2.462 | 2.308 | 1.308 | Sol açık / çizgi kırıcı |
+| 18 | TRABZONSPOR A.Ş. | STABİL | 9.1 | 2.385 | 2.154 | 0.615 | Sol açık / çizgi kırıcı |
 
 ## Market Alarmları
 
@@ -344,17 +344,17 @@ Zayıf nokta: yeni lig takımı
      → Yeni lig takımı sorunu var; Santrfor / skor yükü bu açığı kapatacak. Osimhen: 15 gol, 19 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### GÖZTEPE A.Ş.  [YÜKSEK]
-*1.5 puan/maç | maç başına 1.917 attı | maç başına 1.583 yedi*
+*1.385 puan/maç | maç başına 1.769 attı | maç başına 1.538 yedi*
 
 Zayıf nokta: kart baskısı, düşük şut baskısı
 
 **6 numara / savunma emniyeti** — Savunma önü emniyet ve kart baskısını düşürecek denge profili gerekir.
   1. FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) | 24y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 32.2
-     → Savunma kırılgan (maç başına 1.583 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.538 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   2. GAİUS ABRAHAM JERED MAKOUTA (CORENDON ALANYASPOR) | 29y | 1 gol | SERBEST TRANSFER FIRSATI | FREE | skor 28.4
-     → Savunma kırılgan (maç başına 1.583 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.538 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   3. CHRIST RAVYNEL INAO OULAI (TRABZONSPOR A.Ş.) | 20y | 2 gol | PREMİUM TRANSFER | HIGH | skor 17.9
-     → Savunma kırılgan (maç başına 1.583 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Oulai: 2 gol, 24 maç. Uzun sözleşme — yüksek bonusu göze almalı. 20 yaş, uzun vadeli yatırım profili.
+     → Savunma kırılgan (maç başına 1.538 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Oulai: 2 gol, 24 maç. Uzun sözleşme — yüksek bonusu göze almalı. 20 yaş, uzun vadeli yatırım profili.
 
 **8 numara / fizik motoru** — Son bölüm gol yeme ve deplasman kırılganlığı için tempo taşıyan merkez oyuncu gerekir.
   1. KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 23y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 34.6
@@ -451,8 +451,8 @@ Zayıf nokta: yeni lig takımı
   3. VICTOR JAMES OSIMHEN (GALATASARAY A.Ş.) | 27y | 15 gol | PREMİUM TRANSFER | MEDIUM | skor 24.7
      → Yeni lig takımı sorunu var; Santrfor / skor yükü bu açığı kapatacak. Osimhen: 15 gol, 19 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı.
 
-### BEŞİKTAŞ A.Ş.  [STABİL]
-*2.083 puan/maç | maç başına 2.25 attı | maç başına 1.167 yedi*
+### BEŞİKTAŞ A.Ş.  [NORMAL]
+*2.0 puan/maç | maç başına 2.154 attı | maç başına 1.154 yedi*
 
 Zayıf nokta: kadro derinliği sınırlı
 
@@ -494,7 +494,7 @@ Zayıf nokta: kadro derinliği sınırlı
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### GALATASARAY A.Ş.  [STABİL]
-*2.583 puan/maç | maç başına 2.417 attı | maç başına 1.333 yedi*
+*2.462 puan/maç | maç başına 2.308 attı | maç başına 1.308 yedi*
 
 Zayıf nokta: kadro derinliği sınırlı
 
@@ -515,7 +515,7 @@ Zayıf nokta: kadro derinliği sınırlı
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### TRABZONSPOR A.Ş.  [STABİL]
-*2.333 puan/maç | maç başına 2.25 attı | maç başına 0.667 yedi*
+*2.385 puan/maç | maç başına 2.154 attı | maç başına 0.615 yedi*
 
 Zayıf nokta: kadro derinliği sınırlı
 

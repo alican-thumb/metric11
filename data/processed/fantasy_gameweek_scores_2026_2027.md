@@ -3,7 +3,7 @@
 - Puanlanan hafta sayısı: 13
 - Toplamda puan alan oyuncu: 511
 - En yüksek puanlı 5 oyuncu:
-  - STEFAN SAVIC (TRABZONSPOR A.Ş.): 57 puan
+  - STEFAN SAVIC (TRABZONSPOR A.Ş.): 62 puan
   - MILAN SKRINIAR (FENERBAHÇE A.Ş.): 57 puan
   - MASON WILL JOHN GREENWOOD (FENERBAHÇE A.Ş.): 46 puan
   - SERHAT ÖZTAŞDELEN (KOCAELİSPOR): 46 puan

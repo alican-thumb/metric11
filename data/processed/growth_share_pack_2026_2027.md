@@ -1,70 +1,70 @@
 # metric11 Haftalık Dağıtım Paketi
 
-- Hafta: 13
-- Üretim: 2026-12-01T01:54:11.822960+00:00
+- Hafta: 14
+- Üretim: 2026-12-01T22:17:33.498809+00:00
 - Yayın modu: Editör kontrolünden sonra manuel paylaşım
 
 ## Kazanırsa şampiyonluk ihtimali ne oluyor?
 
 ### X
-Süper Lig şampiyonluk yarışında yeni tablo: Trabzonspor %56, Galatasaray %19. Sıradaki maçını kazanırsa %65, kaybederse %47. En büyük değişim: Fenerbahçe 11 puan yükseldi.
+Süper Lig şampiyonluk yarışında yeni tablo: Trabzonspor %78, Fenerbahçe %11. Sıradaki maçını kazanırsa %80, kaybederse %66. En büyük değişim: Trabzonspor 22 puan yükseldi.
 
-https://metric11.com/super-lig-sampiyonluk-senaryolari-2026-27.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_13&utm_content=championship_race
+https://metric11.com/super-lig-sampiyonluk-senaryolari-2026-27.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_14&utm_content=championship_race
 
 ### Telegram
 🏆 <b>Şampiyonluk yarışı güncellendi</b>
 
-Süper Lig şampiyonluk yarışında yeni tablo: Trabzonspor %56, Galatasaray %19. Sıradaki maçını kazanırsa %65, kaybederse %47. En büyük değişim: Fenerbahçe 11 puan yükseldi.
+Süper Lig şampiyonluk yarışında yeni tablo: Trabzonspor %78, Fenerbahçe %11. Sıradaki maçını kazanırsa %80, kaybederse %66. En büyük değişim: Trabzonspor 22 puan yükseldi.
 
-Detaylı senaryolar: https://metric11.com/super-lig-sampiyonluk-senaryolari-2026-27.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_13&utm_content=championship_race
+Detaylı senaryolar: https://metric11.com/super-lig-sampiyonluk-senaryolari-2026-27.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_14&utm_content=championship_race
 
 ### Instagram
 🏆 Şampiyonluk yarışı güncellendi
 
-Süper Lig şampiyonluk yarışında yeni tablo: Trabzonspor %56, Galatasaray %19. Sıradaki maçını kazanırsa %65, kaybederse %47. En büyük değişim: Fenerbahçe 11 puan yükseldi.
+Süper Lig şampiyonluk yarışında yeni tablo: Trabzonspor %78, Fenerbahçe %11. Sıradaki maçını kazanırsa %80, kaybederse %66. En büyük değişim: Trabzonspor 22 puan yükseldi.
 
 Tüm senaryolar metric11.com'da.
 
 #SüperLig #FutbolAnaliz #Şampiyonluk
 
-## 13. haftanın en güçlü tahmini
+## 14. haftanın en güçlü tahmini
 
 ### X
-13. haftanın en güçlü model sinyali: Beşiktaş - Galatasaray. Tahmin: Beşiktaş kazanır (%40), olası skor 1-0.
+14. haftanın en güçlü model sinyali: Trabzonspor - Çorum FK. Tahmin: Trabzonspor kazanır (%80), olası skor 2-0.
 
-https://metric11.com/mac-tahmini-besiktas-galatasaray-2026-27.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_13&utm_content=strongest_match
+https://metric11.com/mac-tahmini-trabzonspor-corumfk-2026-27.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_14&utm_content=strongest_match
 
 ### Telegram
-⚽ <b>13. haftanın öne çıkan maçı</b>
+⚽ <b>14. haftanın öne çıkan maçı</b>
 
-13. haftanın en güçlü model sinyali: Beşiktaş - Galatasaray. Tahmin: Beşiktaş kazanır (%40), olası skor 1-0.
+14. haftanın en güçlü model sinyali: Trabzonspor - Çorum FK. Tahmin: Trabzonspor kazanır (%80), olası skor 2-0.
 
-Maç analizi: https://metric11.com/mac-tahmini-besiktas-galatasaray-2026-27.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_13&utm_content=strongest_match
+Maç analizi: https://metric11.com/mac-tahmini-trabzonspor-corumfk-2026-27.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_14&utm_content=strongest_match
 
 ### Instagram
-⚽ 13. haftanın öne çıkan maçı
+⚽ 14. haftanın öne çıkan maçı
 
-13. haftanın en güçlü model sinyali: Beşiktaş - Galatasaray. Tahmin: Beşiktaş kazanır (%40), olası skor 1-0.
+14. haftanın en güçlü model sinyali: Trabzonspor - Çorum FK. Tahmin: Trabzonspor kazanır (%80), olası skor 2-0.
 
 #SüperLig #MaçTahmini #Futbol
 
 ## Tahmin karnemiz açık
 
 ### X
-Model karnesini saklamıyoruz: 13. haftada 7 maçta 4 doğru tahmin, %57 isabet. Doğrular ve hatalar tek tek yayında.
+Model karnesini saklamıyoruz: 13. haftada 9 maçta 4 doğru tahmin, %44 isabet. Doğrular ve hatalar tek tek yayında.
 
-https://metric11.com/weekly_evaluation_2026_2027.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_13&utm_content=scorecard
+https://metric11.com/weekly_evaluation_2026_2027.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_14&utm_content=scorecard
 
 ### Telegram
 📊 <b>Haftalık tahmin karnesi</b>
 
-Model karnesini saklamıyoruz: 13. haftada 7 maçta 4 doğru tahmin, %57 isabet. Doğrular ve hatalar tek tek yayında.
+Model karnesini saklamıyoruz: 13. haftada 9 maçta 4 doğru tahmin, %44 isabet. Doğrular ve hatalar tek tek yayında.
 
-Karne: https://metric11.com/weekly_evaluation_2026_2027.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_13&utm_content=scorecard
+Karne: https://metric11.com/weekly_evaluation_2026_2027.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_14&utm_content=scorecard
 
 ### Instagram
 📊 Tahmin karnemiz açık
 
-Model karnesini saklamıyoruz: 13. haftada 7 maçta 4 doğru tahmin, %57 isabet. Doğrular ve hatalar tek tek yayında.
+Model karnesini saklamıyoruz: 13. haftada 9 maçta 4 doğru tahmin, %44 isabet. Doğrular ve hatalar tek tek yayında.
 
 #FutbolAnaliz #SüperLig #Veri
