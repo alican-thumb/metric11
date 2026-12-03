@@ -19,7 +19,7 @@
 
 | Proje | Ziyaretçi | Sayfa görüntüleme | Rapor aralığı başlangıcı |
 |---|---:|---:|---|
-| metric11.com | 1366 | 2962 | 25.05.2026 |
+| metric11.com | 1369 | 2965 | 25.05.2026 |
 | tahmin.metric11.com | 4 | 9 | 04.09.2026 |
 
 ## En Çok Trafik Alan Sayfalar
