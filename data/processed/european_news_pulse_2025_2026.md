@@ -1,13 +1,12 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-04T03:09:48.536163+00:00
-Toplam ilgili haber: 18
+Üretim zamanı: 2026-12-04T05:03:53.783669+00:00
+Toplam ilgili haber: 17
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
-- [Filistin'in davası Türkiye davası](https://www.aksam.com.tr/spor/filistinin-davasi-turkiye-davasi/haber-1719522) — Aksam Spor · 2026-12-04T01:31:00+03:00 · turnuva=— · kulüp=—
-- [Galatasaray Daikin, CEV Şampiyonlar Ligi'nde galip](https://www.aksam.com.tr/spor/galatasaray-daikin-cev-sampiyonlar-liginde-galip/haber-1719512) — Aksam Spor · 2026-12-04T00:35:00+03:00 · turnuva=CL · kulüp=Galatasaray
+- [Barcelona'da Lamine Yamal şoku!](https://www.hurriyet.com.tr/sporarena/barcelonada-lamine-yamal-soku-43400637) — Hürriyet Spor · 2026-12-04T04:00:00+00:00 · turnuva=CL · kulüp=—
 - [Göztepe - Erciyes 38 FK saat kaçta, hangi kanalda? Göztepe - Erciyes 38 FK maçı nereden izlenir, şifreli mi?](https://www.cnnturk.com/spor/futbol/goztepe-erciyes-38-fk-saat-kacta-hangi-kanalda-goztepe-erciyes-38-fk-maci-nereden-izlenir-sifreli-mi-3501414) — CNN Türk Spor · 2026-12-03T21:54:47+00:00 · turnuva=— · kulüp=Göztepe
 - [90+4'te gelen tur! Göztepe ZTK'da Erciyes 38 FSK'yı 3-2 yendi](https://www.takvim.com.tr/turkiye-kupa/2026/12/03/goztepe-erciyes-38-fsk-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-03T20:25:59+03:00 · turnuva=— · kulüp=Göztepe
 - [Gençlerbirliği, Ziraat Türkiye Kupası'nda 5. eleme turuna yükseldi](https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-5-eleme-turuna-yukseldi/4147123) — Anadolu Ajansı Spor · 2026-12-03T19:57:29+03:00 · turnuva=— · kulüp=Gençlerbirliği

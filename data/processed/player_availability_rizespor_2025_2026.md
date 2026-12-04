@@ -11,10 +11,10 @@
 
 ## Güncel Haber/Sakat-Cezalı Bağlamı
 
-- INJURED | Can Bozdogan | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
-- INJURED | Valentin Mihăila | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
-- INJURED | Yahia Fofana | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
 - INJURED | Taha Şahin | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
+- INJURED | Yahia Fofana | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
+- INJURED | Valentin Mihalia | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
+- INJURED | Can Bozdogan | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
 - INJURED | YAKUP AYAN | kaynak=news_intelligence | güven=MEDIUM
 
 ## Maç Bazlı Eksikler
