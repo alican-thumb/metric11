@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-05T00:57:25.109523",
+  "generated_at": "2026-12-05T07:38:04.279384",
   "week": 14,
   "matches": [
     {
@@ -8,8 +8,8 @@
       "date": "4 Ara",
       "home_team": "GALATASARAY A.Ş.",
       "away_team": "ÇAYKUR RİZESPOR A.Ş.",
-      "is_played": false,
-      "actual_score": null,
+      "is_played": true,
+      "actual_score": "3 - 2",
       "predicted": "draw",
       "published_pick": null,
       "publication_decision": "WEAK",
@@ -20,22 +20,11 @@
       "home_win_probability": 0.441,
       "draw_probability": 0.289,
       "away_win_probability": 0.27,
-      "data_confidence": "MEDIUM",
+      "data_confidence": "PLAYED",
       "recommended_scoreline": "1-1",
       "expected_home_goals": 1.25,
       "expected_away_goals": 0.91,
-      "signals": {
-        "over_2_5_probability": 0.367,
-        "btts_probability": 0.426,
-        "expected_total_cards": 3.8,
-        "red_card_risk": 0.202,
-        "home_card_data_available": true,
-        "away_card_data_available": true,
-        "no_goal_probability": 0.115,
-        "home_scores_first_probability": 0.512,
-        "away_scores_first_probability": 0.373,
-        "likely_goal_band": "76-90+"
-      }
+      "signals": null
     },
     {
       "match_id": "317906",
@@ -311,99 +300,99 @@
     }
   ],
   "last_week": {
-    "week": 13,
-    "evaluated_matches": 9,
+    "week": 14,
+    "evaluated_matches": 1,
     "exact_score": {
-      "evaluated": 9,
+      "evaluated": 1,
       "correct": 0,
       "missing": 0,
       "accuracy": 0.0
     },
-    "correct": 4,
-    "accuracy": 0.4444,
-    "actual_draws": 1,
+    "correct": 0,
+    "accuracy": 0.0,
+    "actual_draws": 0,
     "draws_caught": 0,
-    "draw_recall": 0.0,
-    "high_conf_matches": 3,
-    "high_conf_correct": 3,
-    "high_conf_accuracy": 1.0,
-    "brier_score": 0.5194,
-    "log_loss": 0.9023,
+    "draw_recall": null,
+    "high_conf_matches": 0,
+    "high_conf_correct": 0,
+    "high_conf_accuracy": null,
+    "brier_score": 0.4689,
+    "log_loss": 0.8187,
     "confidence_breakdown": {
       "HIGH": {
-        "matches": 3,
-        "correct": 3,
-        "accuracy": 1.0,
-        "avg_stated_probability": 0.6387,
-        "calibration_gap": 0.3613,
-        "brier_score": 0.2042,
-        "log_loss": 0.4502
+        "matches": 0,
+        "correct": 0,
+        "accuracy": null,
+        "avg_stated_probability": null,
+        "calibration_gap": null,
+        "brier_score": null,
+        "log_loss": null
       },
       "MEDIUM": {
-        "matches": 2,
-        "correct": 1,
-        "accuracy": 0.5,
-        "avg_stated_probability": 0.3925,
-        "calibration_gap": 0.1075,
-        "brier_score": 0.6802,
-        "log_loss": 1.1451
-      },
-      "LOW": {
-        "matches": 4,
+        "matches": 1,
         "correct": 0,
         "accuracy": 0.0,
-        "avg_stated_probability": 0.3233,
-        "calibration_gap": -0.3233,
-        "brier_score": 0.6753,
-        "log_loss": 1.12
+        "avg_stated_probability": 0.289,
+        "calibration_gap": -0.289,
+        "brier_score": 0.4689,
+        "log_loss": 0.8187
+      },
+      "LOW": {
+        "matches": 0,
+        "correct": 0,
+        "accuracy": null,
+        "avg_stated_probability": null,
+        "calibration_gap": null,
+        "brier_score": null,
+        "log_loss": null
       }
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 2,
-        "correct": 1,
-        "accuracy": 0.5,
+        "matches": 0,
+        "correct": 0,
+        "accuracy": null,
         "actual": {
-          "home": 1,
-          "draw": 1,
+          "home": 0,
+          "draw": 0,
           "away": 0
         }
       },
       "draw": {
-        "matches": 4,
+        "matches": 1,
         "correct": 0,
         "accuracy": 0.0,
         "actual": {
-          "home": 2,
+          "home": 1,
           "draw": 0,
-          "away": 2
+          "away": 0
         }
       },
       "away": {
-        "matches": 3,
-        "correct": 3,
-        "accuracy": 1.0,
+        "matches": 0,
+        "correct": 0,
+        "accuracy": null,
         "actual": {
           "home": 0,
           "draw": 0,
-          "away": 3
+          "away": 0
         }
       }
     },
     "selective_publication_diagnostic": {
-      "population_matches": 9,
-      "published_matches": 1,
-      "correct": 1,
-      "accuracy": 1.0,
-      "coverage": 0.1111,
+      "population_matches": 1,
+      "published_matches": 0,
+      "correct": 0,
+      "accuracy": null,
+      "coverage": 0.0,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 7,
-      "published_matches": 1,
-      "correct": 1,
-      "accuracy": 1.0,
-      "coverage": 0.1429,
+      "population_matches": 1,
+      "published_matches": 0,
+      "correct": 0,
+      "accuracy": null,
+      "coverage": 0.0,
       "prospective_only": true
     }
   }

@@ -1,6 +1,6 @@
 # Kadro Kur — Haftalık Puanlar
 
-- Puanlanan hafta sayısı: 13
+- Puanlanan hafta sayısı: 14
 - Toplamda puan alan oyuncu: 511
 - En yüksek puanlı 5 oyuncu:
   - STEFAN SAVIC (TRABZONSPOR A.Ş.): 62 puan
