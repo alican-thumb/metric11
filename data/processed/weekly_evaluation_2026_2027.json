@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-05T20:24:23.750235",
+  "generated_at": "2026-12-05T21:56:06.451328",
   "season": "2026-2027",
   "summary": {
-    "evaluated_matches": 118,
+    "evaluated_matches": 119,
     "exact_score": {
-      "evaluated": 118,
+      "evaluated": 119,
       "correct": 7,
       "missing": 0,
-      "accuracy": 0.0593
+      "accuracy": 0.0588
     },
-    "correct": 55,
-    "accuracy": 0.4661,
+    "correct": 56,
+    "accuracy": 0.4706,
     "actual_draws": 18,
     "draws_caught": 3,
     "draw_recall": 0.1667,
-    "high_conf_matches": 47,
-    "high_conf_correct": 33,
-    "high_conf_accuracy": 0.7021,
-    "brier_score": 0.5867,
-    "log_loss": 0.9871,
+    "high_conf_matches": 48,
+    "high_conf_correct": 34,
+    "high_conf_accuracy": 0.7083,
+    "brier_score": 0.5847,
+    "log_loss": 0.9843,
     "confidence_breakdown": {
       "HIGH": {
-        "matches": 47,
-        "correct": 33,
-        "accuracy": 0.7021,
-        "avg_stated_probability": 0.6177,
-        "calibration_gap": 0.0844,
-        "brier_score": 0.4513,
-        "log_loss": 0.7991
+        "matches": 48,
+        "correct": 34,
+        "accuracy": 0.7083,
+        "avg_stated_probability": 0.6158,
+        "calibration_gap": 0.0925,
+        "brier_score": 0.4492,
+        "log_loss": 0.7959
       },
       "MEDIUM": {
         "matches": 35,
@@ -50,11 +50,11 @@
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 58,
-        "correct": 33,
-        "accuracy": 0.569,
+        "matches": 59,
+        "correct": 34,
+        "accuracy": 0.5763,
         "actual": {
-          "home": 33,
+          "home": 34,
           "draw": 8,
           "away": 17
         }
@@ -81,19 +81,19 @@
       }
     },
     "selective_publication_diagnostic": {
-      "population_matches": 118,
-      "published_matches": 36,
-      "correct": 25,
-      "accuracy": 0.6944,
-      "coverage": 0.3051,
+      "population_matches": 119,
+      "published_matches": 37,
+      "correct": 26,
+      "accuracy": 0.7027,
+      "coverage": 0.3109,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 8,
-      "published_matches": 1,
-      "correct": 1,
+      "population_matches": 9,
+      "published_matches": 2,
+      "correct": 2,
       "accuracy": 1.0,
-      "coverage": 0.125,
+      "coverage": 0.2222,
       "prospective_only": true
     }
   },
@@ -101,32 +101,32 @@
   "last_week": {
     "week": 14,
     "summary": {
-      "evaluated_matches": 1,
+      "evaluated_matches": 2,
       "exact_score": {
-        "evaluated": 1,
+        "evaluated": 2,
         "correct": 0,
         "missing": 0,
         "accuracy": 0.0
       },
-      "correct": 0,
-      "accuracy": 0.0,
+      "correct": 1,
+      "accuracy": 0.5,
       "actual_draws": 0,
       "draws_caught": 0,
       "draw_recall": null,
-      "high_conf_matches": 0,
-      "high_conf_correct": 0,
-      "high_conf_accuracy": null,
-      "brier_score": 0.4689,
-      "log_loss": 0.8187,
+      "high_conf_matches": 1,
+      "high_conf_correct": 1,
+      "high_conf_accuracy": 1.0,
+      "brier_score": 0.4104,
+      "log_loss": 0.7334,
       "confidence_breakdown": {
         "HIGH": {
-          "matches": 0,
-          "correct": 0,
-          "accuracy": null,
-          "avg_stated_probability": null,
-          "calibration_gap": null,
-          "brier_score": null,
-          "log_loss": null
+          "matches": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "avg_stated_probability": 0.523,
+          "calibration_gap": 0.477,
+          "brier_score": 0.3519,
+          "log_loss": 0.6482
         },
         "MEDIUM": {
           "matches": 1,
@@ -149,11 +149,11 @@
       },
       "pick_side_breakdown": {
         "home": {
-          "matches": 0,
-          "correct": 0,
-          "accuracy": null,
+          "matches": 1,
+          "correct": 1,
+          "accuracy": 1.0,
           "actual": {
-            "home": 0,
+            "home": 1,
             "draw": 0,
             "away": 0
           }
@@ -180,19 +180,19 @@
         }
       },
       "selective_publication_diagnostic": {
-        "population_matches": 1,
-        "published_matches": 0,
-        "correct": 0,
-        "accuracy": null,
-        "coverage": 0.0,
+        "population_matches": 2,
+        "published_matches": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "coverage": 0.5,
         "prospective_only": false
       },
       "selective_publication_prospective": {
-        "population_matches": 1,
-        "published_matches": 0,
-        "correct": 0,
-        "accuracy": null,
-        "coverage": 0.0,
+        "population_matches": 2,
+        "published_matches": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "coverage": 0.5,
         "prospective_only": true
       }
     },
@@ -216,6 +216,26 @@
         "home_win_probability": 0.441,
         "draw_probability": 0.289,
         "away_win_probability": 0.27
+      },
+      {
+        "match_id": "317906",
+        "date_time": "05.12.2026 13:30",
+        "home_team": "TÜMOSAN KONYASPOR",
+        "away_team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+        "actual_score": "2 - 0",
+        "actual": "home",
+        "predicted": "home",
+        "raw_predicted": "home",
+        "correct": true,
+        "exact_score_correct": false,
+        "data_confidence": "PLAYED",
+        "prediction_confidence": "HIGH",
+        "publication_decision": "PUBLISH",
+        "published_pick": "home",
+        "publication_is_prospective": true,
+        "home_win_probability": 0.523,
+        "draw_probability": 0.31,
+        "away_win_probability": 0.168
       }
     ]
   },
@@ -3876,32 +3896,32 @@
     {
       "week": 14,
       "summary": {
-        "evaluated_matches": 1,
+        "evaluated_matches": 2,
         "exact_score": {
-          "evaluated": 1,
+          "evaluated": 2,
           "correct": 0,
           "missing": 0,
           "accuracy": 0.0
         },
-        "correct": 0,
-        "accuracy": 0.0,
+        "correct": 1,
+        "accuracy": 0.5,
         "actual_draws": 0,
         "draws_caught": 0,
         "draw_recall": null,
-        "high_conf_matches": 0,
-        "high_conf_correct": 0,
-        "high_conf_accuracy": null,
-        "brier_score": 0.4689,
-        "log_loss": 0.8187,
+        "high_conf_matches": 1,
+        "high_conf_correct": 1,
+        "high_conf_accuracy": 1.0,
+        "brier_score": 0.4104,
+        "log_loss": 0.7334,
         "confidence_breakdown": {
           "HIGH": {
-            "matches": 0,
-            "correct": 0,
-            "accuracy": null,
-            "avg_stated_probability": null,
-            "calibration_gap": null,
-            "brier_score": null,
-            "log_loss": null
+            "matches": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "avg_stated_probability": 0.523,
+            "calibration_gap": 0.477,
+            "brier_score": 0.3519,
+            "log_loss": 0.6482
           },
           "MEDIUM": {
             "matches": 1,
@@ -3924,11 +3944,11 @@
         },
         "pick_side_breakdown": {
           "home": {
-            "matches": 0,
-            "correct": 0,
-            "accuracy": null,
+            "matches": 1,
+            "correct": 1,
+            "accuracy": 1.0,
             "actual": {
-              "home": 0,
+              "home": 1,
               "draw": 0,
               "away": 0
             }
@@ -3955,19 +3975,19 @@
           }
         },
         "selective_publication_diagnostic": {
-          "population_matches": 1,
-          "published_matches": 0,
-          "correct": 0,
-          "accuracy": null,
-          "coverage": 0.0,
+          "population_matches": 2,
+          "published_matches": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "coverage": 0.5,
           "prospective_only": false
         },
         "selective_publication_prospective": {
-          "population_matches": 1,
-          "published_matches": 0,
-          "correct": 0,
-          "accuracy": null,
-          "coverage": 0.0,
+          "population_matches": 2,
+          "published_matches": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "coverage": 0.5,
           "prospective_only": true
         }
       },
@@ -3991,6 +4011,26 @@
           "home_win_probability": 0.441,
           "draw_probability": 0.289,
           "away_win_probability": 0.27
+        },
+        {
+          "match_id": "317906",
+          "date_time": "05.12.2026 13:30",
+          "home_team": "TÜMOSAN KONYASPOR",
+          "away_team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+          "actual_score": "2 - 0",
+          "actual": "home",
+          "predicted": "home",
+          "raw_predicted": "home",
+          "correct": true,
+          "exact_score_correct": false,
+          "data_confidence": "PLAYED",
+          "prediction_confidence": "HIGH",
+          "publication_decision": "PUBLISH",
+          "published_pick": "home",
+          "publication_is_prospective": true,
+          "home_win_probability": 0.523,
+          "draw_probability": 0.31,
+          "away_win_probability": 0.168
         }
       ]
     }
