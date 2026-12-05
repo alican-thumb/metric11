@@ -17,11 +17,11 @@
 - Transfermarkt Süper Lig oyuncusu: 817
 - Transfermarkt Süper Lig toplam değer: €1,741,910,000
 - Transfermarkt oyuncu profil detayı/tam adı: 854/21
-- TFF / Transfermarkt doğrulanmış snapshot eşleşmesi: 620/891 (%70)
-- TFF / Transfermarkt doğrulanmış lig snapshot içi kapsama: 620/596 (%91.8)
+- TFF / Transfermarkt doğrulanmış snapshot eşleşmesi: 620/894 (%69)
+- TFF / Transfermarkt doğrulanmış lig snapshot içi kapsama: 620/599 (%91.3)
 - TFF / Transfermarkt manuel eşleme: 4 profil; ağ teyidi bekleyen 4
-- TFF / Transfermarkt manuel dahil kullanılabilir lig içi kapsama: 551/596 (%92.4)
-- TFF / Transfermarkt çözülmemiş kuyruğu: 267 profil; scout bloke eden 0
+- TFF / Transfermarkt manuel dahil kullanılabilir lig içi kapsama: 551/599 (%92.0)
+- TFF / Transfermarkt çözülmemiş kuyruğu: 270 profil; scout bloke eden 0
 - TFF / Transfermarkt yüksek kullanımlı çözülmemiş: 17 profil
 - Beşiktaş maç önü raporu: 29
 - Tüm takım maç önü raporu: 522 (18 takım)
@@ -83,13 +83,13 @@
 - API-Football 2024 derin oyuncu istatistik satırı: 0
 - API-Football 2024 derin birleşik oyuncu havuzu: 0
 - Manuel oyuncu alias kaydı: 28
-- Alias lig geneli TFF/Transfermarkt eşleşme oranı: %70
+- Alias lig geneli TFF/Transfermarkt eşleşme oranı: %69
 - Alias scout TFF/Dış API eşleşme oranı: %0
 
 ## Kaynaklar
 
 - TFF maç detayları / public='Resmi federasyon maç verisi' (SCRAPING, risk=MEDIUM, license=VERIFY_TERMS): Süper Lig 306 maç
-- TFF oyuncu profilleri / public='Resmi federasyon oyuncu profili' (SCRAPING, risk=MEDIUM, license=VERIFY_TERMS): İşlenen lig profil havuzu 891 profil; lig snapshot içi eşleşme ayrıca ölçülür
+- TFF oyuncu profilleri / public='Resmi federasyon oyuncu profili' (SCRAPING, risk=MEDIUM, license=VERIFY_TERMS): İşlenen lig profil havuzu 894 profil; lig snapshot içi eşleşme ayrıca ölçülür
 - Transfermarkt kadro sayfası / public='Piyasa değeri ve kadro profili' (SCRAPING, risk=HIGH, license=VERIFY_TERMS_BEFORE_COMMERCIAL_USE): Süper Lig 2025/26: 18 kulüp kadrosu, pozisyon ve piyasa değeri
 - Oyuncu uygunluk sinyalleri / public='Model türetilmiş uygunluk sinyali' (DERIVED+MANUAL, risk=MEDIUM, license=DERIVED_FROM_INTERNAL_DATA_AND_MANUAL_VERIFICATION): Beşiktaş 2025/26 kart cezası çıkarımı + manuel sakat/cezalı override dosyası
 - Türk spor haber RSS akışı / public='Güncel spor haber bağlamı' (RSS_NEWS, risk=MEDIUM, license=VERIFY_TERMS_AND_QUOTE_LIMITS): 236 ham haber; 329 ilgili analiz; 17 transfer iddiası

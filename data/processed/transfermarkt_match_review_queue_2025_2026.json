@@ -1,9 +1,9 @@
 {
   "summary": {
-    "tff_profiles": 891,
+    "tff_profiles": 894,
     "tm_clubs": 18,
     "tm_players": 817,
-    "snapshot_in_scope_tff_profiles": 596,
+    "snapshot_in_scope_tff_profiles": 599,
     "matched_profiles": 620,
     "verified_matched_profiles": 620,
     "in_scope_verified_matched_profiles": 547,
@@ -11,14 +11,14 @@
     "manual_alias_pending_network_verification": 4,
     "operationally_mapped_profiles": 624,
     "operational_in_scope_mapped_profiles": 551,
-    "unmatched_profiles": 267,
-    "overall_match_rate": 0.696,
-    "in_scope_match_rate": 0.918,
-    "operational_mapping_rate": 0.7,
-    "operational_in_scope_mapping_rate": 0.924,
+    "unmatched_profiles": 270,
+    "overall_match_rate": 0.694,
+    "in_scope_match_rate": 0.913,
+    "operational_mapping_rate": 0.698,
+    "operational_in_scope_mapping_rate": 0.92,
     "scout_blocking_unmatched": 0,
     "category_counts": {
-      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 43,
+      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 46,
       "SAME_CLUB_NAME_REVIEW": 1,
       "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 1,
       "OUT_OF_SNAPSHOT_CLUB": 222
@@ -27,7 +27,7 @@
       "HIGH_USAGE_UNRESOLVED": 17,
       "ROTATION_USAGE_UNRESOLVED": 9,
       "OUT_OF_SNAPSHOT": 222,
-      "NO_MATCH_ACTIVITY": 19
+      "NO_MATCH_ACTIVITY": 22
     },
     "rule": "Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz."
   },
@@ -100,15 +100,15 @@
     },
     {
       "team": "GENÇLERBİRLİĞİ",
-      "tff_profiles": 42,
+      "tff_profiles": 44,
       "tm_players": 48,
       "matched_profiles": 40,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 2,
-      "match_rate": 0.952,
-      "operational_mapping_rate": 0.952,
+      "unmatched_profiles": 4,
+      "match_rate": 0.909,
+      "operational_mapping_rate": 0.909,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 2
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 4
       }
     },
     {
@@ -174,15 +174,15 @@
     },
     {
       "team": "RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ",
-      "tff_profiles": 31,
+      "tff_profiles": 32,
       "tm_players": 32,
       "matched_profiles": 29,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 2,
-      "match_rate": 0.935,
-      "operational_mapping_rate": 0.935,
+      "unmatched_profiles": 3,
+      "match_rate": 0.906,
+      "operational_mapping_rate": 0.906,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 2
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 3
       }
     },
     {
@@ -4412,6 +4412,22 @@
       "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
     },
     {
+      "player_id": "2118278",
+      "tff_name": "BATIN EFE SARSMAZ",
+      "tff_club": "GENÇLERBİRLİĞİ",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
       "player_id": "2153967",
       "tff_name": "EMİR ARSLAN",
       "tff_club": "GENÇLERBİRLİĞİ",
@@ -4433,6 +4449,22 @@
         "score": 0.8,
         "common_tokens": []
       },
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2121571",
+      "tff_name": "RAMAZAN ÖNDER",
+      "tff_club": "GENÇLERBİRLİĞİ",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
       "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
     },
     {
@@ -4487,6 +4519,22 @@
       "player_id": "2182761",
       "tff_name": "HULİSİ DESTİCİ",
       "tff_club": "KOCAELİSPOR",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2036937",
+      "tff_name": "YİĞİT FİDAN",
+      "tff_club": "RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ",
       "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
       "priority_rank": 4,
       "blocks_scout_review": false,
