@@ -1,6 +1,6 @@
 # Haber / Sakat-Cezalı Bağlam Snapshot
 
-- Oluşturma: 2026-12-04T05:00:17.994035+00:00
+- Oluşturma: 2026-12-05T12:55:51.950058+00:00
 - Kaynak: 2
 - Başarılı: 2
 - Sinyal: 3
