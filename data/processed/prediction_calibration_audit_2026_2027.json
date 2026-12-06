@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:57:52.832170",
+  "generated_at": "2026-12-06T20:25:59.931874",
   "season": "2026-2027",
   "sample_size": 121,
   "diagnostic_only": true,
@@ -81,6 +81,56 @@
           "away": 19
         }
       }
+    },
+    "pick_comparison": {
+      "archive": {
+        "matches": 121,
+        "excluded": 0,
+        "actual_draws": 20,
+        "changed": 19,
+        "rule_helped": 3,
+        "rule_hurt": 9,
+        "raw": {
+          "correct": 62,
+          "accuracy": 0.5124,
+          "draw_picks": 1,
+          "draws_caught": 0
+        },
+        "display": {
+          "correct": 56,
+          "accuracy": 0.4628,
+          "draw_picks": 20,
+          "draws_caught": 3
+        }
+      },
+      "locked": {
+        "matches": 11,
+        "excluded": 0,
+        "actual_draws": 3,
+        "changed": 4,
+        "rule_helped": 0,
+        "rule_hurt": 2,
+        "raw": {
+          "correct": 6,
+          "accuracy": 0.5455,
+          "draw_picks": 0,
+          "draws_caught": 0
+        },
+        "display": {
+          "correct": 4,
+          "accuracy": 0.3636,
+          "draw_picks": 4,
+          "draws_caught": 0
+        }
+      }
+    },
+    "draw_warning_experiment": {
+      "matches": 0,
+      "candidate_correct": 0,
+      "display_correct": 0,
+      "actual_draws": 0,
+      "warnings": 0,
+      "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
       "population_matches": 121,

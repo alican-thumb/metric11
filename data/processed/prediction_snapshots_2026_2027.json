@@ -27031,5 +27031,253 @@
       "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
       "published_pick": "home"
     }
+  },
+  "317902": {
+    "frozen_at": "2026-12-06T20:25:57.985383+00:00",
+    "kickoff_utc": "2026-12-07T17:00:00+00:00",
+    "teams": [
+      "KASIMPAŞA A.Ş.",
+      "GÖZTEPE A.Ş."
+    ],
+    "model_version": "poisson-elo-2026-11-v1",
+    "prediction": {
+      "expected_home_goals": 0.95,
+      "expected_away_goals": 1.31,
+      "top_scorelines": [
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.136
+        },
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.13
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "probability": 0.104
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.099
+        },
+        {
+          "score": "0-2",
+          "home_goals": 0,
+          "away_goals": 2,
+          "probability": 0.089
+        }
+      ],
+      "recommended_scoreline": {
+        "score": "0-1",
+        "home_goals": 0,
+        "away_goals": 1,
+        "probability": 0.136
+      },
+      "home_win_probability": 0.28,
+      "draw_probability": 0.258,
+      "away_win_probability": 0.461,
+      "head_to_head": {
+        "available": true,
+        "matches": 17,
+        "draw_rate": 0.176,
+        "last_meeting_date": "2026-04-12T14:00:00+00:00"
+      },
+      "transfer_signal": {
+        "home": {
+          "available": true,
+          "edge": -0.15,
+          "news_signal": null,
+          "squad_signal": {
+            "available": true,
+            "edge": -0.15,
+            "net_value_eur": -15575000,
+            "arrivals_value_eur": 0,
+            "departures_value_eur": 15575000,
+            "top_arrivals": [
+              {
+                "player": "KEVIN MOUANGA",
+                "market_value_eur": 0
+              },
+              {
+                "player": "MATEI ILIE",
+                "market_value_eur": 0
+              },
+              {
+                "player": "SALIH ARICI",
+                "market_value_eur": 0
+              },
+              {
+                "player": "OMER BAYRAM",
+                "market_value_eur": 0
+              },
+              {
+                "player": "AYBERK KARAPO",
+                "market_value_eur": 0
+              }
+            ],
+            "top_departures": [
+              {
+                "player": "IRFAN CAN KAHVECI",
+                "market_value_eur": 3000000
+              },
+              {
+                "player": "ATTILA SZALAI",
+                "market_value_eur": 2000000
+              },
+              {
+                "player": "RODRIGO BECAO",
+                "market_value_eur": 2000000
+              },
+              {
+                "player": "NICHOLAS OPOKU",
+                "market_value_eur": 1500000
+              },
+              {
+                "player": "PAPE HABIB GUEYE",
+                "market_value_eur": 1200000
+              }
+            ],
+            "pending_arrivals": [
+              {
+                "player": "JAKOB JESSEN",
+                "market_value_eur": 0
+              }
+            ]
+          }
+        },
+        "away": {
+          "available": true,
+          "edge": -0.15,
+          "news_signal": null,
+          "squad_signal": {
+            "available": true,
+            "edge": -0.15,
+            "net_value_eur": -38350000,
+            "arrivals_value_eur": 0,
+            "departures_value_eur": 38350000,
+            "top_arrivals": [
+              {
+                "player": "ARDA OZCIMEN",
+                "market_value_eur": 0
+              },
+              {
+                "player": "LUKA GUGESHASHVILI",
+                "market_value_eur": 0
+              },
+              {
+                "player": "NOAH SONKO SUNDBERG",
+                "market_value_eur": 0
+              },
+              {
+                "player": "ALEX MATOS",
+                "market_value_eur": 0
+              },
+              {
+                "player": "RICHARD AKONNOR",
+                "market_value_eur": 0
+              }
+            ],
+            "top_departures": [
+              {
+                "player": "ANTHONY DENNIS",
+                "market_value_eur": 8000000
+              },
+              {
+                "player": "EMERSONN",
+                "market_value_eur": 8000000
+              },
+              {
+                "player": "JUNIOR OLAITAN",
+                "market_value_eur": 7000000
+              },
+              {
+                "player": "AMIN CHERNI",
+                "market_value_eur": 3500000
+              },
+              {
+                "player": "FILIP KRASTEV",
+                "market_value_eur": 3000000
+              }
+            ],
+            "pending_arrivals": [
+              {
+                "player": "TINO ANJORIN",
+                "market_value_eur": 0
+              }
+            ]
+          }
+        }
+      },
+      "fixture_congestion": {
+        "home": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        }
+      },
+      "european_signal": {
+        "home": {
+          "available": false,
+          "edge": 0.0,
+          "match_count": 0
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "match_count": 0
+        }
+      },
+      "suspension_signal": {
+        "home": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        },
+        "away": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        }
+      },
+      "home_elo": 1493.5,
+      "away_elo": 1555.1,
+      "home_points_per_match": 1.25,
+      "away_points_per_match": 2.12,
+      "strength_edge": -0.37,
+      "home_xg_efficiency": null,
+      "away_xg_efficiency": null,
+      "referee_adj": 0.0,
+      "referee_cards_per_match": null,
+      "referee_goals_per_match": null
+    },
+    "raw_predicted": "away",
+    "predicted": "away",
+    "publication": {
+      "prediction_confidence": "MEDIUM",
+      "publication_decision": "NO_STRONG_PICK",
+      "publication_label": "Düşük güvenli tahmin",
+      "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
+      "published_pick": null
+    },
+    "challenger": {
+      "version": "draw-warning-v1",
+      "pick": "away",
+      "draw_warning": false
+    }
   }
 }
