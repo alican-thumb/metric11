@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:56:09.926449+00:00",
+  "generated_at": "2026-12-06T03:15:02.738072+00:00",
   "season": "2025_2026",
   "maturity_days": 14,
   "summary": {
@@ -12,11 +12,11 @@
     "measured_lead_times": 0,
     "first_seen_lead_times": 11,
     "tracked_x_sources_waiting": 20,
-    "retained_claim_observations": 5160
+    "retained_claim_observations": 5161
   },
   "provider_coverage": {
     "google_news": {
-      "articles": 156,
+      "articles": 159,
       "queries": 30,
       "successful_queries": 30
     },
@@ -36,7 +36,7 @@
       "source": "Google News / medya",
       "source_tier": "CHANNEL",
       "source_type": "media",
-      "observations": 5157,
+      "observations": 5158,
       "scoreable_claims": 1521,
       "official_conversions": 13,
       "lead_hours": [],
@@ -56,7 +56,7 @@
       "lead_time_unavailable": 2,
       "matured_unconfirmed": 1471,
       "pending_claims": 37,
-      "unresolved_claims": 3636,
+      "unresolved_claims": 3637,
       "status": "FIRST_SEEN_BOUND",
       "score": 0.7,
       "average_lead_hours": null,
@@ -509,6 +509,26 @@
       "false_alarm_proxy_pct": 100.0
     },
     {
+      "source": "Milliyet",
+      "source_tier": "MEDIA",
+      "source_type": null,
+      "observations": 130,
+      "scoreable_claims": 29,
+      "official_conversions": 0,
+      "lead_hours": [],
+      "first_seen_lead_hours": [],
+      "lead_time_unavailable": 0,
+      "matured_unconfirmed": 29,
+      "pending_claims": 0,
+      "unresolved_claims": 101,
+      "status": "PARTIAL_MEASUREMENT",
+      "score": 0.0,
+      "average_lead_hours": null,
+      "average_first_seen_lead_hours": null,
+      "official_conversion_rate_pct": 0.0,
+      "false_alarm_proxy_pct": 100.0
+    },
+    {
       "source": "Fanatik",
       "source_tier": "MEDIA",
       "source_type": "google_news",
@@ -521,26 +541,6 @@
       "matured_unconfirmed": 38,
       "pending_claims": 0,
       "unresolved_claims": 91,
-      "status": "PARTIAL_MEASUREMENT",
-      "score": 0.0,
-      "average_lead_hours": null,
-      "average_first_seen_lead_hours": null,
-      "official_conversion_rate_pct": 0.0,
-      "false_alarm_proxy_pct": 100.0
-    },
-    {
-      "source": "Milliyet",
-      "source_tier": "MEDIA",
-      "source_type": null,
-      "observations": 129,
-      "scoreable_claims": 29,
-      "official_conversions": 0,
-      "lead_hours": [],
-      "first_seen_lead_hours": [],
-      "lead_time_unavailable": 0,
-      "matured_unconfirmed": 29,
-      "pending_claims": 0,
-      "unresolved_claims": 100,
       "status": "PARTIAL_MEASUREMENT",
       "score": 0.0,
       "average_lead_hours": null,
@@ -7789,7 +7789,7 @@
     {
       "name": "Ekrem Konur",
       "google_query": "Ekrem Konur Süper Lig transfer",
-      "indexed_results": 3,
+      "indexed_results": 2,
       "query_error": null,
       "attributed_observations": 0,
       "scoreable_claims": 0,
