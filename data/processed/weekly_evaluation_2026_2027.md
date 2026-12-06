@@ -37,6 +37,21 @@ _Model hangi tarafı seçtiğinde ne oldu? Belirli bir seçimde (ör. deplasman 
 | Beraberlik | 20 | 3/20 (%15) | 9 / 3 / 8 |
 | Deplasman | 41 | 19/41 (%46) | 14 / 8 / 19 |
 
+### Ham model ve ekrandaki seçim
+
+Ham seçim en yüksek olasılıklı sonuçtur; ekrandaki seçim karar kuralını da içerir. İkisi aynı maçlarda karşılaştırılır. Arşiv canlı test değildir ve kilitli kayıtları da içerir.
+
+| Örneklem | Maç | Ham isabet | Ekran isabeti | Ham beraberlik | Ekran beraberliği | Kuralın kazandırdığı / kaybettirdiği |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sezon arşivi | 121 | 62/121 | 56/121 | 0/20 | 3/20 | 3 / 9 (19 farklı seçim) |
+| Maç öncesi kilitli | 11 | 6/11 | 4/11 | 0/3 | 0/3 | 0 / 2 (4 farklı seçim) |
+
+Eşleşmeyen veya eksik seçim: arşiv 0, kilitli 0.
+
+### Beraberlik uyarısı deneyi
+
+Henüz sonuçlanmış deney maçı yok.
+
 [Olasılık kovaları ve seçici yayın politikası →](prediction_calibration_audit_2026_2027.html)
 
 ## Hafta 14 — 1/4 isabet (%25)

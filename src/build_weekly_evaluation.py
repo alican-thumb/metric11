@@ -90,6 +90,7 @@ def _evaluate_match(m: dict) -> dict | None:
         "publication_decision": m.get("publication_decision"),
         "published_pick": m.get("published_pick"),
         "publication_is_prospective": bool(m.get("publication_is_prospective")),
+        "challenger": m.get("challenger"),
         "home_win_probability": m.get("home_win_probability"),
         "draw_probability": m.get("draw_probability"),
         "away_win_probability": m.get("away_win_probability"),
@@ -178,6 +179,53 @@ def _selective_publication_summary(evaluations: list[dict], *, prospective_only:
     }
 
 
+def _compare_picks(evaluations: list[dict], *, locked_only: bool) -> dict:
+    outcomes = {"home", "draw", "away"}
+    population = [row for row in evaluations if not locked_only or row.get("publication_is_prospective")]
+    paired = [row for row in population
+              if all(row.get(key) in outcomes for key in ("actual", "raw_predicted", "predicted"))]
+    changed = [row for row in paired if row["raw_predicted"] != row["predicted"]]
+    draws = sum(row["actual"] == "draw" for row in paired)
+
+    def metrics(key: str) -> dict:
+        correct = sum(row[key] == row["actual"] for row in paired)
+        draw_picks = sum(row[key] == "draw" for row in paired)
+        draws_caught = sum(row[key] == row["actual"] == "draw" for row in paired)
+        return {"correct": correct, "accuracy": round(correct / len(paired), 4) if paired else None,
+                "draw_picks": draw_picks, "draws_caught": draws_caught}
+
+    return {
+        "matches": len(paired),
+        "excluded": len(population) - len(paired),
+        "actual_draws": draws,
+        "changed": len(changed),
+        "rule_helped": sum(row["predicted"] == row["actual"] for row in changed),
+        "rule_hurt": sum(row["raw_predicted"] == row["actual"] for row in changed),
+        "raw": metrics("raw_predicted"),
+        "display": metrics("predicted"),
+    }
+
+
+def _summarize_challenger(evaluations: list[dict]) -> dict:
+    cohort = []
+    for row in evaluations:
+        candidate = row.get("challenger") or {}
+        if (row.get("publication_is_prospective")
+                and candidate.get("version") == "draw-warning-v1"
+                and candidate.get("pick") in ("home", "draw", "away")
+                and row.get("predicted") in ("home", "draw", "away")):
+            cohort.append(row)
+    flagged = [row for row in cohort if row["challenger"]["draw_warning"]]
+    return {
+        "matches": len(cohort),
+        "candidate_correct": sum(row["challenger"]["pick"] == row["actual"] for row in cohort),
+        "display_correct": sum(row["predicted"] == row["actual"] for row in cohort),
+        "actual_draws": sum(row["actual"] == "draw" for row in cohort),
+        "warnings": len(flagged),
+        "correct_warnings": sum(row["actual"] == "draw" for row in flagged),
+    }
+
+
 def _summarize(evaluations: list[dict]) -> dict:
     total = len(evaluations)
     correct = sum(1 for e in evaluations if e["correct"])
@@ -202,6 +250,11 @@ def _summarize(evaluations: list[dict]) -> dict:
         "log_loss": round(sum(log_loss(e) for e in evaluations) / total, 4) if total else None,
         "confidence_breakdown": _confidence_breakdown(evaluations),
         "pick_side_breakdown": _pick_side_breakdown(evaluations),
+        "pick_comparison": {
+            "archive": _compare_picks(evaluations, locked_only=False),
+            "locked": _compare_picks(evaluations, locked_only=True),
+        },
+        "draw_warning_experiment": _summarize_challenger(evaluations),
         # Diagnostic mevcut politikanın geçmiş maçlara uygulanmış görünümüdür.
         # Prospective ise yalnız kararın maç oynanmadan önce snapshot'a kilitlendiği
         # yeni maçları ölçer ve ürün iddialarında kullanılacak asıl metriktir.
@@ -300,10 +353,34 @@ def _pick_side_lines(breakdown: dict) -> list[str]:
     return lines
 
 
+def _pick_comparison_lines(comparison: dict) -> list[str]:
+    lines = [
+        "### Ham model ve ekrandaki seçim",
+        "",
+        "Ham seçim en yüksek olasılıklı sonuçtur; ekrandaki seçim karar kuralını da içerir. "
+        "İkisi aynı maçlarda karşılaştırılır. Arşiv canlı test değildir ve kilitli kayıtları da içerir.",
+        "",
+        "| Örneklem | Maç | Ham isabet | Ekran isabeti | Ham beraberlik | Ekran beraberliği | Kuralın kazandırdığı / kaybettirdiği |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    for key, label in (("archive", "Sezon arşivi"), ("locked", "Maç öncesi kilitli")):
+        row = comparison[key]
+        n, draws = row["matches"], row["actual_draws"]
+        raw, display = row["raw"], row["display"]
+        lines.append(
+            f"| {label} | {n} | {raw['correct']}/{n} | {display['correct']}/{n} | "
+            f"{raw['draws_caught']}/{draws} | {display['draws_caught']}/{draws} | "
+            f"{row['rule_helped']} / {row['rule_hurt']} ({row['changed']} farklı seçim) |"
+        )
+    return lines + ["", f"Eşleşmeyen veya eksik seçim: arşiv {comparison['archive']['excluded']}, "
+                    f"kilitli {comparison['locked']['excluded']}.", ""]
+
+
 def build_markdown(payload: dict) -> str:
     s = payload["summary"]
     diagnostic = s.get("selective_publication_diagnostic", {})
     prospective = s.get("selective_publication_prospective", {})
+    experiment = s.get("draw_warning_experiment", {})
     lines = [
         "# 2026-27 Süper Lig — Haftalık Tahmin Karnesi",
         "",
@@ -347,6 +424,15 @@ def build_markdown(payload: dict) -> str:
         "kaldıkça fikstür sayfasında bu bant \"Kararsız\" olarak gösterilir._",
         "",
         *_pick_side_lines(s.get("pick_side_breakdown", {})),
+        "",
+        *(_pick_comparison_lines(s["pick_comparison"]) if "pick_comparison" in s else []),
+        "### Beraberlik uyarısı deneyi",
+        "",
+        (f"Maçtan önce kilitlenen {experiment['matches']} maçta aday {experiment['candidate_correct']}, "
+         f"mevcut kural {experiment['display_correct']} kez tuttu. "
+         f"{experiment['warnings']} uyarının {experiment['correct_warnings']} tanesi doğru; "
+         f"toplam gerçek beraberlik {experiment['actual_draws']}."
+         if experiment.get("matches") else "Henüz sonuçlanmış deney maçı yok."),
         "",
         "[Olasılık kovaları ve seçici yayın politikası →](prediction_calibration_audit_2026_2027.html)",
         "",

@@ -24,6 +24,38 @@ def prediction(home: float, draw: float, away: float) -> dict:
 
 
 class PredictionPublicationTests(unittest.TestCase):
+    def test_draw_warning_experiment_excludes_unlocked_and_legacy_rows(self):
+        candidate = fixtures.draw_warning_challenger("home", "draw")
+        self.assertEqual(candidate["pick"], "home")
+        self.assertTrue(candidate["draw_warning"])
+        row = {"actual": "draw", "predicted": "draw", "challenger": candidate}
+        rows = [row, {**row, "publication_is_prospective": True},
+                {**row, "publication_is_prospective": True, "challenger": None}]
+        for match in rows:
+            match.update(prediction(.45, .35, .20), correct=True)
+        self.assertEqual(_summarize(rows)["draw_warning_experiment"], {
+            "matches": 1, "candidate_correct": 0, "display_correct": 1,
+            "actual_draws": 1, "warnings": 1, "correct_warnings": 1,
+        })
+
+    def test_paired_comparison_counts_gains_losses_and_missing_picks(self):
+        rows = [
+            {"actual": "draw", "raw_predicted": "home", "predicted": "draw", "publication_is_prospective": True},
+            {"actual": "away", "raw_predicted": "away", "predicted": "draw", "publication_is_prospective": True},
+            {"actual": "home", "raw_predicted": "away", "predicted": "draw"},
+            {"actual": "draw", "raw_predicted": None, "predicted": "draw", "publication_is_prospective": True},
+        ]
+        for row in rows:
+            row["correct"] = row["actual"] == row["predicted"]
+            row.update(prediction(.4, .3, .3))
+        comparison = _summarize(rows)["pick_comparison"]
+        self.assertEqual(comparison["archive"]["changed"], 3)
+        locked = comparison["locked"]
+        self.assertEqual((locked["matches"], locked["excluded"], locked["actual_draws"]), (2, 1, 1))
+        self.assertEqual((locked["rule_helped"], locked["rule_hurt"]), (1, 1))
+        self.assertEqual(locked["display"]["draws_caught"], 1)
+        self.assertEqual(locked["raw"]["draws_caught"], 0)
+
     def test_result_hit_is_not_an_exact_score_hit(self):
         match = {"actual_score": "1 - 0", "predicted": "home", "is_played": True, **prediction(.6, .2, .2)}
         rows = [_evaluate_match({**match, "recommended_scoreline": {"score": score}})
@@ -48,12 +80,16 @@ class PredictionPublicationTests(unittest.TestCase):
                     schedule.write_text(json.dumps({"weeks": [{"week": 1, "matches": [match]}]}))
                     return fixtures.build_predictions()["weeks"][0]["matches"][0]
 
-                self.assertTrue(run()["publication_is_prospective"])
+                first = run()
+                self.assertTrue(first["publication_is_prospective"])
+                self.assertEqual(first["challenger"]["pick"], first["raw_predicted"])
                 self.assertTrue(run()["publication_is_prospective"])
                 self.assertEqual(model.call_count, 1)
                 match["score"] = "1-0"
                 clock.return_value = now + timedelta(hours=4)
-                self.assertTrue(run()["publication_is_prospective"])
+                settled = run()
+                self.assertTrue(settled["publication_is_prospective"])
+                self.assertEqual(settled["challenger"], first["challenger"])
                 self.assertEqual(model.call_count, 1)
                 match["score"] = "-"
                 match["date_time"] = "30.11.2026 - 17:00"

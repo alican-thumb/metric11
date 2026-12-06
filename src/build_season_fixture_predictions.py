@@ -159,6 +159,14 @@ def _utc_now() -> datetime:
     return datetime.now(timezone.utc)
 
 
+def draw_warning_challenger(raw_pick: str, display_pick: str) -> dict:
+    return {
+        "version": "draw-warning-v1",
+        "pick": raw_pick,
+        "draw_warning": display_pick == "draw" and raw_pick != "draw",
+    }
+
+
 def build_predictions() -> dict:
     fixture_payload = json.loads(FIXTURE_PATH.read_text(encoding="utf-8"))
     history_matches = normalize_matches(
@@ -274,6 +282,9 @@ def build_predictions() -> dict:
                     "predicted": predicted,
                     "publication": publication,
                 }
+                if in_window:
+                    frozen["challenger"] = draw_warning_challenger(raw_predicted, predicted)
+            is_prospective = valid_prematch_lock(frozen or {}, kickoff, teams)
             week_matches.append({
                 "match_id": m["match_id"],
                 "date_time": m.get("date_time") or "",
@@ -284,7 +295,8 @@ def build_predictions() -> dict:
                 "data_confidence": "PLAYED" if is_played else ("LOW_NEW_TEAM" if is_new else confidence_label(prediction)),
                 "raw_predicted": raw_predicted,
                 "predicted": predicted,
-                "publication_is_prospective": valid_prematch_lock(frozen or {}, kickoff, teams),
+                "publication_is_prospective": is_prospective,
+                "challenger": frozen.get("challenger") if frozen and is_prospective else None,
                 **publication,
                 **prediction,
             })

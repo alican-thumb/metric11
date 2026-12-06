@@ -118,7 +118,11 @@ def collect(
                         "measurement": stale.get("measurement"),
                         "visitors": stale.get("visitors", 0),
                         "pageviews": stale.get("pageviews", 0),
-                        "last_successful_at": (previous or {}).get("generated_at"),
+                        "last_successful_at": (
+                            (previous or {}).get("generated_at")
+                            if stale["status"] == "connected"
+                            else stale.get("last_successful_at")
+                        ),
                     }
                 )
             rows.append(error)

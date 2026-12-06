@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:37:26.620664",
+  "generated_at": "2026-12-06T20:41:12.489255",
   "season": "2026-2027",
   "summary": {
     "evaluated_matches": 121,
@@ -79,6 +79,56 @@
           "away": 19
         }
       }
+    },
+    "pick_comparison": {
+      "archive": {
+        "matches": 121,
+        "excluded": 0,
+        "actual_draws": 20,
+        "changed": 19,
+        "rule_helped": 3,
+        "rule_hurt": 9,
+        "raw": {
+          "correct": 62,
+          "accuracy": 0.5124,
+          "draw_picks": 1,
+          "draws_caught": 0
+        },
+        "display": {
+          "correct": 56,
+          "accuracy": 0.4628,
+          "draw_picks": 20,
+          "draws_caught": 3
+        }
+      },
+      "locked": {
+        "matches": 11,
+        "excluded": 0,
+        "actual_draws": 3,
+        "changed": 4,
+        "rule_helped": 0,
+        "rule_hurt": 2,
+        "raw": {
+          "correct": 6,
+          "accuracy": 0.5455,
+          "draw_picks": 0,
+          "draws_caught": 0
+        },
+        "display": {
+          "correct": 4,
+          "accuracy": 0.3636,
+          "draw_picks": 4,
+          "draws_caught": 0
+        }
+      }
+    },
+    "draw_warning_experiment": {
+      "matches": 0,
+      "candidate_correct": 0,
+      "display_correct": 0,
+      "actual_draws": 0,
+      "warnings": 0,
+      "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
       "population_matches": 121,
@@ -179,6 +229,56 @@
           }
         }
       },
+      "pick_comparison": {
+        "archive": {
+          "matches": 4,
+          "excluded": 0,
+          "actual_draws": 2,
+          "changed": 1,
+          "rule_helped": 0,
+          "rule_hurt": 1,
+          "raw": {
+            "correct": 2,
+            "accuracy": 0.5,
+            "draw_picks": 0,
+            "draws_caught": 0
+          },
+          "display": {
+            "correct": 1,
+            "accuracy": 0.25,
+            "draw_picks": 1,
+            "draws_caught": 0
+          }
+        },
+        "locked": {
+          "matches": 4,
+          "excluded": 0,
+          "actual_draws": 2,
+          "changed": 1,
+          "rule_helped": 0,
+          "rule_hurt": 1,
+          "raw": {
+            "correct": 2,
+            "accuracy": 0.5,
+            "draw_picks": 0,
+            "draws_caught": 0
+          },
+          "display": {
+            "correct": 1,
+            "accuracy": 0.25,
+            "draw_picks": 1,
+            "draws_caught": 0
+          }
+        }
+      },
+      "draw_warning_experiment": {
+        "matches": 0,
+        "candidate_correct": 0,
+        "display_correct": 0,
+        "actual_draws": 0,
+        "warnings": 0,
+        "correct_warnings": 0
+      },
       "selective_publication_diagnostic": {
         "population_matches": 4,
         "published_matches": 1,
@@ -213,6 +313,7 @@
         "publication_decision": "WEAK",
         "published_pick": null,
         "publication_is_prospective": true,
+        "challenger": null,
         "home_win_probability": 0.441,
         "draw_probability": 0.289,
         "away_win_probability": 0.27
@@ -233,6 +334,7 @@
         "publication_decision": "PUBLISH",
         "published_pick": "home",
         "publication_is_prospective": true,
+        "challenger": null,
         "home_win_probability": 0.523,
         "draw_probability": 0.31,
         "away_win_probability": 0.168
@@ -253,6 +355,7 @@
         "publication_decision": "NO_STRONG_PICK",
         "published_pick": null,
         "publication_is_prospective": true,
+        "challenger": null,
         "home_win_probability": 0.729,
         "draw_probability": 0.174,
         "away_win_probability": 0.096
@@ -273,6 +376,7 @@
         "publication_decision": "NO_STRONG_PICK",
         "published_pick": null,
         "publication_is_prospective": true,
+        "challenger": null,
         "home_win_probability": 0.233,
         "draw_probability": 0.268,
         "away_win_probability": 0.499
@@ -361,6 +465,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 4,
+            "changed": 1,
+            "rule_helped": 1,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 3,
+              "accuracy": 0.3333,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 4,
+              "accuracy": 0.4444,
+              "draw_picks": 1,
+              "draws_caught": 1
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 4,
@@ -395,6 +549,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.546,
           "draw_probability": 0.22,
           "away_win_probability": 0.234
@@ -415,6 +570,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.378,
           "draw_probability": 0.279,
           "away_win_probability": 0.342
@@ -435,6 +591,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.446,
           "draw_probability": 0.223,
           "away_win_probability": 0.332
@@ -455,6 +612,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.301,
           "draw_probability": 0.231,
           "away_win_probability": 0.467
@@ -475,6 +633,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.226,
           "draw_probability": 0.198,
           "away_win_probability": 0.576
@@ -495,6 +654,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.662,
           "draw_probability": 0.212,
           "away_win_probability": 0.126
@@ -515,6 +675,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.415,
           "draw_probability": 0.25,
           "away_win_probability": 0.334
@@ -535,6 +696,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.539,
           "draw_probability": 0.224,
           "away_win_probability": 0.237
@@ -555,6 +717,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.411,
           "draw_probability": 0.191,
           "away_win_probability": 0.398
@@ -642,6 +805,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 2,
+              "accuracy": 0.2222,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 2,
+              "accuracy": 0.2222,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 2,
@@ -676,6 +889,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.232,
           "draw_probability": 0.217,
           "away_win_probability": 0.551
@@ -696,6 +910,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.414,
           "draw_probability": 0.218,
           "away_win_probability": 0.368
@@ -716,6 +931,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.459,
           "draw_probability": 0.246,
           "away_win_probability": 0.295
@@ -736,6 +952,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.602,
           "draw_probability": 0.182,
           "away_win_probability": 0.215
@@ -756,6 +973,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.235,
           "draw_probability": 0.227,
           "away_win_probability": 0.538
@@ -776,6 +994,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.484,
           "draw_probability": 0.245,
           "away_win_probability": 0.27
@@ -796,6 +1015,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.299,
           "draw_probability": 0.256,
           "away_win_probability": 0.446
@@ -816,6 +1036,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.483,
           "draw_probability": 0.196,
           "away_win_probability": 0.32
@@ -836,6 +1057,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.252,
           "draw_probability": 0.265,
           "away_win_probability": 0.483
@@ -923,6 +1145,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 2,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 3,
@@ -957,6 +1229,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.595,
           "draw_probability": 0.214,
           "away_win_probability": 0.191
@@ -977,6 +1250,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.399,
           "draw_probability": 0.261,
           "away_win_probability": 0.341
@@ -997,6 +1271,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.388,
           "draw_probability": 0.206,
           "away_win_probability": 0.406
@@ -1017,6 +1292,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.603,
           "draw_probability": 0.157,
           "away_win_probability": 0.24
@@ -1037,6 +1313,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.437,
           "draw_probability": 0.266,
           "away_win_probability": 0.297
@@ -1057,6 +1334,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.632,
           "draw_probability": 0.201,
           "away_win_probability": 0.167
@@ -1077,6 +1355,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.317,
           "draw_probability": 0.26,
           "away_win_probability": 0.423
@@ -1097,6 +1376,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.471,
           "draw_probability": 0.248,
           "away_win_probability": 0.281
@@ -1117,6 +1397,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.538,
           "draw_probability": 0.225,
           "away_win_probability": 0.236
@@ -1204,6 +1485,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 1,
+            "changed": 1,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 2,
+              "accuracy": 0.2222,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 2,
+              "accuracy": 0.2222,
+              "draw_picks": 1,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 0,
@@ -1238,6 +1569,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.365,
           "draw_probability": 0.221,
           "away_win_probability": 0.414
@@ -1258,6 +1590,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.348,
           "draw_probability": 0.239,
           "away_win_probability": 0.413
@@ -1278,6 +1611,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.45,
           "draw_probability": 0.246,
           "away_win_probability": 0.303
@@ -1298,6 +1632,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.329,
           "draw_probability": 0.262,
           "away_win_probability": 0.409
@@ -1318,6 +1653,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.334,
           "draw_probability": 0.236,
           "away_win_probability": 0.43
@@ -1338,6 +1674,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.299,
           "draw_probability": 0.258,
           "away_win_probability": 0.442
@@ -1358,6 +1695,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.377,
           "draw_probability": 0.253,
           "away_win_probability": 0.37
@@ -1378,6 +1716,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.371,
           "draw_probability": 0.277,
           "away_win_probability": 0.352
@@ -1398,6 +1737,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.513,
           "draw_probability": 0.225,
           "away_win_probability": 0.262
@@ -1485,6 +1825,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 2,
+            "changed": 1,
+            "rule_helped": 1,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 2,
+              "accuracy": 0.2222,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 3,
+              "accuracy": 0.3333,
+              "draw_picks": 1,
+              "draws_caught": 1
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 3,
@@ -1519,6 +1909,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.668,
           "draw_probability": 0.192,
           "away_win_probability": 0.14
@@ -1539,6 +1930,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.458,
           "draw_probability": 0.242,
           "away_win_probability": 0.3
@@ -1559,6 +1951,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.443,
           "draw_probability": 0.214,
           "away_win_probability": 0.342
@@ -1579,6 +1972,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.356,
           "draw_probability": 0.287,
           "away_win_probability": 0.357
@@ -1599,6 +1993,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.316,
           "draw_probability": 0.233,
           "away_win_probability": 0.451
@@ -1619,6 +2014,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.526,
           "draw_probability": 0.246,
           "away_win_probability": 0.228
@@ -1639,6 +2035,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.32,
           "draw_probability": 0.243,
           "away_win_probability": 0.436
@@ -1659,6 +2056,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.663,
           "draw_probability": 0.198,
           "away_win_probability": 0.139
@@ -1679,6 +2077,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.232,
           "draw_probability": 0.155,
           "away_win_probability": 0.613
@@ -1766,6 +2165,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 2,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 4,
+              "accuracy": 0.4444,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 4,
+              "accuracy": 0.4444,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 4,
@@ -1800,6 +2249,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.573,
           "draw_probability": 0.253,
           "away_win_probability": 0.173
@@ -1820,6 +2270,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.538,
           "draw_probability": 0.208,
           "away_win_probability": 0.254
@@ -1840,6 +2291,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.462,
           "draw_probability": 0.278,
           "away_win_probability": 0.26
@@ -1860,6 +2312,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.211,
           "draw_probability": 0.208,
           "away_win_probability": 0.581
@@ -1880,6 +2333,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.422,
           "draw_probability": 0.224,
           "away_win_probability": 0.355
@@ -1900,6 +2354,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.66,
           "draw_probability": 0.189,
           "away_win_probability": 0.151
@@ -1920,6 +2375,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.28,
           "draw_probability": 0.231,
           "away_win_probability": 0.489
@@ -1940,6 +2396,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.481,
           "draw_probability": 0.223,
           "away_win_probability": 0.296
@@ -1960,6 +2417,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.434,
           "draw_probability": 0.208,
           "away_win_probability": 0.358
@@ -2047,6 +2505,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 3,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 4,
@@ -2081,6 +2589,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.541,
           "draw_probability": 0.211,
           "away_win_probability": 0.248
@@ -2101,6 +2610,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.258,
           "draw_probability": 0.224,
           "away_win_probability": 0.518
@@ -2121,6 +2631,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.574,
           "draw_probability": 0.248,
           "away_win_probability": 0.178
@@ -2141,6 +2652,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.222,
           "draw_probability": 0.23,
           "away_win_probability": 0.547
@@ -2161,6 +2673,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.197,
           "draw_probability": 0.179,
           "away_win_probability": 0.623
@@ -2181,6 +2694,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.259,
           "draw_probability": 0.251,
           "away_win_probability": 0.49
@@ -2201,6 +2715,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.317,
           "draw_probability": 0.233,
           "away_win_probability": 0.45
@@ -2221,6 +2736,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.575,
           "draw_probability": 0.241,
           "away_win_probability": 0.184
@@ -2241,6 +2757,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.351,
           "draw_probability": 0.221,
           "away_win_probability": 0.427
@@ -2328,6 +2845,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 2,
+            "rule_helped": 0,
+            "rule_hurt": 1,
+            "raw": {
+              "correct": 8,
+              "accuracy": 0.8889,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 7,
+              "accuracy": 0.7778,
+              "draw_picks": 2,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 2,
@@ -2362,6 +2929,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.461,
           "draw_probability": 0.258,
           "away_win_probability": 0.281
@@ -2382,6 +2950,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.586,
           "draw_probability": 0.23,
           "away_win_probability": 0.185
@@ -2402,6 +2971,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.702,
           "draw_probability": 0.2,
           "away_win_probability": 0.098
@@ -2422,6 +2992,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.279,
           "draw_probability": 0.244,
           "away_win_probability": 0.477
@@ -2442,6 +3013,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.616,
           "draw_probability": 0.224,
           "away_win_probability": 0.16
@@ -2462,6 +3034,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.572,
           "draw_probability": 0.236,
           "away_win_probability": 0.192
@@ -2482,6 +3055,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.426,
           "draw_probability": 0.288,
           "away_win_probability": 0.286
@@ -2502,6 +3076,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.375,
           "draw_probability": 0.281,
           "away_win_probability": 0.344
@@ -2522,6 +3097,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.407,
           "draw_probability": 0.262,
           "away_win_probability": 0.332
@@ -2609,6 +3185,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 2,
+            "rule_helped": 0,
+            "rule_hurt": 1,
+            "raw": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 5,
+              "accuracy": 0.5556,
+              "draw_picks": 2,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 3,
@@ -2643,6 +3269,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.375,
           "draw_probability": 0.313,
           "away_win_probability": 0.312
@@ -2663,6 +3290,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.085,
           "draw_probability": 0.209,
           "away_win_probability": 0.706
@@ -2683,6 +3311,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.476,
           "draw_probability": 0.306,
           "away_win_probability": 0.218
@@ -2703,6 +3332,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.133,
           "draw_probability": 0.207,
           "away_win_probability": 0.66
@@ -2723,6 +3353,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.338,
           "draw_probability": 0.335,
           "away_win_probability": 0.327
@@ -2743,6 +3374,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.378,
           "draw_probability": 0.22,
           "away_win_probability": 0.402
@@ -2763,6 +3395,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.188,
           "draw_probability": 0.242,
           "away_win_probability": 0.57
@@ -2783,6 +3416,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.604,
           "draw_probability": 0.224,
           "away_win_probability": 0.171
@@ -2803,6 +3437,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.415,
           "draw_probability": 0.256,
           "away_win_probability": 0.329
@@ -2890,6 +3525,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 2,
+            "changed": 2,
+            "rule_helped": 1,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 4,
+              "accuracy": 0.4444,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 5,
+              "accuracy": 0.5556,
+              "draw_picks": 2,
+              "draws_caught": 1
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 3,
@@ -2924,6 +3609,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.201,
           "draw_probability": 0.239,
           "away_win_probability": 0.561
@@ -2944,6 +3630,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.373,
           "draw_probability": 0.259,
           "away_win_probability": 0.368
@@ -2964,6 +3651,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.464,
           "draw_probability": 0.328,
           "away_win_probability": 0.209
@@ -2984,6 +3672,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.52,
           "draw_probability": 0.258,
           "away_win_probability": 0.222
@@ -3004,6 +3693,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.848,
           "draw_probability": 0.119,
           "away_win_probability": 0.033
@@ -3024,6 +3714,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.656,
           "draw_probability": 0.238,
           "away_win_probability": 0.107
@@ -3044,6 +3735,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.482,
           "draw_probability": 0.288,
           "away_win_probability": 0.229
@@ -3064,6 +3756,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.333,
           "draw_probability": 0.26,
           "away_win_probability": 0.406
@@ -3084,6 +3777,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.271,
           "draw_probability": 0.345,
           "away_win_probability": 0.384
@@ -3171,6 +3865,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 2,
+            "rule_helped": 0,
+            "rule_hurt": 1,
+            "raw": {
+              "correct": 5,
+              "accuracy": 0.5556,
+              "draw_picks": 1,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 4,
+              "accuracy": 0.4444,
+              "draw_picks": 3,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 4,
@@ -3205,6 +3949,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.284,
           "draw_probability": 0.317,
           "away_win_probability": 0.4
@@ -3225,6 +3970,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.093,
           "draw_probability": 0.2,
           "away_win_probability": 0.707
@@ -3245,6 +3991,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.166,
           "draw_probability": 0.352,
           "away_win_probability": 0.482
@@ -3265,6 +4012,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.282,
           "draw_probability": 0.236,
           "away_win_probability": 0.482
@@ -3285,6 +4033,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.607,
           "draw_probability": 0.227,
           "away_win_probability": 0.166
@@ -3305,6 +4054,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.314,
           "draw_probability": 0.355,
           "away_win_probability": 0.331
@@ -3325,6 +4075,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.352,
           "draw_probability": 0.261,
           "away_win_probability": 0.388
@@ -3345,6 +4096,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.1,
           "draw_probability": 0.214,
           "away_win_probability": 0.686
@@ -3365,6 +4117,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.599,
           "draw_probability": 0.207,
           "away_win_probability": 0.194
@@ -3452,6 +4205,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 1,
+            "changed": 3,
+            "rule_helped": 0,
+            "rule_hurt": 3,
+            "raw": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 3,
+              "accuracy": 0.3333,
+              "draw_picks": 3,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 0,
+            "excluded": 0,
+            "actual_draws": 0,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 0,
+              "accuracy": null,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 3,
@@ -3486,6 +4289,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.404,
           "draw_probability": 0.308,
           "away_win_probability": 0.288
@@ -3506,6 +4310,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.694,
           "draw_probability": 0.208,
           "away_win_probability": 0.098
@@ -3526,6 +4331,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.646,
           "draw_probability": 0.221,
           "away_win_probability": 0.133
@@ -3546,6 +4352,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.214,
           "draw_probability": 0.279,
           "away_win_probability": 0.506
@@ -3566,6 +4373,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.358,
           "draw_probability": 0.282,
           "away_win_probability": 0.36
@@ -3586,6 +4394,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.576,
           "draw_probability": 0.248,
           "away_win_probability": 0.176
@@ -3606,6 +4415,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.323,
           "draw_probability": 0.312,
           "away_win_probability": 0.365
@@ -3626,6 +4436,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.938,
           "draw_probability": 0.055,
           "away_win_probability": 0.007
@@ -3646,6 +4457,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.217,
           "draw_probability": 0.301,
           "away_win_probability": 0.482
@@ -3733,6 +4545,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 9,
+            "excluded": 0,
+            "actual_draws": 1,
+            "changed": 4,
+            "rule_helped": 0,
+            "rule_hurt": 2,
+            "raw": {
+              "correct": 6,
+              "accuracy": 0.6667,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 4,
+              "accuracy": 0.4444,
+              "draw_picks": 4,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 7,
+            "excluded": 0,
+            "actual_draws": 1,
+            "changed": 3,
+            "rule_helped": 0,
+            "rule_hurt": 1,
+            "raw": {
+              "correct": 4,
+              "accuracy": 0.5714,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 3,
+              "accuracy": 0.4286,
+              "draw_picks": 3,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 9,
           "published_matches": 1,
@@ -3767,6 +4629,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.279,
           "draw_probability": 0.275,
           "away_win_probability": 0.446
@@ -3787,6 +4650,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": false,
+          "challenger": null,
           "home_win_probability": 0.385,
           "draw_probability": 0.321,
           "away_win_probability": 0.294
@@ -3807,6 +4671,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.227,
           "draw_probability": 0.339,
           "away_win_probability": 0.433
@@ -3827,6 +4692,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.113,
           "draw_probability": 0.205,
           "away_win_probability": 0.682
@@ -3847,6 +4713,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.385,
           "draw_probability": 0.3,
           "away_win_probability": 0.316
@@ -3867,6 +4734,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "away",
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.12,
           "draw_probability": 0.235,
           "away_win_probability": 0.646
@@ -3887,6 +4755,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.588,
           "draw_probability": 0.266,
           "away_win_probability": 0.146
@@ -3907,6 +4776,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.333,
           "draw_probability": 0.274,
           "away_win_probability": 0.393
@@ -3927,6 +4797,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.398,
           "draw_probability": 0.237,
           "away_win_probability": 0.364
@@ -4014,6 +4885,56 @@
             }
           }
         },
+        "pick_comparison": {
+          "archive": {
+            "matches": 4,
+            "excluded": 0,
+            "actual_draws": 2,
+            "changed": 1,
+            "rule_helped": 0,
+            "rule_hurt": 1,
+            "raw": {
+              "correct": 2,
+              "accuracy": 0.5,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 1,
+              "accuracy": 0.25,
+              "draw_picks": 1,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 4,
+            "excluded": 0,
+            "actual_draws": 2,
+            "changed": 1,
+            "rule_helped": 0,
+            "rule_hurt": 1,
+            "raw": {
+              "correct": 2,
+              "accuracy": 0.5,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 1,
+              "accuracy": 0.25,
+              "draw_picks": 1,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
         "selective_publication_diagnostic": {
           "population_matches": 4,
           "published_matches": 1,
@@ -4048,6 +4969,7 @@
           "publication_decision": "WEAK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.441,
           "draw_probability": 0.289,
           "away_win_probability": 0.27
@@ -4068,6 +4990,7 @@
           "publication_decision": "PUBLISH",
           "published_pick": "home",
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.523,
           "draw_probability": 0.31,
           "away_win_probability": 0.168
@@ -4088,6 +5011,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.729,
           "draw_probability": 0.174,
           "away_win_probability": 0.096
@@ -4108,6 +5032,7 @@
           "publication_decision": "NO_STRONG_PICK",
           "published_pick": null,
           "publication_is_prospective": true,
+          "challenger": null,
           "home_win_probability": 0.233,
           "draw_probability": 0.268,
           "away_win_probability": 0.499

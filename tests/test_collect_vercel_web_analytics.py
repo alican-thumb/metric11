@@ -49,6 +49,9 @@ class VercelAnalyticsCollectorTests(unittest.TestCase):
         self.assertEqual(prediction["visitors"], 3)
         self.assertEqual(prediction["error_code"], 404)
         self.assertNotIn("project_id", prediction)
+        fetch.side_effect = urllib.error.HTTPError("url", 404, "Not Found", {}, None)
+        retry = collect("team", token="token", previous=payload)
+        self.assertEqual(retry["projects"][1]["last_successful_at"], previous["generated_at"])
 
     @patch("src.collect_vercel_web_analytics.fetch_with_token")
     def test_uses_project_specific_token_when_configured(self, fetch):
