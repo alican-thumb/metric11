@@ -3,7 +3,7 @@
 - Analiz edilen takım: 18
 - Toplam pozisyon ihtiyacı: 49
 - Toplam oyuncu önerisi: 147
-- Acil transfer ihtiyacı olan takım: 6
+- Acil transfer ihtiyacı olan takım: 5
 - Serbest transfer fırsatı: 12 oyuncu
 - Müzakere penceresi (1 yıl kalan): 0 oyuncu
 - Yayın kuralı: Rol önerileri yalnızca dış profil pozisyonu rol ile eşleşen oyuncuları içerir.
@@ -13,21 +13,21 @@
 | Sıra | Takım | Öncelik | Skor | Puan/maç | Attığı gol/maç | Yediği gol/maç | İhtiyaç |
 |------|-------|------|------|-----|----|----|---------|
 | 1 | İKAS EYÜPSPOR | ACİL | 92.8 | 0.231 | 0.308 | 2.769 | Kaleci / istikrar |
-| 2 | GAZİANTEP FUTBOL KULÜBÜ A.Ş. | ACİL | 72.5 | 0.615 | 0.769 | 1.692 | Kaleci / istikrar |
+| 2 | GAZİANTEP FUTBOL KULÜBÜ A.Ş. | ACİL | 73.9 | 0.571 | 0.714 | 1.714 | Kaleci / istikrar |
 | 3 | GENÇLERBİRLİĞİ | ACİL | 59.7 | 1.077 | 1.077 | 1.846 | Santrfor / skor yükü |
 | 4 | SAMSUNSPOR A.Ş. | ACİL | 57.5 | 0.769 | 1.154 | 2.231 | Kaleci / istikrar |
-| 5 | CORENDON ALANYASPOR | ACİL | 57.3 | 0.923 | 0.846 | 1.692 | 8 numara / fizik motoru |
-| 6 | TÜMOSAN KONYASPOR | ACİL | 56.8 | 0.846 | 0.769 | 1.462 | 6 numara / savunma emniyeti |
+| 5 | CORENDON ALANYASPOR | ACİL | 56.6 | 0.929 | 0.857 | 1.643 | 8 numara / fizik motoru |
+| 6 | TÜMOSAN KONYASPOR | YÜKSEK | 52.7 | 1.0 | 0.857 | 1.357 | 6 numara / savunma emniyeti |
 | 7 | ERZURUMSPOR FK | YÜKSEK | 49.8 | 1.077 | 0.769 | 1.615 | Kaleci / istikrar |
 | 8 | KASIMPAŞA A.Ş. | YÜKSEK | 48.1 | 1.769 | 1.615 | 1.154 | Kaleci / istikrar |
 | 9 | ÇAYKUR RİZESPOR A.Ş. | YÜKSEK | 48.1 | 1.429 | 1.429 | 1.5 | Kaleci / istikrar |
 | 10 | ÇORUM FK | YÜKSEK | 43.4 | 1.231 | 1.769 | 2.0 | Kaleci / istikrar |
 | 11 | GÖZTEPE A.Ş. | YÜKSEK | 41.5 | 1.385 | 1.769 | 1.538 | 6 numara / savunma emniyeti |
 | 12 | KOCAELİSPOR | YÜKSEK | 38.1 | 1.769 | 1.231 | 0.846 | Santrfor / skor yükü |
-| 13 | RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ | NORMAL | 27.6 | 1.769 | 2.154 | 1.538 | Sol açık / çizgi kırıcı |
-| 14 | AMED SFK | NORMAL | 21.4 | 2.0 | 2.308 | 1.385 | Kaleci / istikrar |
+| 13 | RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ | NORMAL | 28.9 | 1.714 | 2.143 | 1.571 | Sol açık / çizgi kırıcı |
+| 14 | AMED SFK | NORMAL | 22.9 | 1.929 | 2.214 | 1.357 | Kaleci / istikrar |
 | 15 | BEŞİKTAŞ A.Ş. | NORMAL | 20.3 | 2.0 | 2.154 | 1.154 | Sol açık / çizgi kırıcı |
-| 16 | FENERBAHÇE A.Ş. | STABİL | 17.8 | 1.769 | 2.615 | 0.923 | Sol açık / çizgi kırıcı |
+| 16 | FENERBAHÇE A.Ş. | STABİL | 19.7 | 1.714 | 2.571 | 1.0 | Sol açık / çizgi kırıcı |
 | 17 | GALATASARAY A.Ş. | STABİL | 13.2 | 2.5 | 2.357 | 1.357 | Sol açık / çizgi kırıcı |
 | 18 | TRABZONSPOR A.Ş. | STABİL | 9.1 | 2.385 | 2.154 | 0.615 | Sol açık / çizgi kırıcı |
 
@@ -83,33 +83,33 @@ Zayıf nokta: son bölüm gol yeme riski, skor üretim sorunu, deplasman zayıf,
      → Savunma kırılgan (maç başına 2.769 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
 
 ### GAZİANTEP FUTBOL KULÜBÜ A.Ş.  [ACİL]
-*0.615 puan/maç | maç başına 0.769 attı | maç başına 1.692 yedi*
+*0.571 puan/maç | maç başına 0.714 attı | maç başına 1.714 yedi*
 
 Zayıf nokta: savunma kırılgan, son bölüm gol yeme riski, kart baskısı, düşük şut baskısı
 
-**Kaleci / istikrar** — Savunma kırılganlığında kaleci istikrarı önceliği; GA ortalaması 1.692 — güvenilir kaleci pozisyonu kritik.
+**Kaleci / istikrar** — Savunma kırılganlığında kaleci istikrarı önceliği; GA ortalaması 1.714 — güvenilir kaleci pozisyonu kritik.
   1. MARIO RICARDO DA SILVA VELHO (GENÇLERBİRLİĞİ) | 28y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 24.4
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Kaleci / istikrar ihtiyacı net. Velho: 23 maç. Bu yaz serbest kalıyor (~-5ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - Kaleci / istikrar ihtiyacı net. Velho: 23 maç. Bu yaz serbest kalıyor (~-5ay) — bonussuz transfer fırsatı.
   2. MAHMUT ERTUĞRUL TAŞKIRAN (ERZURUMSPOR FK) | 37y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 22.7
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Kaleci / istikrar ihtiyacı net. Taşkiran: 20 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 37 yaş — deneyim katkısı, kısa dönem çözüm.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - Kaleci / istikrar ihtiyacı net. Taşkiran: 20 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 37 yaş — deneyim katkısı, kısa dönem çözüm.
   3. MUHAMMED ŞENGEZER (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | PREMİUM TRANSFER | MEDIUM | skor 16.5
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Kaleci / istikrar ihtiyacı net. Şengezer: 33 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - Kaleci / istikrar ihtiyacı net. Şengezer: 33 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
-**Stoper / hava ve temas** — Savunma kırılganlığı için temas/hava üstünlüğü; mevcut GA 1.692.
+**Stoper / hava ve temas** — Savunma kırılganlığı için temas/hava üstünlüğü; mevcut GA 1.714.
   1. NUNO MIGUEL REIS LIMA (CORENDON ALANYASPOR) | 25y | 1 gol | SERBEST TRANSFER FIRSATI | FREE | skor 30.3
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Stoper / hava ve temas ihtiyacı net. Lima: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - Stoper / hava ve temas ihtiyacı net. Lima: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   2. JAYDEN QUINN OOSTERWOLDE (FENERBAHÇE A.Ş.) | 25y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 29.2
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Stoper / hava ve temas ihtiyacı net. Oosterwolde: 29 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - Stoper / hava ve temas ihtiyacı net. Oosterwolde: 29 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
   3. JEROME OPOKU (İSTANBUL BAŞAKŞEHİR FK) | 28y | 1 gol | SERBEST TRANSFER FIRSATI | FREE | skor 28.8
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Stoper / hava ve temas ihtiyacı net. Opoku: 1 gol, 31 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - Stoper / hava ve temas ihtiyacı net. Opoku: 1 gol, 31 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
 
 **6 numara / savunma emniyeti** — Savunma önü emniyet ve kart baskısını düşürecek denge profili gerekir.
   1. FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) | 24y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 32.2
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   2. ANTHONY JUNIOR DENNIS (GÖZTEPE A.Ş.) | 22y | 3 gol | SERBEST TRANSFER FIRSATI | FREE | skor 32.1
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Dennis: 3 gol, 29 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 22 yaş, uzun vadeli yatırım profili.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Dennis: 3 gol, 29 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 22 yaş, uzun vadeli yatırım profili.
   3. GAİUS ABRAHAM JERED MAKOUTA (CORENDON ALANYASPOR) | 29y | 1 gol | SERBEST TRANSFER FIRSATI | FREE | skor 28.4
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.714 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
 
 ### GENÇLERBİRLİĞİ  [ACİL]
 *1.077 puan/maç | maç başına 1.077 attı | maç başına 1.846 yedi*
@@ -170,62 +170,62 @@ Zayıf nokta: son bölüm gol yeme riski
      → Savunma kırılgan (maç başına 2.231 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
 
 ### CORENDON ALANYASPOR  [ACİL]
-*0.923 puan/maç | maç başına 0.846 attı | maç başına 1.692 yedi*
+*0.929 puan/maç | maç başına 0.857 attı | maç başına 1.643 yedi*
 
 Zayıf nokta: deplasman zayıf, düşük şut baskısı
 
 **8 numara / fizik motoru** — Son bölüm gol yeme ve deplasman kırılganlığı için tempo taşıyan merkez oyuncu gerekir.
   1. KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 23y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 34.6
-     → Gol üretimi zayıf (maç başına 0.846 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Kozlowski: 6 gol, 30 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 23 yaş, uzun vadeli yatırım profili.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Kozlowski: 6 gol, 30 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 23 yaş, uzun vadeli yatırım profili.
   2. FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) | 24y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 33.4
-     → Gol üretimi zayıf (maç başına 0.846 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   3. ALEXANDRU IULIAN MAXIM (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 36y | 5 gol | SERBEST TRANSFER FIRSATI | FREE | skor 30.9
-     → Gol üretimi zayıf (maç başına 0.846 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Maxim: 5 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 36 yaş — deneyim katkısı, kısa dönem çözüm.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Maxim: 5 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 36 yaş — deneyim katkısı, kısa dönem çözüm.
 
 **Sol açık / çizgi kırıcı** — Deplasman veya üretim zafiyetinde çizgi kıran/taşıyıcı hücum profili gerekir.
   1. DORGELES NENE (FENERBAHÇE A.Ş.) | 23y | 10 gol | PREMİUM TRANSFER | HIGH | skor 24.2
-     → Gol üretimi zayıf (maç başına 0.846 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Nene: 10 gol, 16 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Nene: 10 gol, 16 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
   2. ERNEST MUÇİ (TRABZONSPOR A.Ş.) | 25y | 11 gol | PREMİUM TRANSFER | MEDIUM | skor 22.6
-     → Gol üretimi zayıf (maç başına 0.846 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Muçi̇: 11 gol, 22 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Muçi̇: 11 gol, 22 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. BARIŞ ALPER YILMAZ (GALATASARAY A.Ş.) | 26y | 8 gol | PREMİUM TRANSFER | MEDIUM | skor 22.3
-     → Gol üretimi zayıf (maç başına 0.846 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 **Bek / çift yönlü koridor** — Kanat savunması ve geçiş gücünü aynı anda destekleyecek çift yönlü bek profili gerekir.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Operi: 22 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.643 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Operi: 22 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   2. ARDA OKAN KURTULAN (GÖZTEPE A.Ş.) | 23y | 4 gol | PREMİUM TRANSFER | HIGH | skor 16.9
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Kurtulan: 4 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
+     → Savunma kırılgan (maç başına 1.643 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Kurtulan: 4 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
   3. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
-     → Savunma kırılgan (maç başına 1.692 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+     → Savunma kırılgan (maç başına 1.643 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
-### TÜMOSAN KONYASPOR  [ACİL]
-*0.846 puan/maç | maç başına 0.769 attı | maç başına 1.462 yedi*
+### TÜMOSAN KONYASPOR  [YÜKSEK]
+*1.0 puan/maç | maç başına 0.857 attı | maç başına 1.357 yedi*
 
 Zayıf nokta: kart baskısı, düşük şut baskısı
 
 **6 numara / savunma emniyeti** — Savunma önü emniyet ve kart baskısını düşürecek denge profili gerekir.
   1. FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) | 24y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 32.2
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - 6 numara / savunma emniyeti pozisyonunda yaratıcılık gerekiyor. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 6 numara / savunma emniyeti pozisyonunda yaratıcılık gerekiyor. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   2. ANTHONY JUNIOR DENNIS (GÖZTEPE A.Ş.) | 22y | 3 gol | SERBEST TRANSFER FIRSATI | FREE | skor 32.1
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - 6 numara / savunma emniyeti pozisyonunda yaratıcılık gerekiyor. Dennis: 3 gol, 29 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 22 yaş, uzun vadeli yatırım profili.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 6 numara / savunma emniyeti pozisyonunda yaratıcılık gerekiyor. Dennis: 3 gol, 29 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 22 yaş, uzun vadeli yatırım profili.
   3. GAİUS ABRAHAM JERED MAKOUTA (CORENDON ALANYASPOR) | 29y | 1 gol | SERBEST TRANSFER FIRSATI | FREE | skor 28.4
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - 6 numara / savunma emniyeti pozisyonunda yaratıcılık gerekiyor. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 6 numara / savunma emniyeti pozisyonunda yaratıcılık gerekiyor. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
 
 **8 numara / fizik motoru** — Son bölüm gol yeme ve deplasman kırılganlığı için tempo taşıyan merkez oyuncu gerekir.
   1. KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 23y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 34.6
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Kozlowski: 6 gol, 30 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 23 yaş, uzun vadeli yatırım profili.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Kozlowski: 6 gol, 30 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 23 yaş, uzun vadeli yatırım profili.
   2. FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) | 24y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 33.4
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   3. ALEXANDRU IULIAN MAXIM (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 36y | 5 gol | SERBEST TRANSFER FIRSATI | FREE | skor 30.9
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Maxim: 5 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 36 yaş — deneyim katkısı, kısa dönem çözüm.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - 8 numara / fizik motoru pozisyonunda yaratıcılık gerekiyor. Maxim: 5 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 36 yaş — deneyim katkısı, kısa dönem çözüm.
 
 **Sol açık / çizgi kırıcı** — Deplasman veya üretim zafiyetinde çizgi kıran/taşıyıcı hücum profili gerekir.
   1. DORGELES NENE (FENERBAHÇE A.Ş.) | 23y | 10 gol | PREMİUM TRANSFER | HIGH | skor 24.2
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Nene: 10 gol, 16 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Nene: 10 gol, 16 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
   2. ERNEST MUÇİ (TRABZONSPOR A.Ş.) | 25y | 11 gol | PREMİUM TRANSFER | MEDIUM | skor 22.6
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Muçi̇: 11 gol, 22 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Muçi̇: 11 gol, 22 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. BARIŞ ALPER YILMAZ (GALATASARAY A.Ş.) | 26y | 8 gol | PREMİUM TRANSFER | MEDIUM | skor 22.3
-     → Gol üretimi zayıf (maç başına 0.769 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+     → Gol üretimi zayıf (maç başına 0.857 gol attı) - Sol açık / çizgi kırıcı pozisyonunda yaratıcılık gerekiyor. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### ERZURUMSPOR FK  [YÜKSEK]
 *1.077 puan/maç | maç başına 0.769 attı | maç başına 1.615 yedi*
@@ -402,7 +402,7 @@ Zayıf nokta: skor üretim sorunu, deplasman zayıf, hücum verimsizliği
      → Skor üretim sorunu sorunu var; 8 numara / fizik motoru bu açığı kapatacak. Maxim: 5 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı. 36 yaş — deneyim katkısı, kısa dönem çözüm.
 
 ### RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ  [NORMAL]
-*1.769 puan/maç | maç başına 2.154 attı | maç başına 1.538 yedi*
+*1.714 puan/maç | maç başına 2.143 attı | maç başına 1.571 yedi*
 
 Zayıf nokta: kadro derinliği sınırlı
 
@@ -423,7 +423,7 @@ Zayıf nokta: kadro derinliği sınırlı
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### AMED SFK  [NORMAL]
-*2.0 puan/maç | maç başına 2.308 attı | maç başına 1.385 yedi*
+*1.929 puan/maç | maç başına 2.214 attı | maç başına 1.357 yedi*
 
 Zayıf nokta: yeni lig takımı
 
@@ -473,7 +473,7 @@ Zayıf nokta: kadro derinliği sınırlı
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### FENERBAHÇE A.Ş.  [STABİL]
-*1.769 puan/maç | maç başına 2.615 attı | maç başına 0.923 yedi*
+*1.714 puan/maç | maç başına 2.571 attı | maç başına 1.0 yedi*
 
 Zayıf nokta: kadro derinliği sınırlı
 
