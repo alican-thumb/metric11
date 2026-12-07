@@ -1,17 +1,28 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-07T11:31:27.978824+00:00
-Toplam ilgili haber: 22
+Üretim zamanı: 2026-12-07T14:42:58.200614+00:00
+Toplam ilgili haber: 31
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [Galatasaray'ın AEK maçı kadrosu açıklandı](https://www.aksam.com.tr/spor/galatasarayin-aek-maci-kadrosu-aciklandi/haber-1720430) — Aksam Spor · 2026-12-07T17:23:00+03:00 · turnuva=CL · kulüp=Galatasaray
+- [UEFA'dan Halil Umut Meler'e görev](https://www.sabah.com.tr/spor/futbol/2026/12/07/uefadan-halil-umut-melere-gorev) — Sabah Spor · 2026-12-07T16:51:09+03:00 · turnuva=CL · kulüp=—
+- [Trabzonspor, Jablonec maçı hazırlıklarına başladı](https://www.sabah.com.tr/spor/futbol/2026/12/07/trabzonspor-jablonec-maci-hazirliklarina-basladi) — Sabah Spor · 2026-12-07T16:43:34+03:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Galatasaray'ın AEK maçı kamp kadrosu açıklandı! İki önemli eksik](https://www.takvim.com.tr/spor/galatasaray/2026/12/07/galatasarayin-aek-maci-kamp-kadrosu-aciklandi) — Takvim Spor · 2026-12-07T16:24:54+03:00 · turnuva=CL · kulüp=Galatasaray
+- [UEFA'dan Fatih Terim'e görev](https://www.aa.com.tr/tr/spor/uefadan-fatih-terime-gorev/4150546) — Anadolu Ajansı Spor · 2026-12-07T16:19:01+03:00 · turnuva=CL · kulüp=—
+- [UEFA'dan Fatih Terim'e görev](https://www.sabah.com.tr/spor/futbol/2026/12/07/uefadan-fatih-terime-gorev) — Sabah Spor · 2026-12-07T16:15:37+03:00 · turnuva=CL · kulüp=—
+- [LASK-Fenerbahçe maçını Portekizli hakem Joao Pinheiro yönetecek](https://www.aa.com.tr/tr/spor/lask-fenerbahce-macini-portekizli-hakem-joao-pinheiro-yonetecek/4150458) — Anadolu Ajansı Spor · 2026-12-07T15:01:12+03:00 · turnuva=CL · kulüp=Fenerbahçe
+- [Hakem Halil Umut Meler, PSV-Atletico Madrid maçında görev alacak](https://www.aa.com.tr/tr/spor/hakem-halil-umut-meler-psv-atletico-madrid-macinda-gorev-alacak/4150449) — Anadolu Ajansı Spor · 2026-12-07T14:57:01+03:00 · turnuva=CL · kulüp=—
 - [Galatasaray, AEK maçına hazır](https://www.sabah.com.tr/spor/futbol/2026/12/07/galatasaray-aek-macina-hazir) — Sabah Spor · 2026-12-07T14:01:37+03:00 · turnuva=CL · kulüp=Galatasaray
-- [Galatasaray, Avrupa'da Yunan ekiplerine üstünlük sağladı](https://www.aksam.com.tr/spor/galatasaray-avrupada-yunan-ekiplerine-ustunluk-sagladi/haber-1720366) — Aksam Spor · 2026-12-07T14:00:00+03:00 · turnuva=CL · kulüp=Galatasaray
-- [LASK-Fenerbahçe maçının hakemi belli oldu](https://www.aksam.com.tr/spor/lask-fenerbahce-macinin-hakemi-belli-oldu/haber-1720360) — Aksam Spor · 2026-12-07T13:35:00+03:00 · turnuva=CL · kulüp=Fenerbahçe
+- [UEFA'dan Terim'e Devler Ligi'nde görev!](https://www.haberturk.com/spor/uefa-dan-fatih-terim-e-gorev-3933037) — Haberturk Spor · 2026-12-07T14:01:05+00:00 · turnuva=CL · kulüp=—
+- [UEFA'dan Fatih Terim'e görev!](https://www.hurriyet.com.tr/sporarena/uefadan-fatih-terime-gorev-43405178) — Hürriyet Spor · 2026-12-07T13:37:25+00:00 · turnuva=CL · kulüp=—
+- [Galatasaray'ın kamp kadrosu belli oldu](https://www.haberturk.com/spor/galatasaray-in-aek-maci-kamp-kadrosu-belli-oldu-3933041) — Haberturk Spor · 2026-12-07T13:35:05+00:00 · turnuva=CL · kulüp=Galatasaray
+- [Galatasaray'ın AEK maçı kamp kadrosu belli oldu](https://www.hurriyet.com.tr/sporarena/galatasarayin-aek-maci-kamp-kadrosu-belli-oldu-43405134) — Hürriyet Spor · 2026-12-07T13:22:00+00:00 · turnuva=CL · kulüp=Galatasaray
+- [G.Saray'dan Yunan takımlarına üstünlük!](https://www.haberturk.com/spor/galatasaray-dan-avrupa-kupalarinda-yunanistan-takimlarina-ustunluk-3932981) — Haberturk Spor · 2026-12-07T12:22:39+00:00 · turnuva=CL · kulüp=Galatasaray
 - [Galatasaray, Avrupa kupalarında Yunanistan temsilcilerine üstünlük sağladı](https://www.aa.com.tr/tr/spor/galatasaray-avrupa-kupalarinda-yunanistan-temsilcilerine-ustunluk-sagladi/4150218) — Anadolu Ajansı Spor · 2026-12-07T11:59:50+03:00 · turnuva=— · kulüp=Galatasaray
-- [Galatasaray, Avrupa kupalarında Yunanistan temsilcilerine üstünlük sağladı](https://www.sabah.com.tr/spor/futbol/2026/12/07/galatasaray-avrupa-kupalarinda-yunanistan-temsilcilerine-ustunluk-sagladi) — Sabah Spor · 2026-12-07T11:58:56+03:00 · turnuva=CL · kulüp=Galatasaray
-- [Galatasaray, Şampiyonlar Ligi'nde bir ilki başarmaya çok yakın](https://www.sabah.com.tr/spor/futbol/2026/12/07/galatasaray-sampiyonlar-liginde-bir-ilki-basarmaya-cok-yakin) — Sabah Spor · 2026-12-07T11:48:10+03:00 · turnuva=CL · kulüp=Galatasaray
+- [UEFA'dan Halil Umut Meler'e görev!](https://www.haberturk.com/spor/uefa-dan-halil-umut-meler-e-gorev-3933004) — Haberturk Spor · 2026-12-07T11:59:29+00:00 · turnuva=CL · kulüp=—
+- [UEFA'dan Halil Umut Meler'e kritik görev!](https://www.hurriyet.com.tr/sporarena/uefadan-halil-umut-melere-kritik-gorev-43404948) — Hürriyet Spor · 2026-12-07T11:55:29+00:00 · turnuva=CL · kulüp=—
 - [Galatasaray, Şampiyonlar Ligi'nde bir ilki başarmaya çok yakın](https://www.aa.com.tr/tr/spor/galatasaray-sampiyonlar-liginde-bir-ilki-basarmaya-cok-yakin/4150183) — Anadolu Ajansı Spor · 2026-12-07T11:36:20+03:00 · turnuva=CL · kulüp=Galatasaray
 - [Türkiye'den 2 kulübün katılacağı CEV Erkekler Şampiyonlar Ligi'nin 68. sezonu başlıyor](https://www.aa.com.tr/tr/spor/turkiyeden-2-kulubun-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor/4150178) — Anadolu Ajansı Spor · 2026-12-07T11:32:48+03:00 · turnuva=CL · kulüp=Galatasaray
 - [Galatasaray, AEK maçında çifte rekor peşinde](https://www.cnnturk.com/spor/futbol/galatasaray-aek-macinda-cifte-rekor-pesinde-3502872) — CNN Türk Spor · 2026-12-07T11:06:31+00:00 · turnuva=CL · kulüp=Galatasaray
@@ -24,7 +35,5 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Galatasaray, Şampiyonlar Ligi'nde bir ilki başarmaya çok yakın - Sabah](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdE9pNENOZzAwN2RUSWliU2dqYmFLSHpoMkU3SVIyZEpjWHZsZ0RiYXp2dVl3NUZqSFpIRDFHdzhHVFdtN3pWblMyZF8tejVCSDBETHVjd2VNVXFaMkxQUklKRzRwY3RqTW1qUW5UZGpocFF6bGdrR1p1QURzS3lWUW5ESG5VWGpRSmhVRmIyYUtZSFhadERTelZiQnAzTllRYV9qX3ZyaWhjMFU10gGvAUFVX3lxTE5BNElFNV91T25ONlhGNkkzNUNPbGxSbkowX1d3NUwxMnJrTHFTU01DWVViS0xqRDVWSHExT24zcFJhd0pzZGxqeG5Xdy1PQlRUNDhwSy1pSFhHQmxPREtlcVA1R1duQzZMTlM3NVRSSTFZTTdaTlJvbHBUamtSbXBhM2hodnN6SmVhYWZ2RVNZWnZ0dEZSY3ZPenhfOUpWeWk0bExUbHJuQUpTVWN2M1k?oc=5) — Sabah · 2026-12-07T08:48:14+00:00 · turnuva=CL · kulüp=Galatasaray
 - [Devler Ligi'nde 6. hafta heyecanı!](https://www.haberturk.com/spor/sampiyonlar-ligi-nde-6-hafta-heyecani-3932912) — Haberturk Spor · 2026-12-07T07:58:34+00:00 · turnuva=CL · kulüp=Galatasaray, Fenerbahçe
 - [ŞAMPİYONLAR LİGİ 6. HAFTA MAÇ PROGRAMI: UEFA Şampiyonlar Ligi'nde 6. Hafta Maçları Ne Zaman? Galatasaray ve Fenerbahçe Maçları Ne Zaman Oynanacak?](https://www.cnnturk.com/spor/futbol/sampiyonlar-ligi-6-hafta-mac-programi-uefa-sampiyonlar-liginde-6-hafta-maclari-ne-zaman-galatasaray-ve-fenerbahce-maclari-ne-3501282) — CNN Türk Spor · 2026-12-06T17:51:34+00:00 · turnuva=CL · kulüp=Galatasaray, Fenerbahçe
-- [AEK - Galatasaray maçını İsviçreli Scharer yönetecek](https://www.cnnturk.com/spor/futbol/aek-galatasaray-macini-isvicreli-scharer-yonetecek-3502432) — CNN Türk Spor · 2026-12-06T12:33:33+00:00 · turnuva=CL · kulüp=Galatasaray
-- [AEK - Galatasaray maçının hakemi açıklandı](https://www.hurriyet.com.tr/sporarena/aek-galatasaray-macinin-hakemi-aciklandi-43403453) — Hürriyet Spor · 2026-12-06T09:27:43+00:00 · turnuva=CL · kulüp=Galatasaray
 - [ZTK'da 5. tur eşleşmeleri belli oldu! İşte 4 büyüklerin rakipleri](https://www.takvim.com.tr/turkiye-kupa/2026/12/04/ziraat-turkiye-kupasi-5-tur-kura-cekimi) — Takvim Spor · 2026-12-04T11:30:09+03:00 · turnuva=— · kulüp=Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor, Başakşehir
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor

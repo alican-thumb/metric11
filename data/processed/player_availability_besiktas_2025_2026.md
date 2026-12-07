@@ -6,8 +6,13 @@
 - Otomatik ceza sinyali: 14
 - Manuel kayıt: 0
 - Güncel haber/sakat-cezalı sinyali: 0
-- Haber istihbaratı sinyali: 0
+- Haber istihbaratı sinyali: 6
 - Not: Kırmızı/çift sarı için sonraki maç cezası varsayılır. Sarı kart birikimi 4 kartta 1 maç varsayımıdır; resmi ceza listesiyle doğrulanmalıdır.
+
+## Güncel Haber/Sakat-Cezalı Bağlamı
+
+- INJURED | DUSAN VLAHOVIC | kaynak=news_intelligence | güven=HIGH
+- INJURED | MICHAEL AMIR MURILLO BERMUDEZ | kaynak=news_intelligence | güven=HIGH
 
 ## Maç Bazlı Eksikler
 
