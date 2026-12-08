@@ -3343,7 +3343,7 @@
           "group": "",
           "matchday": 6,
           "utc_date": "2026-12-08T17:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "home": {
             "id": 94,
             "name": "Villarreal CF",
@@ -3356,7 +3356,10 @@
             "short": "SAB",
             "crest": "https://crests.football-data.org/10233.png"
           },
-          "actual_score": null,
+          "actual_score": {
+            "home": 2,
+            "away": 0
+          },
           "prediction": {
             "home_win": 0.721,
             "draw": 0.157,
@@ -3369,7 +3372,7 @@
             "lam_home": 3.231,
             "lam_away": 1.355
           },
-          "prediction_outcome": "pending"
+          "prediction_outcome": "correct"
         },
         {
           "match_id": 575414,
@@ -3377,7 +3380,7 @@
           "group": "",
           "matchday": 6,
           "utc_date": "2026-12-08T17:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "home": {
             "id": 5720,
             "name": "Viking FK",
@@ -3390,7 +3393,10 @@
             "short": "FEY",
             "crest": "https://crests.football-data.org/675.png"
           },
-          "actual_score": null,
+          "actual_score": {
+            "home": 1,
+            "away": 0
+          },
           "prediction": {
             "home_win": 0.407,
             "draw": 0.241,
@@ -3403,7 +3409,7 @@
             "lam_home": 1.978,
             "lam_away": 1.831
           },
-          "prediction_outcome": "pending"
+          "prediction_outcome": "correct"
         },
         {
           "match_id": 575415,
@@ -5175,10 +5181,10 @@
         }
       ],
       "accuracy": {
-        "finished": 90,
-        "correct": 65,
+        "finished": 92,
+        "correct": 67,
         "wrong": 25,
-        "pct": 72.2
+        "pct": 72.8
       }
     },
     "EL": {
