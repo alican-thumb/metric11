@@ -19,10 +19,10 @@
 | 5 | CORENDON ALANYASPOR | ACİL | 56.6 | 0.929 | 0.857 | 1.643 | 8 numara / fizik motoru |
 | 6 | TÜMOSAN KONYASPOR | YÜKSEK | 52.7 | 1.0 | 0.857 | 1.357 | 6 numara / savunma emniyeti |
 | 7 | ERZURUMSPOR FK | YÜKSEK | 49.5 | 1.071 | 0.857 | 1.643 | Kaleci / istikrar |
-| 8 | KASIMPAŞA A.Ş. | YÜKSEK | 48.1 | 1.769 | 1.615 | 1.154 | Kaleci / istikrar |
+| 8 | KASIMPAŞA A.Ş. | YÜKSEK | 49.2 | 1.714 | 1.571 | 1.143 | Kaleci / istikrar |
 | 9 | ÇAYKUR RİZESPOR A.Ş. | YÜKSEK | 48.1 | 1.429 | 1.429 | 1.5 | Kaleci / istikrar |
 | 10 | ÇORUM FK | YÜKSEK | 46.4 | 1.143 | 1.643 | 2.071 | Kaleci / istikrar |
-| 11 | GÖZTEPE A.Ş. | YÜKSEK | 41.5 | 1.385 | 1.769 | 1.538 | 6 numara / savunma emniyeti |
+| 11 | GÖZTEPE A.Ş. | YÜKSEK | 41.9 | 1.357 | 1.714 | 1.5 | 6 numara / savunma emniyeti |
 | 12 | KOCAELİSPOR | YÜKSEK | 39.3 | 1.714 | 1.286 | 0.929 | Santrfor / skor yükü |
 | 13 | RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ | NORMAL | 28.9 | 1.714 | 2.143 | 1.571 | Sol açık / çizgi kırıcı |
 | 14 | AMED SFK | NORMAL | 22.9 | 1.929 | 2.214 | 1.357 | Kaleci / istikrar |
@@ -257,11 +257,11 @@ Zayıf nokta: yeni lig takımı
      → Gol üretimi zayıf (maç başına 0.857 gol attı) - Santrfor / skor yükü pozisyonunda yaratıcılık gerekiyor. Osimhen: 15 gol, 19 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### KASIMPAŞA A.Ş.  [YÜKSEK]
-*1.769 puan/maç | maç başına 1.615 attı | maç başına 1.154 yedi*
+*1.714 puan/maç | maç başına 1.571 attı | maç başına 1.143 yedi*
 
 Zayıf nokta: son bölüm gol yeme riski, kart baskısı, skor üretim sorunu, deplasman zayıf, hücum verimsizliği
 
-**Kaleci / istikrar** — Savunma kırılganlığında kaleci istikrarı önceliği; GA ortalaması 1.154 — güvenilir kaleci pozisyonu kritik.
+**Kaleci / istikrar** — Savunma kırılganlığında kaleci istikrarı önceliği; GA ortalaması 1.143 — güvenilir kaleci pozisyonu kritik.
   1. MARIO RICARDO DA SILVA VELHO (GENÇLERBİRLİĞİ) | 28y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 24.4
      → Son bölüm gol yeme riski sorunu var; Kaleci / istikrar bu açığı kapatacak. Velho: 23 maç. Bu yaz serbest kalıyor (~-5ay) — bonussuz transfer fırsatı.
   2. MAHMUT ERTUĞRUL TAŞKIRAN (ERZURUMSPOR FK) | 37y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 22.7
@@ -344,17 +344,17 @@ Zayıf nokta: yeni lig takımı
      → Yeni lig takımı sorunu var; Santrfor / skor yükü bu açığı kapatacak. Osimhen: 15 gol, 19 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### GÖZTEPE A.Ş.  [YÜKSEK]
-*1.385 puan/maç | maç başına 1.769 attı | maç başına 1.538 yedi*
+*1.357 puan/maç | maç başına 1.714 attı | maç başına 1.5 yedi*
 
 Zayıf nokta: kart baskısı, düşük şut baskısı
 
 **6 numara / savunma emniyeti** — Savunma önü emniyet ve kart baskısını düşürecek denge profili gerekir.
   1. FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) | 24y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 32.2
-     → Savunma kırılgan (maç başına 1.538 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.5 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Heubang: 6 gol, 27 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   2. GAİUS ABRAHAM JERED MAKOUTA (CORENDON ALANYASPOR) | 29y | 1 gol | SERBEST TRANSFER FIRSATI | FREE | skor 28.4
-     → Savunma kırılgan (maç başına 1.538 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
+     → Savunma kırılgan (maç başına 1.5 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Makouta: 1 gol, 32 maç. Bu yaz serbest kalıyor (~7ay) — bonussuz transfer fırsatı.
   3. CHRIST RAVYNEL INAO OULAI (TRABZONSPOR A.Ş.) | 20y | 2 gol | PREMİUM TRANSFER | HIGH | skor 17.9
-     → Savunma kırılgan (maç başına 1.538 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Oulai: 2 gol, 24 maç. Uzun sözleşme — yüksek bonusu göze almalı. 20 yaş, uzun vadeli yatırım profili.
+     → Savunma kırılgan (maç başına 1.5 gol yedi) - 6 numara / savunma emniyeti ihtiyacı net. Oulai: 2 gol, 24 maç. Uzun sözleşme — yüksek bonusu göze almalı. 20 yaş, uzun vadeli yatırım profili.
 
 **8 numara / fizik motoru** — Son bölüm gol yeme ve deplasman kırılganlığı için tempo taşıyan merkez oyuncu gerekir.
   1. KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 23y | 6 gol | SERBEST TRANSFER FIRSATI | FREE | skor 34.6

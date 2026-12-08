@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-08T01:55:52.452232",
+  "generated_at": "2026-12-08T15:15:04.706446",
   "season": "2026-2027",
-  "sample_size": 125,
+  "sample_size": 126,
   "diagnostic_only": true,
   "summary": {
-    "evaluated_matches": 125,
+    "evaluated_matches": 126,
     "exact_score": {
-      "evaluated": 125,
+      "evaluated": 126,
       "correct": 7,
       "missing": 0,
-      "accuracy": 0.056
+      "accuracy": 0.0556
     },
     "correct": 58,
-    "accuracy": 0.464,
-    "actual_draws": 22,
+    "accuracy": 0.4603,
+    "actual_draws": 23,
     "draws_caught": 4,
-    "draw_recall": 0.1818,
+    "draw_recall": 0.1739,
     "high_conf_matches": 51,
     "high_conf_correct": 35,
     "high_conf_accuracy": 0.6863,
-    "brier_score": 0.5927,
-    "log_loss": 0.9923,
+    "brier_score": 0.5947,
+    "log_loss": 0.9952,
     "confidence_breakdown": {
       "HIGH": {
         "matches": 51,
@@ -32,13 +32,13 @@
         "log_loss": 0.8234
       },
       "MEDIUM": {
-        "matches": 37,
+        "matches": 38,
         "correct": 10,
-        "accuracy": 0.2703,
-        "avg_stated_probability": 0.4491,
-        "calibration_gap": -0.1788,
-        "brier_score": 0.7002,
-        "log_loss": 1.1419
+        "accuracy": 0.2632,
+        "avg_stated_probability": 0.4494,
+        "calibration_gap": -0.1862,
+        "brier_score": 0.7039,
+        "log_loss": 1.1475
       },
       "LOW": {
         "matches": 37,
@@ -72,80 +72,80 @@
         }
       },
       "away": {
-        "matches": 41,
+        "matches": 42,
         "correct": 19,
-        "accuracy": 0.4634,
+        "accuracy": 0.4524,
         "actual": {
           "home": 14,
-          "draw": 8,
+          "draw": 9,
           "away": 19
         }
       }
     },
     "pick_comparison": {
       "archive": {
-        "matches": 125,
+        "matches": 126,
         "excluded": 0,
-        "actual_draws": 22,
+        "actual_draws": 23,
         "changed": 21,
         "rule_helped": 4,
         "rule_hurt": 10,
         "raw": {
           "correct": 64,
-          "accuracy": 0.512,
+          "accuracy": 0.5079,
           "draw_picks": 1,
           "draws_caught": 0
         },
         "display": {
           "correct": 58,
-          "accuracy": 0.464,
+          "accuracy": 0.4603,
           "draw_picks": 22,
           "draws_caught": 4
         }
       },
       "locked": {
-        "matches": 15,
+        "matches": 16,
         "excluded": 0,
-        "actual_draws": 5,
+        "actual_draws": 6,
         "changed": 6,
         "rule_helped": 1,
         "rule_hurt": 3,
         "raw": {
           "correct": 8,
-          "accuracy": 0.5333,
+          "accuracy": 0.5,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
           "correct": 6,
-          "accuracy": 0.4,
+          "accuracy": 0.375,
           "draw_picks": 6,
           "draws_caught": 1
         }
       }
     },
     "draw_warning_experiment": {
-      "matches": 0,
+      "matches": 1,
       "candidate_correct": 0,
       "display_correct": 0,
-      "actual_draws": 0,
+      "actual_draws": 1,
       "warnings": 0,
       "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
-      "population_matches": 125,
+      "population_matches": 126,
       "published_matches": 39,
       "correct": 27,
       "accuracy": 0.6923,
-      "coverage": 0.312,
+      "coverage": 0.3095,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 15,
+      "population_matches": 16,
       "published_matches": 4,
       "correct": 3,
       "accuracy": 0.75,
-      "coverage": 0.2667,
+      "coverage": 0.25,
       "prospective_only": true
     }
   },
@@ -197,14 +197,14 @@
     {
       "lower": 0.45,
       "upper": 0.5,
-      "matches": 23,
+      "matches": 24,
       "correct": 8,
-      "accuracy": 0.3478,
-      "avg_top_probability": 0.4732,
-      "calibration_gap": -0.1253,
+      "accuracy": 0.3333,
+      "avg_top_probability": 0.4727,
+      "calibration_gap": -0.1393,
       "accuracy_ci_95": [
-        0.1881,
-        0.5511
+        0.1797,
+        0.5329
       ]
     },
     {
@@ -236,30 +236,30 @@
   ],
   "selective_policies": [
     {
-      "matches": 106,
+      "matches": 107,
       "correct": 53,
-      "accuracy": 0.5,
-      "avg_top_probability": 0.5337,
-      "calibration_gap": -0.0337,
+      "accuracy": 0.4953,
+      "avg_top_probability": 0.533,
+      "calibration_gap": -0.0377,
       "accuracy_ci_95": [
-        0.4065,
-        0.5935
+        0.4024,
+        0.5886
       ],
       "minimum_probability": 0.4,
-      "coverage": 0.848
+      "coverage": 0.8492
     },
     {
-      "matches": 77,
+      "matches": 78,
       "correct": 43,
-      "accuracy": 0.5584,
-      "avg_top_probability": 0.5751,
-      "calibration_gap": -0.0166,
+      "accuracy": 0.5513,
+      "avg_top_probability": 0.5736,
+      "calibration_gap": -0.0223,
       "accuracy_ci_95": [
-        0.4474,
-        0.6639
+        0.4411,
+        0.6567
       ],
       "minimum_probability": 0.45,
-      "coverage": 0.616
+      "coverage": 0.619
     },
     {
       "matches": 54,
@@ -272,7 +272,7 @@
         0.7618
       ],
       "minimum_probability": 0.5,
-      "coverage": 0.432
+      "coverage": 0.4286
     },
     {
       "matches": 41,
@@ -285,7 +285,7 @@
         0.8431
       ],
       "minimum_probability": 0.55,
-      "coverage": 0.328
+      "coverage": 0.3254
     },
     {
       "matches": 27,
@@ -298,57 +298,57 @@
         0.8939
       ],
       "minimum_probability": 0.6,
-      "coverage": 0.216
+      "coverage": 0.2143
     }
   ],
   "draw_thresholds": [
     {
       "minimum_draw_probability": 0.22,
-      "flagged_matches": 91,
-      "draw_hits": 15,
-      "precision": 0.1648,
-      "recall": 0.6818,
-      "f1": 0.2655
+      "flagged_matches": 92,
+      "draw_hits": 16,
+      "precision": 0.1739,
+      "recall": 0.6957,
+      "f1": 0.2783
     },
     {
       "minimum_draw_probability": 0.25,
-      "flagged_matches": 49,
-      "draw_hits": 10,
-      "precision": 0.2041,
-      "recall": 0.4545,
-      "f1": 0.2817
+      "flagged_matches": 50,
+      "draw_hits": 11,
+      "precision": 0.22,
+      "recall": 0.4783,
+      "f1": 0.3014
     },
     {
       "minimum_draw_probability": 0.28,
       "flagged_matches": 23,
       "draw_hits": 3,
       "precision": 0.1304,
-      "recall": 0.1364,
-      "f1": 0.1333
+      "recall": 0.1304,
+      "f1": 0.1304
     },
     {
       "minimum_draw_probability": 0.3,
       "flagged_matches": 17,
       "draw_hits": 2,
       "precision": 0.1176,
-      "recall": 0.0909,
-      "f1": 0.1026
+      "recall": 0.087,
+      "f1": 0.1
     },
     {
       "minimum_draw_probability": 0.32,
       "flagged_matches": 8,
       "draw_hits": 2,
       "precision": 0.25,
-      "recall": 0.0909,
-      "f1": 0.1333
+      "recall": 0.087,
+      "f1": 0.129
     },
     {
       "minimum_draw_probability": 0.35,
       "flagged_matches": 3,
       "draw_hits": 1,
       "precision": 0.3333,
-      "recall": 0.0455,
-      "f1": 0.08
+      "recall": 0.0435,
+      "f1": 0.0769
     }
   ],
   "method_note": "Eşik taramaları aynı sezon sonuçlarında hesaplanır; üretim kuralı seçmek için değil, ileri dönük challenger deneyini tasarlamak için kullanılır."
