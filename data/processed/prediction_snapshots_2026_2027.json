@@ -27279,5 +27279,136 @@
       "pick": "away",
       "draw_warning": false
     }
+  },
+  "317915": {
+    "frozen_at": "2026-12-10T19:16:07.549749+00:00",
+    "kickoff_utc": "2026-12-11T17:00:00+00:00",
+    "teams": [
+      "ÇORUM FK",
+      "AMED SFK"
+    ],
+    "model_version": "poisson-elo-2026-11-v1",
+    "prediction": {
+      "expected_home_goals": 0.92,
+      "expected_away_goals": 1.94,
+      "top_scorelines": [
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.111
+        },
+        {
+          "score": "0-2",
+          "home_goals": 0,
+          "away_goals": 2,
+          "probability": 0.108
+        },
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.102
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "probability": 0.099
+        },
+        {
+          "score": "0-3",
+          "home_goals": 0,
+          "away_goals": 3,
+          "probability": 0.07
+        }
+      ],
+      "recommended_scoreline": {
+        "score": "0-1",
+        "home_goals": 0,
+        "away_goals": 1,
+        "probability": 0.111
+      },
+      "home_win_probability": 0.173,
+      "draw_probability": 0.215,
+      "away_win_probability": 0.612,
+      "head_to_head": {
+        "available": false,
+        "matches": 0,
+        "draw_rate": null
+      },
+      "transfer_signal": {
+        "home": {
+          "available": false,
+          "edge": 0.0
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0
+        }
+      },
+      "fixture_congestion": {
+        "home": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        }
+      },
+      "european_signal": {
+        "home": {
+          "available": false,
+          "edge": 0.0,
+          "match_count": 0
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "match_count": 0
+        }
+      },
+      "suspension_signal": {
+        "home": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        },
+        "away": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        }
+      },
+      "home_elo": 1461.8,
+      "away_elo": 1548.6,
+      "home_points_per_match": 0.62,
+      "away_points_per_match": 1.75,
+      "strength_edge": -0.59,
+      "home_xg_efficiency": null,
+      "away_xg_efficiency": null,
+      "referee_adj": 0.0,
+      "referee_cards_per_match": null,
+      "referee_goals_per_match": null
+    },
+    "raw_predicted": "away",
+    "predicted": "away",
+    "publication": {
+      "prediction_confidence": "HIGH",
+      "publication_decision": "NO_STRONG_PICK",
+      "publication_label": "Düşük güvenli tahmin",
+      "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
+      "published_pick": null
+    },
+    "challenger": {
+      "version": "draw-warning-v1",
+      "pick": "away",
+      "draw_warning": false
+    }
   }
 }
