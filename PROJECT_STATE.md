@@ -1,5 +1,7 @@
 # Futbol İstihbarat Platformu - Proje Durumu
 
+11 Aralık 2026: Gündeme responsive Haftanın Maçı modülü eklendi. Güncel fikstür ve şampiyonluk senaryoları eşleştiğinde, başlamamış maçlar arasından şampiyonluk olasılığına en büyük etkisi olan karşılaşma seçilir. İlk maç Fenerbahçe–Trabzonspor (317916); üç sonuç her iki takımın şampiyonluk ihtimalini ayrı günceller. Maç sonucu olasılığı değildir. Aynı veriyle Shorts üretmek için `python -m src.featured_match` aday JSON'unu verir; `scripts/render_matchday_short.swift` animasyon, yerel Türkçe spor bülteni anlatımı, kapak ve SRT üretir. Video yerel çıktı; YouTube'a yüklenmedi.
+
 YouTube Shorts trafik ölçümü: `/yt/sampiyonluk`, `/yt/tam-skor` ve `/yt/beraberlik` birbirinden ayrı, noindex giriş sayfalarıdır. Vercel Analytics Pages kırılımından ziyaretçi ve görüntülenme sayıları karşılaştırılır. Profildeki bağlantı ilgi çekilen konuyu gösterir; bir kişinin hangi videoyu izlediğini veya sonradan arayarak geldiğini kanıtlamaz. İlk karşılaştırmada profildeki yayın başlangıcından itibaren aynı tarih aralığı kullanılır; YouTube görüntülemeleri aynı aralıktan alınır.
 
 6 Aralık 2026, devam: draw-warning-v1 deneyi yeni maç öncesi kilitlere ham seçimi ve ayrı beraberlik uyarısını kaydeder. Ekrandaki tahmin değişmez. Karne yalnız bu deney sürümünü maç öncesinde kaydetmiş maçlarda aday/mevcut isabeti ve uyarı isabetini gösterir; eski maçlar deney örneklemine eklenmez. 105 test ve 6 alt test geçti.

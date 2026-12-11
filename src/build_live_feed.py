@@ -13,6 +13,7 @@ from pathlib import Path
 from src.config import DATA_DIR, PROCESSED_DIR, SEASON, TRANSFER_WATCH_SEASON_LABEL
 from src.html_utils import league_active, nav_links_html, telegram_cta_html
 from src.build_match_week import render_hero_html
+from src.featured_match import FEATURED_CSS, FEATURED_SCRIPT, featured_match, render_featured_match
 
 _TR_WEEKDAYS = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
 _TR_MONTHS = ["", "Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
@@ -495,6 +496,8 @@ def build_html() -> str:
     ctx      = _load(PROCESSED_DIR / f"transfer_season_context_{SEASON}.json")
     eu_pulse = _load(PROCESSED_DIR / f"european_news_pulse_{SEASON}.json")
     fixture_predictions = _load(PROCESSED_DIR / "season_fixture_predictions_2026_2027.json")
+    scenario_snapshot = _load(PROCESSED_DIR / "season_scenarios_2026_2027.json")
+    matchday = render_featured_match(featured_match(scenario_snapshot, fixture_predictions, datetime.now(timezone.utc)))
 
     transfers_all = tracker.get("transfers", [])
     player_index = _build_player_index(transfers_all)
@@ -650,14 +653,14 @@ def build_html() -> str:
   .window-banner{{padding:10px clamp(14px,3vw,32px);color:#d1fae5;font-size:13px;display:flex;align-items:center;gap:10px}}
   .window-dot{{width:8px;height:8px;border-radius:50%;flex-shrink:0;animation:pulse 2s infinite}}
   @keyframes pulse{{0%,100%{{opacity:1}}50%{{opacity:.4}}}}
-  .main{{max-width:1200px;margin:0 auto;padding:20px clamp(12px,3vw,32px) 50px;display:grid;grid-template-columns:1fr 360px;gap:24px}}
+  .main{{max-width:1200px;margin:0 auto;padding:20px clamp(12px,3vw,32px) 50px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px}}
   .panel{{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px}}
   .panel h2{{font-size:15px;font-weight:700;margin-bottom:2px;color:var(--ink)}}
   .panel .sub{{font-size:11px;color:var(--muted);margin-bottom:12px}}
   .pills{{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}}
   .see-more{{display:block;text-align:center;padding:10px;font-size:12px;color:var(--green);font-weight:600;text-decoration:none;border-top:1px solid var(--line);margin-top:8px}}
   .see-more:hover{{text-decoration:underline}}
-  @media(max-width:860px){{.main{{grid-template-columns:1fr}}}}
+  @media(max-width:860px){{.main{{grid-template-columns:minmax(0,1fr)}}}}
   @media(max-width:600px){{
     .topbar{{flex-direction:column;align-items:stretch;padding:11px 12px 0;gap:0;min-height:unset}}
     .brand{{padding-bottom:8px}}
@@ -667,6 +670,7 @@ def build_html() -> str:
     .main{{padding:12px 10px 40px}}
   }}
 </style>
+<style>{FEATURED_CSS}</style>
 </head>
 <body>
 <div class="topbar">
@@ -679,6 +683,7 @@ def build_html() -> str:
 {'</a>' if window_link else '</div>'}
 <div class="main">
   <div>
+    {matchday}
     <div style="margin-bottom:16px">{telegram_cta_html()}</div>
     {left_top_html}
     {f'''<div class="panel" style="margin-top:16px">
@@ -727,6 +732,7 @@ def build_html() -> str:
 </div>
 <footer style="text-align:center;padding:40px 16px 28px;color:#8a9e92;font-size:12px;border-top:1px solid #e2e8e4;margin-top:8px">metric11 &middot; <a href="mailto:hello@metric11.com" style="color:#8a9e92;text-decoration:none;border-bottom:1px solid #c5d4ca">hello@metric11.com</a> &middot; <a href="worldcup_2026_predictions.html" style="color:#8a9e92;text-decoration:none;border-bottom:1px solid #c5d4ca">🌍 Dünya Kupası Tahminleri</a></footer>
 <script defer src="/_vercel/insights/script.js"></script>
+{FEATURED_SCRIPT if matchday else ""}
 </body>
 </html>"""
 
