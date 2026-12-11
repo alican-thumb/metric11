@@ -1,5 +1,7 @@
 # Futbol İstihbarat Platformu - Proje Durumu
 
+YouTube Shorts trafik ölçümü: `/yt/sampiyonluk`, `/yt/tam-skor` ve `/yt/beraberlik` birbirinden ayrı, noindex giriş sayfalarıdır. Vercel Analytics Pages kırılımından ziyaretçi ve görüntülenme sayıları karşılaştırılır. Profildeki bağlantı ilgi çekilen konuyu gösterir; bir kişinin hangi videoyu izlediğini veya sonradan arayarak geldiğini kanıtlamaz. İlk karşılaştırmada profildeki yayın başlangıcından itibaren aynı tarih aralığı kullanılır; YouTube görüntülemeleri aynı aralıktan alınır.
+
 6 Aralık 2026, devam: draw-warning-v1 deneyi yeni maç öncesi kilitlere ham seçimi ve ayrı beraberlik uyarısını kaydeder. Ekrandaki tahmin değişmez. Karne yalnız bu deney sürümünü maç öncesinde kaydetmiş maçlarda aday/mevcut isabeti ve uyarı isabetini gösterir; eski maçlar deney örneklemine eklenmez. 105 test ve 6 alt test geçti.
 
 6 Aralık 2026: Haftalık karneye, aynı maçlarda ham model ile ekrandaki karar kuralını karşılaştıran arşiv ve maç öncesi kilitli örneklem tabloları eklendi. Üretim dalındaki 121 maçlık raporda ham 62, ekran 56 isabet; 19 ayrışmada kural 3 isabet kazandırdı, 9 kaybettirdi. Beraberlik yakalama ham 0/20, ekran 3/20. Kilitli 11 maçta ham 6, ekran 4; örneklem henüz küçük. Seçim kuralı değiştirilmedi, oran verisi bağlanmadı. Vercel analitik kolektöründe tekrarlanan hataların son başarılı ölçüm tarihini ileri kaydırması önlendi; alt alan erişimi hâlâ ayrı iş. 104 test ve 6 alt test geçti. Değişiklikler yerelde.
