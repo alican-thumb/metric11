@@ -1,7 +1,7 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-12T19:19:51.886913+00:00
-Toplam ilgili haber: 21
+Üretim zamanı: 2026-12-12T22:03:50.251273+00:00
+Toplam ilgili haber: 24
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
@@ -26,4 +26,7 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Spor yazarlarından Fenerbahçeli yıldıza sert eleştiri: "Sözde heybetli özde hantal"](https://www.takvim.com.tr/galeri/spor/spor-yazarlari-lask-linz-fenerbahce-macini-yorumladi) — Takvim Spor · 2026-12-10T09:16:30+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Almanya'da farklı mağlubiyet! Beşiktaş Bayer Leverkusen'e 4-0 yenildi](https://www.takvim.com.tr/spor/besiktas/2026/12/10/canli-bayer-leverkusen-besiktas-uefa-avrupa-ligi-maci) — Takvim Spor · 2026-12-10T08:10:52+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Avrupa fırtınası yine esti! Trabzonspor Konferans Ligi'nde Jablonec'i 2-0 yendi](https://www.takvim.com.tr/spor/trabzonspor/2026/12/10/canli-trabzonspor-jablonec-uefa-konferans-ligi-maci) — Takvim Spor · 2026-12-10T07:50:42+03:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Galatasaray ve Fenerbahçe tekledi! Şampiyonlar Ligi puan durumu](https://www.takvim.com.tr/galeri/spor/sampiyonlar-ligi-puan-durumu-6-hafta) — Takvim Spor · 2026-12-10T01:21:59+03:00 · turnuva=CL · kulüp=Galatasaray, Fenerbahçe
+- [LASK Linz - Fenerbahçe maçı yorumları Libero'da: Çökmüş takımdan gol yedin!](https://www.takvim.com.tr/spor/fenerbahce/2026/12/09/lask-linz-fenerbahce-maci-yorumlari-liberoda) — Takvim Spor · 2026-12-10T00:08:21+03:00 · turnuva=CL · kulüp=Fenerbahçe
+- [Kanarya Cimbom'a uydu! Fenerbahçe LASK Linz ile 2-2 berabere kaldı](https://www.takvim.com.tr/spor/fenerbahce/2026/12/09/canli-lask-linz-fenerbahce-sampiyonlar-ligi-maci) — Takvim Spor · 2026-12-09T09:45:42+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
