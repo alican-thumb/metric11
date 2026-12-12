@@ -1,13 +1,13 @@
 # TFF × Transfermarkt Zenginleştirilmiş Oyuncu Profilleri — 2025-2026
 
 - Toplam TFF oyuncu: 894
-- Lig snapshot kapsamında TFF oyuncu: 678
+- Lig snapshot kapsamında TFF oyuncu: 677
 - Kulüp içi canonical eşleşme: 399
 - Kulüp içi profil tam-ad eşleşme: 2
-- Kulüp içi token eşleşme: 219
+- Kulüp içi token eşleşme: 218
 - Manuel eşleme (ağ teyidi bekleyen): 4
-- Eşleşmedi: 270
-- Doğrulanmış tüm profil kapsamı: %69.4
+- Eşleşmedi: 271
+- Doğrulanmış tüm profil kapsamı: %69.2
 - Doğrulanmış lig snapshot içi kapsama: %91.4
 - Manuel eşleme dahil kullanılabilir lig snapshot içi kapsama: %92.0
 

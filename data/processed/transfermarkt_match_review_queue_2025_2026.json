@@ -3,30 +3,30 @@
     "tff_profiles": 894,
     "tm_clubs": 18,
     "tm_players": 817,
-    "snapshot_in_scope_tff_profiles": 599,
-    "matched_profiles": 620,
-    "verified_matched_profiles": 620,
-    "in_scope_verified_matched_profiles": 547,
+    "snapshot_in_scope_tff_profiles": 598,
+    "matched_profiles": 619,
+    "verified_matched_profiles": 619,
+    "in_scope_verified_matched_profiles": 546,
     "manual_alias_mapped_profiles": 4,
     "manual_alias_pending_network_verification": 4,
-    "operationally_mapped_profiles": 624,
-    "operational_in_scope_mapped_profiles": 551,
-    "unmatched_profiles": 270,
-    "overall_match_rate": 0.694,
+    "operationally_mapped_profiles": 623,
+    "operational_in_scope_mapped_profiles": 550,
+    "unmatched_profiles": 271,
+    "overall_match_rate": 0.692,
     "in_scope_match_rate": 0.913,
-    "operational_mapping_rate": 0.698,
+    "operational_mapping_rate": 0.697,
     "operational_in_scope_mapping_rate": 0.92,
     "scout_blocking_unmatched": 0,
     "category_counts": {
       "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 46,
       "SAME_CLUB_NAME_REVIEW": 1,
       "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 1,
-      "OUT_OF_SNAPSHOT_CLUB": 222
+      "OUT_OF_SNAPSHOT_CLUB": 223
     },
     "review_tier_counts": {
       "HIGH_USAGE_UNRESOLVED": 17,
       "ROTATION_USAGE_UNRESOLVED": 9,
-      "OUT_OF_SNAPSHOT": 222,
+      "OUT_OF_SNAPSHOT": 223,
       "NO_MATCH_ACTIVITY": 22
     },
     "rule": "Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz."
@@ -87,13 +87,13 @@
     },
     {
       "team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-      "tff_profiles": 42,
+      "tff_profiles": 41,
       "tm_players": 45,
-      "matched_profiles": 37,
+      "matched_profiles": 36,
       "manual_alias_mapped_profiles": 0,
       "unmatched_profiles": 5,
-      "match_rate": 0.881,
-      "operational_mapping_rate": 0.881,
+      "match_rate": 0.878,
+      "operational_mapping_rate": 0.878,
       "categories": {
         "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 5
       }
@@ -3380,22 +3380,6 @@
       "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
     },
     {
-      "player_id": "2014184",
-      "tff_name": "MEHMET AKBAL",
-      "tff_club": "KEPEZ SPOR FUTBOL A.Ş.",
-      "category": "OUT_OF_SNAPSHOT_CLUB",
-      "priority_rank": 5,
-      "blocks_scout_review": false,
-      "review_tier": "OUT_OF_SNAPSHOT",
-      "season_activity": {
-        "starts": 0,
-        "squad_inclusions": 1,
-        "goals": 0
-      },
-      "candidate": null,
-      "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
-    },
-    {
       "player_id": "1736807",
       "tff_name": "BERK CAN YILDIZLI",
       "tff_club": "KIRKLARELİSPOR",
@@ -3422,6 +3406,38 @@
       "season_activity": {
         "starts": 0,
         "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
+    },
+    {
+      "player_id": "2014184",
+      "tff_name": "MEHMET AKBAL",
+      "tff_club": "MENEMEN FUTBOL KULÜBÜ",
+      "category": "OUT_OF_SNAPSHOT_CLUB",
+      "priority_rank": 5,
+      "blocks_scout_review": false,
+      "review_tier": "OUT_OF_SNAPSHOT",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 1,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
+    },
+    {
+      "player_id": "2188530",
+      "tff_name": "KUZEY EGE BULGULU",
+      "tff_club": "MERSİN KARACAİLYAS SPOR KULÜBÜ",
+      "category": "OUT_OF_SNAPSHOT_CLUB",
+      "priority_rank": 5,
+      "blocks_scout_review": false,
+      "review_tier": "OUT_OF_SNAPSHOT",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 4,
         "goals": 0
       },
       "candidate": null,
