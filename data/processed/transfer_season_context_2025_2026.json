@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T20:31:39.517268+00:00",
+  "generated_at": "2026-12-12T03:21:30.957856+00:00",
   "season": "2025_2026",
   "summary": {
     "free_agents_count": 94,
     "final_year_count": 337,
-    "transfer_signals_count": 22,
+    "transfer_signals_count": 25,
     "transfer_status_counts": {
       "OFFICIAL": 0,
-      "CORROBORATED": 0,
+      "CORROBORATED": 1,
       "RUMOR": 4,
-      "REVIEW_REQUIRED": 18
+      "REVIEW_REQUIRED": 20
     },
     "promotion_events_count": 0,
     "free_agent_total_market_value_eur": 180425000
@@ -466,7 +466,7 @@
       "transfer_type": "permanent",
       "window": "summer_2026",
       "signal_type": "transfer_fee",
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "tm_market_value_eur": null,
       "direction_quality": "TARGET_IDENTIFIED",
       "article_id": "f75a258f9c8e",
@@ -481,11 +481,12 @@
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "HIGH",
-      "verification_status": "RUMOR",
-      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
-      "source_count": 1,
+      "verification_status": "CORROBORATED",
+      "interpretation": "Birden fazla kaynak aynı yönlü iddiayı taşıyor; resmi açıklama beklenir.",
+      "source_count": 2,
       "sources": [
-        "CNN Türk Spor"
+        "CNN Türk Spor",
+        "Sporx.com"
       ],
       "evidence": [
         {
@@ -497,6 +498,58 @@
           "title": "Başakşehir, Galatasaray'dan Nhaga'ya talip oldu",
           "link": "https://www.cnnturk.com/spor/futbol/basaksehir-galatasaraydan-nhagaya-talip-oldu-3505512",
           "published_at": "2026-12-11T11:20:33+00:00",
+          "first_observed_at": null
+        },
+        {
+          "source": "Sporx.com",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Başakşehir transfer",
+          "title": "Galatasaray'da ayrılık gündemde! Başakşehir, Nhaga'nın peşinde - Sporx.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0xkelN5aDQ1TmlsQ0JlWVQ3RlFuNy0wLVBKUkZTRzRkM2U4clJGRGR1c2lHQXJydWlTQndoQndQQWNYOE81dklmcDlkY3BRWldERW8yQkVLLVVwbEl5UVd6cGJVSHdRNlBOczBXVnEyd3hPanRCMXROQ1J4dEpLY3JTdjhRakVaYUZoU1RiYnpGT2VGV05uNTVMSHItaUHSAaIBQVVfeXFMT1NyanBWMTNnNmU2dDRjYjJkald1eElBNWtxN0pXOGF2UUU3YmpGUVRWWW1VTl9JNks0S0J5RWlON29vVVVkNVVWRTNmUWo0TVpNS09Ja0VtT1lKdUJrSnA4MjFrS2RicXdpaUEtU2p1T1FSYnBsYVd5cGMyekV1MnpxNUx0Skp0b3VfRnZiclZVc0lCSFpwZk1oem9yejRIVUJ3?oc=5",
+          "published_at": "2026-12-11T10:59:00+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": "Antony",
+      "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "interest",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
+      "article_id": "65724ed570be",
+      "title": "Beşiktaş'ta sürpriz görüşme: Antony - Sporx.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CMjkyUG9uZzN1UzA4VmRaQkJtYlVrZ1N3T2sxQ1FTd0QydVBxcThYQnQzSGdPSFhRSWk3YlFpX1k2V1FQSWpaQVVUeFBINnNZcUtNMmZNZVVoWFlhQnMya05qQTJzbktTanNDenB3WnZPZE1TSmI2Y3V4Q1rSAX9BVV95cUxPa3poaEtqVEFScjdWVUl6eWx5b1luaU0wQ1Vua3B5dmFVRVVIY2YyWTFBSGVYUEdHQ2JPWGZiVFE3a0I2eGhNSWpSbEQ5Y3pNWi1mQ1NRWFhkdERTTnZGeVNUak11bGczVHJxR0thWHdQWm8zYk5aSTc0ZDFTd19J?oc=5",
+      "source": "Sporx.com",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Beşiktaş transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-11T19:56:00+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "MEDIUM",
+      "verification_status": "RUMOR",
+      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
+      "source_count": 1,
+      "sources": [
+        "Sporx.com"
+      ],
+      "evidence": [
+        {
+          "source": "Sporx.com",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Beşiktaş transfer",
+          "title": "Beşiktaş'ta sürpriz görüşme: Antony - Sporx.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CMjkyUG9uZzN1UzA4VmRaQkJtYlVrZ1N3T2sxQ1FTd0QydVBxcThYQnQzSGdPSFhRSWk3YlFpX1k2V1FQSWpaQVVUeFBINnNZcUtNMmZNZVVoWFlhQnMya05qQTJzbktTanNDenB3WnZPZE1TSmI2Y3V4Q1rSAX9BVV95cUxPa3poaEtqVEFScjdWVUl6eWx5b1luaU0wQ1Vua3B5dmFVRVVIY2YyWTFBSGVYUEdHQ2JPWGZiVFE3a0I2eGhNSWpSbEQ5Y3pNWi1mQ1NRWFhkdERTTnZGeVNUak11bGczVHJxR0thWHdQWm8zYk5aSTc0ZDFTd19J?oc=5",
+          "published_at": "2026-12-11T19:56:00+00:00",
           "first_observed_at": null
         }
       ],
@@ -546,24 +599,24 @@
       "model_use": false
     },
     {
-      "player_name": "ENİS DESTAN",
-      "from_club": null,
-      "to_club": "Konyaspor",
+      "player_name": "JANKAT YILMAZ",
+      "from_club": "GALATASARAY A.Ş.",
+      "to_club": "Göztepe",
       "transfer_type": "permanent",
       "window": "summer_2026",
-      "signal_type": "deal_close",
+      "signal_type": "interest",
       "confidence": "LOW",
       "tm_market_value_eur": null,
       "direction_quality": "TARGET_IDENTIFIED",
-      "article_id": "4ae224bd6431",
-      "title": "Konyaspor'da Enis Destan bombası! 3 yıllık anlaşma sağlandı - Konhaber",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE9Tek9wRVpMRjhEMmdoSGd5Y0RNd3dpVWQ4VlhzRWNFTEpyYnFMN2lGOTNra2Y0REE4cWo1UFVLalNHbF9zTnZFZ0l1bWhpd3FqYmNhckJIT3hqWUdBNjljRmxva3BScDVaeGJQT09OSG5HQnQyT0pvWVljc1k5VHdMX3BQX0NqTHNPSEdHTVdMVGRmNWZkNEZTSGZrUQ?oc=5",
-      "source": "Konhaber",
+      "article_id": "11008edecaba",
+      "title": "Göztepe, Jankat Yılmaz'ı radarına aldı! İspanyol Ekibi de peşinde... - Fotospor",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1NBajgtZXM1Ni1LQ1YtdmtwN1U4SmpnU1NvRXo1YkZQWlhGMkF6WXMxOE1UeVRzaWR1ODNhSXBhYlFJbzBDQUZSeWJ2bU1heGQzZ003QlpBbjVSaUJfQnkwZzM5eW1iVkRrN2YtV05FUG45NTFrM01XenQ2cHBJM2p4eEJIeFRfMXkxOHpzdTB4Z3NROFRJbVREZXVwSGlNZ0R3d3dQbENOaUFSdFE?oc=5",
+      "source": "Fotospor",
       "source_type": "google_news",
       "account_type": null,
-      "query": "Konyaspor transfer",
+      "query": "Göztepe transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-08T13:40:00+00:00",
+      "published_at": "2026-12-05T10:11:00+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "HIGH",
@@ -571,18 +624,18 @@
       "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
       "source_count": 1,
       "sources": [
-        "Konhaber"
+        "Fotospor"
       ],
       "evidence": [
         {
-          "source": "Konhaber",
+          "source": "Fotospor",
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
-          "query": "Konyaspor transfer",
-          "title": "Konyaspor'da Enis Destan bombası! 3 yıllık anlaşma sağlandı - Konhaber",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE9Tek9wRVpMRjhEMmdoSGd5Y0RNd3dpVWQ4VlhzRWNFTEpyYnFMN2lGOTNra2Y0REE4cWo1UFVLalNHbF9zTnZFZ0l1bWhpd3FqYmNhckJIT3hqWUdBNjljRmxva3BScDVaeGJQT09OSG5HQnQyT0pvWVljc1k5VHdMX3BQX0NqTHNPSEdHTVdMVGRmNWZkNEZTSGZrUQ?oc=5",
-          "published_at": "2026-12-08T13:40:00+00:00",
+          "query": "Göztepe transfer",
+          "title": "Göztepe, Jankat Yılmaz'ı radarına aldı! İspanyol Ekibi de peşinde... - Fotospor",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1NBajgtZXM1Ni1LQ1YtdmtwN1U4SmpnU1NvRXo1YkZQWlhGMkF6WXMxOE1UeVRzaWR1ODNhSXBhYlFJbzBDQUZSeWJ2bU1heGQzZ003QlpBbjVSaUJfQnkwZzM5eW1iVkRrN2YtV05FUG45NTFrM01XenQ2cHBJM2p4eEJIeFRfMXkxOHpzdTB4Z3NROFRJbVREZXVwSGlNZ0R3d3dQbENOaUFSdFE?oc=5",
+          "published_at": "2026-12-05T10:11:00+00:00",
           "first_observed_at": null
         }
       ],
@@ -669,6 +722,47 @@
           "title": "TRANSFER | Galatasaray’ın Yıldızı Victor Osimhen Takımdan Ayrılacak Mı? Levent Tüzemen Açıkladı! - A Spor - A Spor",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdkJvNTNRVFNKWXJBR0hrRG5wMS1MN2E3UEpoMEtKVm0yUDA1MmdBNkViczV4MUFnMG9SWW9MTjA4N0RwdFREU25FeVJUclpDc2syRVZmaFpCcXctcmJ3dkp2dUl2ckN1VWlRNEFCNE5ULW9USXhEWURvVVVXX2ZCQlNCMnY3ZHBxNTFnaDM0Y0M3SzZPUHFGU1JINWYxdDZWUDZPVnVSM3FXdk1RS2Fta1pKc0g4bjFLSmJpM3poc1lrVzRySzgtdjlpNXI5Vlc5UW5DN1UtVjl4d9IB3wFBVV95cUxNVkltTTNEcExlWC1NZTY1bnBVVTlZTmZCNzFtRUdqV2MwS0R4MnlkNVJWOVhpbkZWaTM5VV9DUUw4MFRZRkVLVVZPMnpmQWlVTDlldGxrbW44WnhBc0VJQzFaSXZHUm9FS013TUVnUjU2aDd2Zlp2V0d4anoyVkNvQTVpWnF0VGtJX1Y3eHVBdXlwWXFvYkZXRnJxQ1hTb25CWVNPM0ttMmFzX3g1WUVNUDhuUmlEeVNOWUNsQjFiM1RlWkJSS0Z0ODBfNUh2a2xHTE94S3piMmtxT3BWUzBF?oc=5",
           "published_at": "2026-12-11T19:58:29+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": "Galatasaray",
+      "to_club": "Başakşehir",
+      "signal_type": "interest",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "dc6ce73484ef",
+      "title": "Okan Buruk'un kararı bekleniyor! Başakşehir, Galatasaray'ın genç yıldızını gözüne kestirdi - Medipol Başakşehir - Mynet",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUNKcXdXTFh3Z2s4YlFQbTZ0Rmx6bjZfMlBJdVJIY3o1djVIWEFPMGRXVV9weVhyWTg3NU13UkFyaU00VEtQMnNwMFBmaFJOdEN6bGtoUnZ1bEtkYjFrNFZGeEhQYmhuU1ZBR1BzM1FjYzlIMTlPN2VlcmU4dVNIRWJURnNJUFBQX3BvUU1yZjlOUUFPTVVKaFJBN1NKbDdKQkNNdmowZXlEcEJHLXRrdUJ5M2k1cldWMHfSAbwBQVVfeXFMTjhhWVh2Zkx4TDlRSnBxSDlIZUR0T0Q5WWlwLUZPci0ySGdaUTEyMEVsX05BR1dIUjhjcjhYS0pjbWN5dUNfajhramlVY2NnS0QxU3kwcTYzaC1xQ3ZMWVZaYks1R0pXSjJKVl9lRGlZeUIwd1FKcl9Bb1VwdWFQcGVzbzRfM3BIc3VZeUlhNTNTbzVMbTRlQUtPY2NrZHZkSXlSQlpXZnhQNzdDSklFQjJVamQ0NFdMNWVDcDY?oc=5",
+      "source": "Mynet",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Başakşehir transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-11T19:28:24+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Mynet"
+      ],
+      "evidence": [
+        {
+          "source": "Mynet",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Başakşehir transfer",
+          "title": "Okan Buruk'un kararı bekleniyor! Başakşehir, Galatasaray'ın genç yıldızını gözüne kestirdi - Medipol Başakşehir - Mynet",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUNKcXdXTFh3Z2s4YlFQbTZ0Rmx6bjZfMlBJdVJIY3o1djVIWEFPMGRXVV9weVhyWTg3NU13UkFyaU00VEtQMnNwMFBmaFJOdEN6bGtoUnZ1bEtkYjFrNFZGeEhQYmhuU1ZBR1BzM1FjYzlIMTlPN2VlcmU4dVNIRWJURnNJUFBQX3BvUU1yZjlOUUFPTVVKaFJBN1NKbDdKQkNNdmowZXlEcEJHLXRrdUJ5M2k1cldWMHfSAbwBQVVfeXFMTjhhWVh2Zkx4TDlRSnBxSDlIZUR0T0Q5WWlwLUZPci0ySGdaUTEyMEVsX05BR1dIUjhjcjhYS0pjbWN5dUNfajhramlVY2NnS0QxU3kwcTYzaC1xQ3ZMWVZaYks1R0pXSjJKVl9lRGlZeUIwd1FKcl9Bb1VwdWFQcGVzbzRfM3BIc3VZeUlhNTNTbzVMbTRlQUtPY2NrZHZkSXlSQlpXZnhQNzdDSklFQjJVamQ0NFdMNWVDcDY?oc=5",
+          "published_at": "2026-12-11T19:28:24+00:00",
           "first_observed_at": null
         }
       ],
@@ -794,6 +888,47 @@
           "title": "Mason Greenwood, Avrupa'nın devini peşine taktı!",
           "link": "https://www.cnnturk.com/spor/futbol/mason-greenwood-avrupanin-devini-pesine-takti-3505412",
           "published_at": "2026-12-11T10:18:09+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Fenerbahçe",
+      "signal_type": "departure",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "1dedc087fdc1",
+      "title": "Ronaldo Al Nassr'dan ayrılacak mı? Fenerbahçe'ye transfer söylentisinin perde arkası - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeXV5UlJOQXdkTkRVbXlwZHIwaVJ1Q1htVklwZGgxRjBvNG5GT1NhVEJ3TS1CSU4yb1RtS1Q2VWZYLV96bkNzUXhnTE15RnB1aE00MzdqQUVZM3VMRTVuTnlvQjJ1WmlOVUYyOERFZXRkZ3JrUnFTdlZJZmhjV29LUGZLVXgtTnRqcWc3dUszV1k4T2paMno2a0xHekR4SE9LZHBKdEQ3b0dOTGNTNExwYVE4UmZqeXJqaGM1ckhtUVMzdkpKSmJqU0ZmVkVlUQ?oc=5",
+      "source": "Goal.com",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Fenerbahçe transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-11T08:29:51+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Goal.com"
+      ],
+      "evidence": [
+        {
+          "source": "Goal.com",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Fenerbahçe transfer",
+          "title": "Ronaldo Al Nassr'dan ayrılacak mı? Fenerbahçe'ye transfer söylentisinin perde arkası - Goal.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeXV5UlJOQXdkTkRVbXlwZHIwaVJ1Q1htVklwZGgxRjBvNG5GT1NhVEJ3TS1CSU4yb1RtS1Q2VWZYLV96bkNzUXhnTE15RnB1aE00MzdqQUVZM3VMRTVuTnlvQjJ1WmlOVUYyOERFZXRkZ3JrUnFTdlZJZmhjV29LUGZLVXgtTnRqcWc3dUszV1k4T2paMno2a0xHekR4SE9LZHBKdEQ3b0dOTGNTNExwYVE4UmZqeXJqaGM1ckhtUVMzdkpKSmJqU0ZmVkVlUQ?oc=5",
+          "published_at": "2026-12-11T08:29:51+00:00",
           "first_observed_at": null
         }
       ],
@@ -1155,6 +1290,47 @@
     },
     {
       "player_name": null,
+      "from_club": "Beşiktaş",
+      "to_club": "Trabzonspor",
+      "signal_type": "departure",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "df566c5eb0de",
+      "title": "Beşiktaş'ın eski yıldızı Trabzonspor yolunda: Gedson ayrılmak istiyor - Trabzonspor - Mynet",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzZIZzJVN09tN2xRZVA4a0tUaDJpQWlYTFJFalczbEt1UlJfamdvRWo4ck9IX1hMc1RCalE4ODFVUEo2aHBHRzFjd3RFcUxZd1NxYVhrM2k5SEU3eTBmNW4taHFlVVhoTHpDVTJFQTdDdWx5dWF3SlN6SnlacjRUUm4yUnlYX0RaTGpyQ2JuTEdmVWFZQlJrdXhUbkFKdXPSAaIBQVVfeXFMTnJtYjBabzJmZ05IOWxEem1rdXVZdlI0Vk5oNHpXaF9jQVBrUlk4WUhkVGRuWks1YW1OVFRuQTZuc1ZMOHVPYWE3MGx4UUZWa3hhdENXSEY2WmJqZHNpbnprRVRlemxRYXYxbzFJODlGZGludF8tQ0hwWGM3X3pjZXZTRG1XcGRkY0xKcVJGR1M1TkYyUlRqRGFCY0V0aUVnbnl3?oc=5",
+      "source": "Mynet",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Trabzonspor transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-10T09:35:13+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Mynet"
+      ],
+      "evidence": [
+        {
+          "source": "Mynet",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Trabzonspor transfer",
+          "title": "Beşiktaş'ın eski yıldızı Trabzonspor yolunda: Gedson ayrılmak istiyor - Trabzonspor - Mynet",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzZIZzJVN09tN2xRZVA4a0tUaDJpQWlYTFJFalczbEt1UlJfamdvRWo4ck9IX1hMc1RCalE4ODFVUEo2aHBHRzFjd3RFcUxZd1NxYVhrM2k5SEU3eTBmNW4taHFlVVhoTHpDVTJFQTdDdWx5dWF3SlN6SnlacjRUUm4yUnlYX0RaTGpyQ2JuTEdmVWFZQlJrdXhUbkFKdXPSAaIBQVVfeXFMTnJtYjBabzJmZ05IOWxEem1rdXVZdlI0Vk5oNHpXaF9jQVBrUlk4WUhkVGRuWks1YW1OVFRuQTZuc1ZMOHVPYWE3MGx4UUZWa3hhdENXSEY2WmJqZHNpbnprRVRlemxRYXYxbzFJODlGZGludF8tQ0hwWGM3X3pjZXZTRG1XcGRkY0xKcVJGR1M1TkYyUlRqRGFCY0V0aUVnbnl3?oc=5",
+          "published_at": "2026-12-10T09:35:13+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
       "from_club": "Galatasaray",
       "to_club": "Fenerbahçe",
       "signal_type": "departure",
@@ -1273,47 +1449,6 @@
           "title": "Galatasaray'ın AEK maçı sonrası Barış Alper Yılmaz eleştirisi: Sorumlusu kim?",
           "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/09/galatasarayin-aek-maci-sonrasi-baris-alper-yilmaz-elestirisi-sorumlusu-kim",
           "published_at": "2026-12-09T08:49:40+03:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": "Trabzonspor",
-      "to_club": null,
-      "signal_type": "interest",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "4dfae511f1ab",
-      "title": "Trabzonspor'dan genç Rus yıldıza transfer kancası! Serie A ekipleri de peşinde - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3l5bEY3cFJXUS1uSkpRdUNzUlZVNnczdkdFSUIwaTRZZnp6VE5CVmdBU2lsY29nbnhCT0ctaEV2ZlZ6RFBNcXVTb3BkWVFhMUxPWl9hU1h4SjhzeG93N09ENXlBVmRLU0FwdFVzRlg1a1VIcWFfNF9CNkh2cnBZSHVtLTJiNjVMdEtlWmtWTUUzUXl1Y0xoenJidlJsUm9FcEFuWTNTQUhLLVlMVnNHQ2dwWURadlVmYkNUSWFLaWo2UdIBxwFBVV95cUxPZVMtbXZyNUZ4eGM4VHB3aXJ0NHhxSEZQQ2VpaWpHNkJsSU0ydmRJZU1CZXZJdkRVd213RWJwMU5NRm1oaTR1X25oaDlzMThpU1Q4ZmJLUUNGVVY0cmdlQ3JwcDlRRERIOTh3c3kwdWVHak9ma0pyWUdaTms5bEpvWW5Jenk3bVlfQThpbkdiS3pweGlTYmpGU1F2TmZ0TVJhbmlzNVpMRXRNakRtZW5adFNLeGlLRER0MTdMaEtidFIzYU0tNHBJ?oc=5",
-      "source": "A Spor",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Trabzonspor transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-09T03:40:47+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "A Spor"
-      ],
-      "evidence": [
-        {
-          "source": "A Spor",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Trabzonspor transfer",
-          "title": "Trabzonspor'dan genç Rus yıldıza transfer kancası! Serie A ekipleri de peşinde - A Spor",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3l5bEY3cFJXUS1uSkpRdUNzUlZVNnczdkdFSUIwaTRZZnp6VE5CVmdBU2lsY29nbnhCT0ctaEV2ZlZ6RFBNcXVTb3BkWVFhMUxPWl9hU1h4SjhzeG93N09ENXlBVmRLU0FwdFVzRlg1a1VIcWFfNF9CNkh2cnBZSHVtLTJiNjVMdEtlWmtWTUUzUXl1Y0xoenJidlJsUm9FcEFuWTNTQUhLLVlMVnNHQ2dwWURadlVmYkNUSWFLaWo2UdIBxwFBVV95cUxPZVMtbXZyNUZ4eGM4VHB3aXJ0NHhxSEZQQ2VpaWpHNkJsSU0ydmRJZU1CZXZJdkRVd213RWJwMU5NRm1oaTR1X25oaDlzMThpU1Q4ZmJLUUNGVVY0cmdlQ3JwcDlRRERIOTh3c3kwdWVHak9ma0pyWUdaTms5bEpvWW5Jenk3bVlfQThpbkdiS3pweGlTYmpGU1F2TmZ0TVJhbmlzNVpMRXRNakRtZW5adFNLeGlLRER0MTdMaEtidFIzYU0tNHBJ?oc=5",
-          "published_at": "2026-12-09T03:40:47+00:00",
           "first_observed_at": null
         }
       ],
