@@ -28,10 +28,10 @@ export async function getRankedLeaderboard(opts?: {
     .select({
       userId: users.id,
       displayName: users.displayName,
-      totalPoints: sql<number>`coalesce(sum(${predictions.pointsEarned} + ${predictions.streakBonus}), 0)`.as(
+      totalPoints: sql<number>`coalesce(sum(${predictions.pointsEarned} + ${predictions.streakBonus}), 0)`.mapWith(Number).as(
         "total_points"
       ),
-      predictionCount: sql<number>`count(${predictions.id})`.as("prediction_count"),
+      predictionCount: sql<number>`count(${predictions.id})`.mapWith(Number).as("prediction_count"),
     })
     .from(users)
     .leftJoin(predictions, joinCondition)

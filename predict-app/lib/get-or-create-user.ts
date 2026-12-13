@@ -1,5 +1,7 @@
 import { eq } from "drizzle-orm";
 import { currentUser } from "@clerk/nextjs/server";
+import { cookies } from "next/headers";
+import { SOURCE_COOKIE, sourceAt } from "./amigo-source";
 import { getDb } from "@/db";
 import { users } from "@/db/schema";
 
@@ -44,7 +46,13 @@ export async function getOrCreateUser() {
 
   const [created] = await db
     .insert(users)
-    .values({ clerkUserId: clerkUser.id, displayName })
+    .values({
+      clerkUserId: clerkUser.id, displayName,
+      signupSource: sourceAt((await cookies()).get(SOURCE_COOKIE)?.value, clerkUser.createdAt),
+    })
+    .onConflictDoNothing({ target: users.clerkUserId })
     .returning();
-  return created;
+  if (created) return created;
+  const [concurrent] = await db.select().from(users).where(eq(users.clerkUserId, clerkUser.id)).limit(1);
+  return concurrent;
 }

@@ -1,4 +1,7 @@
 import { NextResponse } from "next/server";
+import { eq } from "drizzle-orm";
+import { cookies } from "next/headers";
+import { SOURCE_COOKIE, sourceAt } from "@/lib/amigo-source";
 import { getDb } from "@/db";
 import { fanPicks } from "@/db/schema";
 import { getOrCreateUser } from "@/lib/get-or-create-user";
@@ -8,7 +11,7 @@ import { getFanClubStandings } from "@/lib/fanclub";
 export async function GET() {
   const user = await getOrCreateUser();
   const standings = await getFanClubStandings(user?.id);
-  return NextResponse.json(standings);
+  return NextResponse.json(standings, { headers: { "Cache-Control": "private, no-store" } });
 }
 
 // Amigo olunca gösterilecek link — yalnızca http(s) kabul edilir (javascript: vb. XSS
@@ -38,10 +41,15 @@ export async function POST(req: Request) {
   const link = _sanitizeLink(body?.link);
 
   const db = getDb();
-  await db
+  const [inserted] = await db
     .insert(fanPicks)
-    .values({ userId: user.id, team, link })
-    .onConflictDoUpdate({ target: fanPicks.userId, set: { team, link, updatedAt: new Date() } });
+    .values({ userId: user.id, team, link,
+      firstVoteSource: sourceAt((await cookies()).get(SOURCE_COOKIE)?.value, Date.now()) })
+    .onConflictDoNothing({ target: fanPicks.userId })
+    .returning({ source: fanPicks.firstVoteSource });
 
-  return NextResponse.json({ ok: true, team, link });
+  if (!inserted) {
+    await db.update(fanPicks).set({ team, link, updatedAt: new Date() }).where(eq(fanPicks.userId, user.id));
+  }
+  return NextResponse.json({ ok: true, team, link, firstVote: Boolean(inserted), source: inserted?.source ?? null });
 }

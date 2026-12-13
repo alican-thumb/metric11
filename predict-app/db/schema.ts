@@ -3,6 +3,7 @@ import { pgTable, serial, text, integer, timestamp, uniqueIndex, boolean } from 
 export const users = pgTable("users", {
   id: serial("id").primaryKey(),
   clerkUserId: text("clerk_user_id").notNull(),
+  signupSource: text("signup_source"),
   displayName: text("display_name").notNull(),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   // Ardışık doğru tahmin sayısı (sync-results.ts'de maç kickoff sırasına göre güncellenir).
@@ -126,6 +127,7 @@ export const fantasyTransferLog = pgTable("fantasy_transfer_log", {
 // dinamik olarak hesaplanır (satırda tutulmaz); bu link o kişi Amigo OLDUĞUNDA gösterilen,
 // tıklanınca yeni sekmede açılan opsiyonel bir sosyal medya/profil linkidir.
 export const fanPicks = pgTable("fan_picks", {
+  firstVoteSource: text("first_vote_source"),
   id: serial("id").primaryKey(),
   userId: integer("user_id").notNull().references(() => users.id),
   team: text("team").notNull(),

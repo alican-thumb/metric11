@@ -1,6 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { track } from "@vercel/analytics";
+import { teamLabel } from "@/lib/team-label";
 import { useRouter } from "next/navigation";
 import { SignInButton } from "@clerk/nextjs";
 
@@ -21,6 +23,25 @@ export function TeamPicker({
   const [link, setLink] = useState(myLink ?? "");
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const editing = picking || saving || (!myTeam && !!selectedTeam);
+
+  useEffect(() => {
+    if (editing) return;
+    let refreshed = Date.now();
+    function refresh() {
+      if (document.visibilityState !== "visible" || !navigator.onLine || Date.now() - refreshed < 55000) return;
+      refreshed = Date.now();
+      router.refresh();
+    }
+    const timer = window.setInterval(refresh, 60000);
+    document.addEventListener("visibilitychange", refresh);
+    window.addEventListener("online", refresh);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", refresh);
+      window.removeEventListener("online", refresh);
+    };
+  }, [router, editing]);
 
   async function save() {
     if (!selectedTeam) return;
@@ -41,6 +62,15 @@ export function TeamPicker({
       setPicking(false);
       setSaving(false);
       router.refresh();
+      if (data.firstVote) {
+        const [campaign, placement] = (data.source ?? "other:other").split(":");
+        // Analytics must never turn a successful vote into a visible error.
+        try {
+          track("fan_first_vote", {
+            campaign, placement,
+          });
+        } catch { /* Analytics may be disabled. */ }
+      }
     } catch {
       setError("Bağlantı hatası.");
       setSaving(false);
@@ -64,13 +94,13 @@ export function TeamPicker({
     return (
       <div className="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-center text-sm">
         <p className="text-slate-300">
-          Taraftarı olduğun takım: <span className="font-bold text-lime-300">{myTeam}</span>
+          Oyun kaydedildi: <span className="font-bold text-lime-300">{teamLabel(myTeam)}</span>
         </p>
         <button
-          onClick={() => setPicking(true)}
+          onClick={() => { setSelectedTeam(myTeam); setLink(myLink ?? ""); setError(null); setPicking(true); }}
           className="text-xs font-semibold text-slate-500 underline decoration-dotted underline-offset-4 hover:text-slate-300"
         >
-          Takımını/linkini değiştir
+          Takımını veya bağlantını değiştir
         </button>
       </div>
     );
@@ -84,6 +114,8 @@ export function TeamPicker({
         {teams.map((team) => (
           <button
             key={team}
+            disabled={saving}
+            aria-pressed={team === selectedTeam}
             onClick={() => setSelectedTeam(team)}
             className={`rounded-lg border px-2 py-2 text-xs font-medium transition-colors ${
               team === selectedTeam
@@ -91,7 +123,7 @@ export function TeamPicker({
                 : "border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
             }`}
           >
-            {team}
+            {teamLabel(team)}
           </button>
         ))}
       </div>
@@ -121,7 +153,7 @@ export function TeamPicker({
               disabled={saving}
               className="ml-auto rounded-lg bg-gradient-to-r from-lime-300 to-emerald-400 px-4 py-1.5 text-xs font-bold text-slate-950 transition-transform hover:scale-105 disabled:opacity-40"
             >
-              {saving ? "Kaydediliyor…" : "Kaydet"}
+              {saving ? "Kaydediliyor…" : myTeam ? "Kaydet" : "Oy ver"}
             </button>
           </div>
         </div>

@@ -9,6 +9,14 @@ export type FanClubStanding = { team: string; count: number; percentage: number;
 // "Amigo": memleket.lol'daki parasal "Ağa" sisteminin YERİNE — o takımı seçenler arasında
 // SİTE LEADERBOARD PUANI (tahmin oyunu, bkz. lib/leaderboard.ts) en yüksek kişi. Para yerine
 // performans bahis konusu; dinamik — biri daha çok/iyi oynayarak Amigo'yu geçebilir.
+export function displayRanks(teams: {count: number}[]) {
+  let rank = 0;
+  return teams.map(({ count }, index) => {
+    if (index === 0 || count !== teams[index - 1].count) rank = index + 1;
+    return rank;
+  });
+}
+
 export async function getFanClubStandings(userId?: number): Promise<{
   teams: FanClubStanding[];
   totalVotes: number;
@@ -18,7 +26,7 @@ export async function getFanClubStandings(userId?: number): Promise<{
   const db = getDb();
   const [teams, picks, leaderboard] = await Promise.all([
     getSuperLigTeams(),
-    db.select().from(fanPicks),
+    db.select().from(fanPicks).orderBy(fanPicks.id),
     getRankedLeaderboard(),
   ]);
 
@@ -30,7 +38,7 @@ export async function getFanClubStandings(userId?: number): Promise<{
     picksByTeam.set(pick.team, list);
   }
 
-  const totalVotes = picks.length;
+  const totalVotes = teams.reduce((sum, team) => sum + (picksByTeam.get(team)?.length ?? 0), 0);
 
   const rows = teams
     .map((team) => {
@@ -40,7 +48,7 @@ export async function getFanClubStandings(userId?: number): Promise<{
       let bestPoints = -1;
       for (const pick of teamPicks) {
         const row = pointsByUserId.get(pick.userId);
-        const points = row?.totalPoints ?? 0;
+        const points = Number(row?.totalPoints ?? 0);
         if (points > bestPoints) {
           bestPoints = points;
           amigo = { displayName: row?.displayName ?? "Bilinmeyen", totalPoints: points, link: pick.link };

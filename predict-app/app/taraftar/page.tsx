@@ -1,14 +1,26 @@
 import { auth } from "@clerk/nextjs/server";
 import { getOrCreateUser } from "@/lib/get-or-create-user";
 import { getSuperLigTeams } from "@/lib/fantasy-data";
-import { getFanClubStandings, type Amigo } from "@/lib/fanclub";
+import { displayRanks, getFanClubStandings, type Amigo } from "@/lib/fanclub";
+import { teamLabel } from "@/lib/team-label";
 import { TeamPicker } from "@/components/fanclub/team-picker";
+
+const title = "Amigo Ligi | Süper Lig taraftar sıralaması • Metric11";
+const description = "Takımına oy ver, taraftar sıralamasını takip et. Tahmin puanınla takımının Amigo’su ol.";
+const url = "https://tahmin.metric11.com/taraftar";
+export const metadata = {
+  title, description,
+  alternates: { canonical: url },
+  openGraph: { title, description, url, locale: "tr_TR", type: "website" },
+  twitter: { card: "summary", title, description },
+};
 
 export default async function FanClubPage() {
   const { userId } = await auth();
   const user = userId ? await getOrCreateUser() : null;
   const [teams, standings] = await Promise.all([getSuperLigTeams(), getFanClubStandings(user?.id)]);
 
+  const ranks = displayRanks(standings.teams);
   return (
     <div className="space-y-5">
       <div className="overflow-hidden rounded-2xl border border-orange-800/50 bg-gradient-to-br from-orange-900/40 via-slate-900 to-slate-950 px-5 py-4">
@@ -16,7 +28,7 @@ export default async function FanClubPage() {
           🔥 Amigo <span className="text-lime-300">Ligi</span>
         </h1>
         <p className="text-xs text-slate-400">
-          Takımını seç, {standings.totalVotes} taraftarla birlikte sırala. En yüksek puanlı taraftar takımın{" "}
+          {standings.totalVotes} oy · {standings.teams.length} takım. Her hesap tek oy kullanır. Eşit oy alan takımlar aynı sırayı paylaşır. En yüksek tahmin puanına sahip taraftar takımın{" "}
           <span className="font-semibold text-orange-300">Amigo</span>&apos;su olur.
         </p>
       </div>
@@ -25,7 +37,7 @@ export default async function FanClubPage() {
 
       <div className="space-y-2">
         {standings.teams.map((row, i) => (
-          <TeamRow key={row.team} rank={i + 1} team={row.team} count={row.count} percentage={row.percentage} amigo={row.amigo} isMine={row.team === standings.myTeam} />
+          <TeamRow key={row.team} rank={ranks[i]} team={teamLabel(row.team)} count={row.count} percentage={row.percentage} amigo={row.amigo} isMine={row.team === standings.myTeam} />
         ))}
       </div>
     </div>
@@ -63,8 +75,8 @@ function TeamRow({
           <span className={`truncate font-medium ${isMine ? "text-lime-300" : "text-white"}`}>{team}</span>
         </div>
         <div className="flex shrink-0 items-center gap-2 text-xs text-slate-400">
-          <span className="font-bold text-white">{count}</span>
-          <span>({(percentage * 100).toFixed(1)}%)</span>
+          <span className="font-bold text-white">{count} oy</span>
+          <span>{percentage.toLocaleString("tr-TR", {style:"percent", maximumFractionDigits:1})}</span>
         </div>
       </div>
       {amigo && (
