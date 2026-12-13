@@ -1,5 +1,11 @@
 # Futbol İstihbarat Platformu - Proje Durumu
 
+13 Aralık 2026: Yayın f29db0c (tahmin.metric11.com/taraftar, HTTP 200 ve kampanya çerezi doğrulandı). Neon migration amigo-source.sql uygulandı; 48 saat ilk temas, yeni üyelik ve ilk oy ayrı, takım/yerleşim bazlı rapor predict-app/db/amigo-report.sql. Gerçek dönüşüm henüz doğrulanmadı. Eşit sıra, sayısal toplam, otomatik yenileme, SEO ve özel API önbellek düzeltmeleri yayında.
+
+605f51a: TFF 15. hafta dört yeni sonuç 3/4 yön, 0/4 tam skor. Canlı weekly_evaluation 130 maç; 61/130 yön, 7/130 skor. Yalnızca 20 maç doğrulanmış ön kayıt, 9/20. En yüksek olasılığa göre alternatif 11/20, arşivde 67/130 ancak beraberlik yakalama 4/23 yerine 0/23. Kilitlere dokunmadan gelecekteki seçimlerde beraberliği ayrı uyarı yap. Eski sonuçlar model kazanımı sayılmaz.
+
+Oran deneyi: refresh.yml, src.market_signals, Football-Data CSV (yerelde TLS hatası, doğrulama kapatılmadı), ESPN açılış yedeği. 48 saat ufuk, 36 saat veri ömrü, 70/30 model/piyasa, market_trial_2026_2027.json ilk eşleşmeyi korur, biten aynı maçlarda isabet ve Brier ölçer. 317917, 317913, 317916, 317910 kaydedildi; henüz sonuç yok. 13 test geçti. Sonraki adım: otomatik refresh sonrası sonuçların işlendiğini kontrol et; elle workflow_dispatch 403.
+
 11 Aralık 2026: Gündeme responsive Haftanın Maçı modülü eklendi. Güncel fikstür ve şampiyonluk senaryoları eşleştiğinde, başlamamış maçlar arasından şampiyonluk olasılığına en büyük etkisi olan karşılaşma seçilir. İlk maç Fenerbahçe–Trabzonspor (317916); üç sonuç her iki takımın şampiyonluk ihtimalini ayrı günceller. Maç sonucu olasılığı değildir. Aynı veriyle Shorts üretmek için `python -m src.featured_match` aday JSON'unu verir; `scripts/render_matchday_short.swift` animasyon, yerel Türkçe spor bülteni anlatımı, kapak ve SRT üretir. Video yerel çıktı; YouTube'a yüklenmedi.
 
 YouTube Shorts trafik ölçümü: `/yt/sampiyonluk`, `/yt/tam-skor` ve `/yt/beraberlik` birbirinden ayrı, noindex giriş sayfalarıdır. Vercel Analytics Pages kırılımından ziyaretçi ve görüntülenme sayıları karşılaştırılır. Profildeki bağlantı ilgi çekilen konuyu gösterir; bir kişinin hangi videoyu izlediğini veya sonradan arayarak geldiğini kanıtlamaz. İlk karşılaştırmada profildeki yayın başlangıcından itibaren aynı tarih aralığı kullanılır; YouTube görüntülemeleri aynı aralıktan alınır.

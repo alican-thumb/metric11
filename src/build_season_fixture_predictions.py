@@ -667,6 +667,7 @@ def main() -> None:
     except Exception as exc:  # noqa: BLE001 - kadro kontrolü opsiyonel bir iyileştirme, ana akışı kesmemeli
         print(f"UYARI: collect_live_lineups başarısız oldu ({exc}), atlanıyor.")
     payload = build_predictions()
+    print("1X2 paired trial:", market_signals.trial(payload, market_signals.read_cache(), datetime.now(timezone.utc)))
     OUTPUT_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     OUTPUT_MD.write_text(build_markdown(payload), encoding="utf-8")
     # Gol/kart sinyalleri (Poisson O/U, KG, kart) OUTPUT_JSON'u okur — HTML'den önce, taze

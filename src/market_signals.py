@@ -63,6 +63,8 @@ def candidate(cache,home,away,kickoff,now,probs):
     if not data:
         return None
     stamp = datetime.fromisoformat(data["observed"])
+    if data.get("kickoff") and datetime.fromisoformat(data["kickoff"])!=kickoff:
+        return None
     if not now-timedelta(hours=36)<=stamp<=now:
         return None
     values = data["probabilities"]
@@ -73,12 +75,11 @@ def candidate(cache,home,away,kickoff,now,probs):
     return {"version":"market30-v1","observed":data["observed"],
             "pick":max(mixed,key=mixed.get),"probabilities":{k:v/total for k,v in mixed.items()}}
 
-def main():
+def fixtures_csv():
     r = requests.get(SOURCE,timeout=20)
     r.raise_for_status()
     now = datetime.now(timezone.utc)
-    events = {k:v for k,v in read_cache().items() if datetime.fromisoformat(v["observed"])>now-timedelta(hours=36)}
-    count=0
+    events = {}
     for row in csv.DictReader(io.StringIO(r.content.decode("utf-8-sig",errors="replace"))):
         if row.get("Div")!="T1" or row.get("FTR") or row.get("FTHG"):
             continue
@@ -95,13 +96,113 @@ def main():
         event=key(row["HomeTeam"],row["AwayTeam"],date)
         values=consensus(row)
         if event and values:
-            events[event]={"probabilities":values,"observed":now.isoformat()}
-            count+=1
-    if not count:
+            events[event]={"probabilities":values,"observed":now.isoformat(),"source":"football-data"}
+    return events
+
+def american(value):
+    n=int(value)
+    if abs(n)<100:
+        raise ValueError("Invalid US quote")
+    return 1+(n/100 if n>0 else 100/-n)
+
+def espn(day):
+    url="https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard"
+    response=requests.get(url,params={"dates":day.strftime("%Y%m%d")},timeout=12)
+    response.raise_for_status()
+    now=datetime.now(timezone.utc)
+    events={}
+    for event in response.json().get("events",[]):
+        if event.get("status",{}).get("type",{}).get("state")!="pre":
+            continue
+        kickoff=datetime.fromisoformat(event["date"].replace("Z","+00:00"))
+        if kickoff <= now:
+            continue
+        game=event["competitions"][0]
+        names={c["homeAway"]:c["team"]["displayName"] for c in game["competitors"]}
+        event_key=key(names["home"],names["away"],kickoff.astimezone(timezone(timedelta(hours=3))).date())
+        for line in game.get("odds") or []:
+            if not line or not event_key:
+                continue
+            try:
+                row={"Avg"+side[0].upper():american(line["moneyline"][side]["open"]["odds"])
+                     for side in ("home","draw","away")}
+            except (ValueError,KeyError,TypeError):
+                continue
+            values=consensus(row)
+            if values:
+                events[event_key]={"observed":now.isoformat(),"probabilities":values,
+                                   "source":"espn-open","kickoff":kickoff.isoformat()}
+                break
+    return events
+
+def trial(payload, cache, now, path=PROCESSED_DIR / "market_trial_2026_2027.json"):
+    """Keep the first paired forecast; never infer a forecast from a result."""
+    from src.build_season_fixture_predictions import kickoff_utc
+    records = json.loads(path.read_text())["records"] if path.exists() else {}
+    results = {}
+    for week in payload["weeks"]:
+        for match in week["matches"]:
+            ko = kickoff_utc(match["date_time"])
+            if not ko:
+                continue
+            teams = [match["home_team"], match["away_team"]]
+            event = key(*teams, ko.astimezone(timezone(timedelta(hours=3))).date())
+            uid = f"{match['match_id']}:{ko.isoformat()}:{event}"
+            if match["is_played"]:
+                if uid in records and ko < now:
+                    parts = match["actual_score"].split("-")
+                    if len(parts)==2 and all(s.strip().isdigit() for s in parts):
+                        h,a = map(int,parts)
+                        results[uid] = "home" if h>a else "away" if a>h else "draw"
+                continue
+            if uid in records or not now < ko <= now+timedelta(hours=48):
+                continue
+            base = dict(home=match["home_win_probability"], draw=match["draw_probability"],
+                        away=match["away_win_probability"])
+            total = sum(base.values())
+            if not .99 <= total <= 1.01 or min(base.values()) < 0:
+                continue
+            base = {k:v/total for k,v in base.items()}
+            blend = candidate(cache,*teams,ko,now,base)
+            if blend:
+                records[uid] = dict(teams=teams, predicted_at=now.isoformat(),
+                                    source=cache[event]["source"], baseline=base, blend=blend)
+    metrics = {}
+    for arm in ("baseline","blend"):
+        hits = loss = 0
+        for uid,actual in results.items():
+            p = records[uid][arm]
+            if arm == "blend":
+                p = p["probabilities"]
+            hits += max(p,key=p.get)==actual
+            loss += sum((v-(side==actual))**2 for side,v in p.items())
+        metrics[arm] = dict(matches=len(results),hits=hits,
+                            brier=loss/len(results) if results else None)
+    path.write_text(json.dumps(dict(metrics=metrics,results=results,records=records),
+                               indent=2,ensure_ascii=False))
+    return metrics
+
+def main():
+    now=datetime.now(timezone.utc)
+    events = {k:v for k,v in read_cache().items() if datetime.fromisoformat(v["observed"])>now-timedelta(hours=36)}
+    fresh={}
+    try:
+        fresh.update(fixtures_csv())
+    except (requests.RequestException,KeyError,ValueError) as e:
+        print("::warning::CSV unavailable",type(e).__name__)
+    today=now.astimezone(timezone(timedelta(hours=3))).date()
+    for delta in range(3):
+        try:
+            for k,v in espn(today+timedelta(days=delta)).items():
+                fresh.setdefault(k,v)
+        except (requests.RequestException,KeyError,ValueError,IndexError) as e:
+            print("::warning::ESPN unavailable",type(e).__name__)
+    if not fresh:
         print("::warning::No valid T1 odds; keeping previous timestamp, expiry enforced.")
         return
-    PATH.write_text(json.dumps({"source":SOURCE,"events":events},indent=2))
-    print("T1 upcoming 1X2 events:",count)
+    events.update(fresh)
+    PATH.write_text(json.dumps({"events":events},indent=2))
+    print("T1 upcoming 1X2 events:",list(fresh))
 
 if __name__=="__main__":
     main()

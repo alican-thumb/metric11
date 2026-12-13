@@ -1,0 +1,109 @@
+{
+  "metrics": {
+    "baseline": {
+      "matches": 0,
+      "hits": 0,
+      "brier": null
+    },
+    "blend": {
+      "matches": 0,
+      "hits": 0,
+      "brier": null
+    }
+  },
+  "results": {},
+  "records": {
+    "317917:2026-12-13T10:30:00+00:00:2026-12-13:kocaelispor:genclerbirligi": {
+      "teams": [
+        "KOCAELİSPOR",
+        "GENÇLERBİRLİĞİ"
+      ],
+      "predicted_at": "2026-12-13T04:42:40.587628+00:00",
+      "source": "espn-open",
+      "baseline": {
+        "home": 0.464,
+        "draw": 0.31,
+        "away": 0.226
+      },
+      "blend": {
+        "version": "market30-v1",
+        "observed": "2026-12-13T04:39:01.697508+00:00",
+        "pick": "home",
+        "probabilities": {
+          "home": 0.48366780021792566,
+          "draw": 0.29381879228644553,
+          "away": 0.2225134074956288
+        }
+      }
+    },
+    "317913:2026-12-13T13:00:00+00:00:2026-12-13:rizespor:basaksehir": {
+      "teams": [
+        "ÇAYKUR RİZESPOR A.Ş.",
+        "İSTANBUL BAŞAKŞEHİR FK"
+      ],
+      "predicted_at": "2026-12-13T04:42:40.587628+00:00",
+      "source": "espn-open",
+      "baseline": {
+        "home": 0.308,
+        "draw": 0.291,
+        "away": 0.401
+      },
+      "blend": {
+        "version": "market30-v1",
+        "observed": "2026-12-13T04:39:01.697508+00:00",
+        "pick": "away",
+        "probabilities": {
+          "home": 0.34503003105278973,
+          "draw": 0.27993960733246515,
+          "away": 0.37503036161474507
+        }
+      }
+    },
+    "317916:2026-12-13T16:00:00+00:00:2026-12-13:fenerbahce:trabzonspor": {
+      "teams": [
+        "FENERBAHÇE A.Ş.",
+        "TRABZONSPOR A.Ş."
+      ],
+      "predicted_at": "2026-12-13T04:42:40.587628+00:00",
+      "source": "espn-open",
+      "baseline": {
+        "home": 0.269,
+        "draw": 0.293,
+        "away": 0.438
+      },
+      "blend": {
+        "version": "market30-v1",
+        "observed": "2026-12-13T04:39:01.697508+00:00",
+        "pick": "away",
+        "probabilities": {
+          "home": 0.34979184821815035,
+          "draw": 0.2726227239936517,
+          "away": 0.3775854277881979
+        }
+      }
+    },
+    "317910:2026-12-14T17:00:00+00:00:2026-12-14:gaziantep:besiktas": {
+      "teams": [
+        "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+        "BEŞİKTAŞ A.Ş."
+      ],
+      "predicted_at": "2026-12-13T04:43:20.458599+00:00",
+      "source": "espn-open",
+      "baseline": {
+        "home": 0.162,
+        "draw": 0.249,
+        "away": 0.589
+      },
+      "blend": {
+        "version": "market30-v1",
+        "observed": "2026-12-13T04:39:01.786408+00:00",
+        "pick": "away",
+        "probabilities": {
+          "home": 0.16607450227872395,
+          "draw": 0.23575358599184457,
+          "away": 0.5981719117294315
+        }
+      }
+    }
+  }
+}
