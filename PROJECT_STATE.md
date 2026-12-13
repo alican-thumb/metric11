@@ -1,5 +1,7 @@
 # Futbol İstihbarat Platformu - Proje Durumu
 
+13 Aralık 2026, akşam: cb60ef4 üzerine TFF 15. hafta 3 maç ve ESPN tam zamanlı 317916 (3-1; TFF geldiğinde öncelikli) eklendi. Fikstürde eksik/tekrarlı ID koruması ve yalnızca eşleşen maçlara son 48 saat ESPN FT yedeği. Önceki 134 tahmin kaydı değişmedi. Karne 62/134 yön, 7/134 skor; doğrulanmış ön kayıt 10/24 ve 0/24. İlk 3 eşleşmede 1/3 iki model, Brier 0,657 ve %30 piyasa 0,563. Deneysel, ana modele taşınmadı. Haftalık raporda maç öncesi bölüm; takım sayfalarında şampiyonluk aramasına özel başlık ve üç maç senaryosu. 19 test geçti. Simülasyon 13:19 UTC → 18:01 UTC: GS %39,98→60,34; TS %55,78→30,84; FB %0,17→0,80; BJK %0,66→1,52. Dört maçlık değişim, tek maçın nedensel etkisi değil.
+
 13 Aralık 2026: Yayın f29db0c (tahmin.metric11.com/taraftar, HTTP 200 ve kampanya çerezi doğrulandı). Neon migration amigo-source.sql uygulandı; 48 saat ilk temas, yeni üyelik ve ilk oy ayrı, takım/yerleşim bazlı rapor predict-app/db/amigo-report.sql. Gerçek dönüşüm henüz doğrulanmadı. Eşit sıra, sayısal toplam, otomatik yenileme, SEO ve özel API önbellek düzeltmeleri yayında.
 
 605f51a: TFF 15. hafta dört yeni sonuç 3/4 yön, 0/4 tam skor. Canlı weekly_evaluation 130 maç; 61/130 yön, 7/130 skor. Yalnızca 20 maç doğrulanmış ön kayıt, 9/20. En yüksek olasılığa göre alternatif 11/20, arşivde 67/130 ancak beraberlik yakalama 4/23 yerine 0/23. Kilitlere dokunmadan gelecekteki seçimlerde beraberliği ayrı uyarı yap. Eski sonuçlar model kazanımı sayılmaz.

@@ -282,6 +282,7 @@ def build_evaluation() -> dict:
         last_played_week = week["week"]
 
     overall = _summarize(all_evals)
+    locked = _summarize([e for e in all_evals if e["publication_is_prospective"]])
 
     # Ana sayfa özeti için en son oynanan hafta.
     last_week_block = next((w for w in reversed(weeks_out)), None)
@@ -290,6 +291,7 @@ def build_evaluation() -> dict:
         "generated_at": datetime.now().isoformat(),
         "season": "2026-2027",
         "summary": overall,
+        "prematch": locked,
         "last_played_week": last_played_week,
         "last_week": last_week_block,
         "weeks": weeks_out,
@@ -377,6 +379,18 @@ def _pick_comparison_lines(comparison: dict) -> list[str]:
 
 
 def build_markdown(payload: dict) -> str:
+    locked = payload.get("prematch", {})
+    verified = []
+    if locked.get("evaluated_matches"):
+        exact = locked["exact_score"]
+        verified = [
+            "## Maç başlamadan kaydedilen tahminler", "",
+            f"- Maç sonucu: **{locked['correct']}/{locked['evaluated_matches']}** ({_pct(locked['accuracy'])})",
+            f"- Tam skor: **{exact['correct']}/{exact['evaluated']}** ({_pct(exact['accuracy'])})",
+            f"- Olasılık hatası (Brier): **{_fmt_score(locked['brier_score'])}**. Düşük değer daha iyi.", "",
+            "Yalnızca başlama saatinden önce kaydedildiği doğrulanan tahminler sayılır. "
+            "Aşağıdaki sezon arşivinde geriye dönük hesaplamalar da vardır.", "",
+        ]
     s = payload["summary"]
     diagnostic = s.get("selective_publication_diagnostic", {})
     prospective = s.get("selective_publication_prospective", {})
@@ -386,6 +400,7 @@ def build_markdown(payload: dict) -> str:
         "",
         payload["feedback_note"],
         "",
+        *verified,
         "## Genel Karne",
         "",
         f"- Değerlendirilen maç: **{s['evaluated_matches']}**",

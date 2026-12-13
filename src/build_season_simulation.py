@@ -287,7 +287,7 @@ def team_page_path(team: str) -> str:
     return f"{_url_slug(team)}-mac-tahminleri-2026-27.html"
 
 
-def build_team_page(row: dict, rank: int, weeks: list[dict]) -> str:
+def build_team_page(row: dict, rank: int, weeks: list[dict], scenario=None) -> str:
     from src.build_match_pages import _date_text, _parse_dt, _pick_text
 
     team, name, s = row["team"], row["name"], row["sim"]
@@ -330,7 +330,21 @@ def build_team_page(row: dict, rank: int, weeks: list[dict]) -> str:
             f'⚽ Sıradaki maç: {escape(display_name(next_match["home_team"]))} - {escape(display_name(next_match["away_team"]))} '
             f'({escape(_date_text(nm_dt, with_day=False))}) — tahmini gör →</a>'
         )
-    hit_note = f"<p>Bu sezon {name} maçlarında tahmin isabetimiz: {played} maçta {hits}.</p>" if played else ""
+    hit_note = f"<p>Sezon arşivi: {played} maçta {hits} doğru sonuç. Geriye dönük hesaplamalar dahildir.</p>" if played else ""
+    if scenario and next_match and scenario["next_match"]["match_id"] == next_match["match_id"]:
+        opponent = escape(display_name(scenario["next_match"]["opponent"]))
+        labels = [("win", "Galibiyet"), ("draw", "Beraberlik"), ("loss", "Mağlubiyet")]
+        outcomes = "".join(
+            f'<div class="mp-stat"><div class="v">{_pct(scenario["outcomes"][key]["champion"])}</div>'
+            f'<div class="l">{label}</div></div>' for key, label in labels
+        )
+        next_html += (
+            f'<section class="mp-card" id="sampiyonluk"><h2>{escape(name)} şampiyon olur mu?</h2>'
+            f'<p>Şu anki tahmin: <strong>{_pct(s["champion"])}</strong>. {opponent} maçının her sonucu için '
+            f'kalan sezonu {_tr_int(SCENARIO_SIMS)} kez oynattık. Aşağıdaki yüzdeler maç sonucunu değil, '
+            f'{escape(name)} takımının sezonu şampiyon bitirme ihtimalini gösteriyor.</p>'
+            f'<div class="mp-grid">{outcomes}</div></section>'
+        )
     path = team_page_path(team)
     body = (
         _STYLE
@@ -346,7 +360,8 @@ def build_team_page(row: dict, rank: int, weeks: list[dict]) -> str:
         f'<a href="season_fixture_predictions_2026_2027.html">Tüm fikstür</a><a href="https://tahmin.metric11.com/taraftar">🔥 {escape(name)} taraftarı mısın? Amigo Ligi</a></div>'
         + _share_button(f"{BASE_URL}/{path}", f"{name} 2026-27: şampiyonluk {_pct(s['champion'])}, beklenen puan {s['avg_points']:.0f} — metric11")
     )
-    title = f"{name} Maç Tahminleri ve Fikstürü 2026-27"
+    title = (f"{name} Şampiyonluk İhtimali ve Maç Tahminleri 2026-27"
+             if scenario else f"{name} Maç Tahminleri ve Fikstürü 2026-27")
     description = (
         f"{name} 2026-27 Süper Lig fikstürü, maç maç tahminler ve sonuçlar. Şampiyonluk olasılığı {_pct(s['champion'])}, "
         f"ilk 4 {_pct(s['top4'])}, beklenen sezon sonu puanı {s['avg_points']:.0f}."
@@ -535,8 +550,10 @@ def main() -> None:
     SCENARIO_OUTPUT_JSON.write_text(json.dumps(scenario_payload, ensure_ascii=False, indent=2), encoding="utf-8")
     (PROCESSED_DIR / SCENARIO_PAGE_PATH).write_text(build_scenario_html(scenario_payload), encoding="utf-8")
     standings = sorted(teams, key=lambda r: (-r["pts"], -(r["gf"] - r["ga"]), -r["sim"]["avg_points"]))
+    scenarios = {item["team"]: item for item in scenario_payload["scenarios"]}
     for rank, row in enumerate(standings, start=1):
-        (PROCESSED_DIR / team_page_path(row["team"])).write_text(build_team_page(row, rank, weeks), encoding="utf-8")
+        page = build_team_page(row, rank, weeks, scenarios.get(row["team"]))
+        (PROCESSED_DIR / team_page_path(row["team"])).write_text(page, encoding="utf-8")
     leader = max(teams, key=lambda r: r["sim"]["champion"])
     print(f"Simülasyon: {after_week}. hafta sonrası, lider favori {leader['name']} {leader['sim']['champion']:.1%}")
 
