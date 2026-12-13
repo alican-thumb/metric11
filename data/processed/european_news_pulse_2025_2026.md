@@ -1,17 +1,15 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-12T22:03:50.251273+00:00
-Toplam ilgili haber: 24
+Üretim zamanı: 2026-12-13T09:42:02.813220+00:00
+Toplam ilgili haber: 21
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [Mohamed Salah Fenerbahçe Derbisinde Oynayacak Mı? Muhammed Salah'ın Sağlık Durumu Nasıl? FB TS Derbisi Öncesi Gözler Trabzonspor'da](https://www.cnnturk.com/spor/futbol/mohamed-salah-fenerbahce-derbisinde-oynayacak-mi-muhammed-salahin-saglik-durumu-nasil-fb-ts-derbisi-oncesi-gozler-trabzonsporda-3506253) — CNN Türk Spor · 2026-12-13T10:46:45+00:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
+- [Kadıköy'de dev randevu: İşte muhtemel 11'ler!](https://www.haberturk.com/spor/kadikoy-de-dev-randevu-fenerbahce-trabzonspor-maci-saat-kacta-hangi-kanalda-fenerbahce-trabzonspor-maci-muhtemel-11-ler-3934568) — Haberturk Spor · 2026-12-13T09:01:47+00:00 · turnuva=CL · kulüp=Fenerbahçe, Trabzonspor, Başakşehir
 - [Galatasaray Eyüpspor maçı hangi kanalda, saat kaçta? Osimhen Eyüpspor maçında oynayacak mı? Eyüpspor-GS ilk 11’ler ve canlı yayın izleme bilgileri!](https://www.cnnturk.com/spor/futbol/eyupspor-galatasaray-mac-kadrosu-galatasaray-eyupspor-maci-hangi-kanalda-saat-kacta-osimhen-eyupspor-macinda-oynayacak-mi-3505924) — CNN Türk Spor · 2026-12-12T18:41:04+00:00 · turnuva=CL · kulüp=Galatasaray, Eyüpspor
 - [EYÜPSPOR GALATASARAY CANLI İZLE ŞİFRESİZ| Eyüp GS Maçı Nereden İzlenir? İşte Eyüpspor GS Maç Kadroları ve Canlı Yayın Ekranı...](https://www.cnnturk.com/spor/futbol/eyupspor-galatasaray-canli-izle-sifresiz-eyup-gs-maci-nereden-izlenir-iste-eyupspor-gs-mac-kadrolari-ve-canli-yayin-ekrani-3506056) — CNN Türk Spor · 2026-12-12T18:39:37+00:00 · turnuva=CL · kulüp=Galatasaray, Eyüpspor
-- [Trabzonspor'da Fenerbahçe maçı öncesi Salah belirsizliği](https://www.cnnturk.com/spor/futbol/trabzonsporda-fenerbahce-maci-oncesi-salah-belirsizligi-3505929) — CNN Türk Spor · 2026-12-12T09:22:11+00:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
-- [Türk futbolunun gurur tablosu: UEFA'dan 96 milyon euro](https://www.hurriyet.com.tr/sporarena/turk-futbolunun-gurur-tablosu-uefadan-96-milyon-euro-43410932) — Hürriyet Spor · 2026-12-12T04:00:00+00:00 · turnuva=— · kulüp=Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor
-- [Mohamed Salah'ın sağlık durumu nasıl? Fenerbahçe maçında oynayacak mı? Açıklama geldi](https://www.cnnturk.com/spor/futbol/mohamed-salahin-saglik-durumu-nasil-fenerbahce-macinda-oynayacak-mi-aciklama-geldi-3505781) — CNN Türk Spor · 2026-12-11T19:27:35+00:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
-- [UEFA para yağdırdı! Türk kulüplerinin kasasına 96 milyon avro girdi...](https://www.cnnturk.com/spor/futbol/uefa-para-yagdirdi-turk-kuluplerinin-kasasina-96-milyon-avro-girdi-3505621) — CNN Türk Spor · 2026-12-11T14:24:28+00:00 · turnuva=— · kulüp=—
 - [Spor yazarlarından Trabzonsporlu yıldıza büyük övgü: "Gözlerimizin pasını siliyor"](https://www.takvim.com.tr/galeri/spor/spor-yazarlari-trabzonspor-jablonec-macini-degerlendirdi) — Takvim Spor · 2026-12-11T09:45:22+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Spor yazarlarından Italiano eleştirisi: "Anlam veremedim"](https://www.takvim.com.tr/galeri/spor/spor-yazarlari-bayer-leverkusen-besiktas-macini-degerlendirdi) — Takvim Spor · 2026-12-11T09:18:38+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Fenerbahçe'den Galatasaray'a dev fark! UEFA kulüpler sıralaması güncellendi](https://www.takvim.com.tr/spor/fenerbahce/2026/12/11/uefa-kulupler-siralamasi-guncellendi) — Takvim Spor · 2026-12-11T08:16:10+03:00 · turnuva=— · kulüp=Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor
@@ -27,6 +25,5 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Almanya'da farklı mağlubiyet! Beşiktaş Bayer Leverkusen'e 4-0 yenildi](https://www.takvim.com.tr/spor/besiktas/2026/12/10/canli-bayer-leverkusen-besiktas-uefa-avrupa-ligi-maci) — Takvim Spor · 2026-12-10T08:10:52+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Avrupa fırtınası yine esti! Trabzonspor Konferans Ligi'nde Jablonec'i 2-0 yendi](https://www.takvim.com.tr/spor/trabzonspor/2026/12/10/canli-trabzonspor-jablonec-uefa-konferans-ligi-maci) — Takvim Spor · 2026-12-10T07:50:42+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Galatasaray ve Fenerbahçe tekledi! Şampiyonlar Ligi puan durumu](https://www.takvim.com.tr/galeri/spor/sampiyonlar-ligi-puan-durumu-6-hafta) — Takvim Spor · 2026-12-10T01:21:59+03:00 · turnuva=CL · kulüp=Galatasaray, Fenerbahçe
-- [LASK Linz - Fenerbahçe maçı yorumları Libero'da: Çökmüş takımdan gol yedin!](https://www.takvim.com.tr/spor/fenerbahce/2026/12/09/lask-linz-fenerbahce-maci-yorumlari-liberoda) — Takvim Spor · 2026-12-10T00:08:21+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Kanarya Cimbom'a uydu! Fenerbahçe LASK Linz ile 2-2 berabere kaldı](https://www.takvim.com.tr/spor/fenerbahce/2026/12/09/canli-lask-linz-fenerbahce-sampiyonlar-ligi-maci) — Takvim Spor · 2026-12-09T09:45:42+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
