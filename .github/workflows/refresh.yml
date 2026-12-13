@@ -61,6 +61,10 @@ jobs:
           python -m src.collect_tff_season_fixture || true
           python -m src.advance_season_state || true
 
+      - name: Collect pre-match market consensus
+        continue-on-error: true
+        run: python -m src.market_signals
+
       - name: Rebuild dashboards
         continue-on-error: true
         env:

@@ -16,6 +16,7 @@ from html import escape
 from pathlib import Path
 
 from src.config import PROCESSED_DIR, SEASON
+from src import market_signals
 from src.html_utils import nav_links_html, telegram_cta_html
 from src.model_league_predictions import (
     compute_final_state,
@@ -168,6 +169,7 @@ def draw_warning_challenger(raw_pick: str, display_pick: str) -> dict:
 
 
 def build_predictions() -> dict:
+    markets = market_signals.read_cache()
     fixture_payload = json.loads(FIXTURE_PATH.read_text(encoding="utf-8"))
     history_matches = normalize_matches(
         json.loads(HISTORY_INPUT_PATH.read_text(encoding="utf-8"))
@@ -229,6 +231,9 @@ def build_predictions() -> dict:
                 del snapshots[match_id_key]
                 frozen = None
             frozen_publication = None
+            warning = False
+            market = None
+            now = _utc_now()
             if frozen is not None:
                 # Bu maç daha önce oynanmış HALDE bulunmuş ve dondurulmuş: aynı tahmini
                 # tekrar kullan, YENİDEN HESAPLAMA. Aksi halde her pipeline çalışmasında
@@ -241,6 +246,8 @@ def build_predictions() -> dict:
                 raw_predicted = frozen["raw_predicted"]
                 predicted = frozen["predicted"]
                 frozen_publication = frozen.get("publication")
+                warning = frozen.get("draw_warning", False)
+                market = frozen.get("market")
             else:
                 try:
                     match_dt = parse_tff_datetime(m.get("date_time") or "")
@@ -265,10 +272,13 @@ def build_predictions() -> dict:
                 predicted = draw_calibrated_prediction(
                     probs["home"], probs["draw"], probs["away"], prediction.get("strength_edge", 0.0)
                 )
+                if not is_played and kickoff and now < kickoff:
+                    warning = predicted == "draw" and raw_predicted != "draw"
+                    predicted = raw_predicted
+                    market = market_signals.candidate(markets, home_name, away_name, kickoff, now, probs)
             publication = frozen_publication or publication_metadata(
                 prediction, predicted, is_new_team=is_new, policy=publication_policy
             )
-            now = _utc_now()
             in_window = not is_played and kickoff is not None and kickoff - timedelta(days=1) <= now < kickoff
             if frozen is None and (is_played or in_window):
                 # Tahminle birlikte o anda geçerli yayın kararını da kilitle. Böylece
@@ -283,7 +293,11 @@ def build_predictions() -> dict:
                     "publication": publication,
                 }
                 if in_window:
-                    frozen["challenger"] = draw_warning_challenger(raw_predicted, predicted)
+                    frozen["model_version"] = "poisson-elo-argmax-2026-12-v2"
+                    frozen["draw_warning"] = warning
+                    frozen["market"] = market
+                    frozen["challenger"] = draw_warning_challenger(raw_predicted, "draw" if warning else predicted)
+                    frozen["challenger"]["version"] = "argmax-warning-v2"
             is_prospective = valid_prematch_lock(frozen or {}, kickoff, teams)
             week_matches.append({
                 "match_id": m["match_id"],
@@ -296,6 +310,8 @@ def build_predictions() -> dict:
                 "raw_predicted": raw_predicted,
                 "predicted": predicted,
                 "publication_is_prospective": is_prospective,
+                "draw_warning": warning,
+                "market": market,
                 "challenger": frozen.get("challenger") if frozen and is_prospective else None,
                 **publication,
                 **prediction,
@@ -526,6 +542,7 @@ def _match_card(m: dict, signals: dict | None = None, scorers: dict | None = Non
   <div class="mc-date">{escape(_fmt_date(m['date_time']))}</div>
   <div class="mc-teams"><span>{escape(m['home_team'])}</span><span class="vs">vs</span><span>{escape(m['away_team'])}</span></div>
   <div class="mc-pick {pick_class}">Model tahmini: {escape(pick_text)}</div>
+  {'<div class="mc-conf">Beraberlik riski var. Favori ile rakibi birbirine yakın.</div>' if m.get('draw_warning') else ''}
   {confidence_html}
   <div class="mc-probs"><span style="color:#4ade80">Ev %{round(m['home_win_probability']*100)}</span><span>X %{round(m['draw_probability']*100)}</span><span style="color:#f87171">Dep %{round(m['away_win_probability']*100)}</span></div>
   {scoreline_html}

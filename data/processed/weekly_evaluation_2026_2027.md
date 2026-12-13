@@ -4,16 +4,16 @@ Oynanan her maçın sonucu, tahmin motorunun takım formu/Elo durumunu ilerletir
 
 ## Genel Karne
 
-- Değerlendirilen maç: **126**
-- Maç sonucu (ev / beraberlik / deplasman): **58/126** (%46)
-- Tam skor: **7/126** (%6); karşılaştırılamayan maç: 0.
+- Değerlendirilen maç: **130**
+- Maç sonucu (ev / beraberlik / deplasman): **61/130** (%47)
+- Tam skor: **7/130** (%5); karşılaştırılamayan maç: 0.
 - Beraberlik yakalama: **4/23** (%17)
-- Yüksek güvenli maç isabeti: **35/51** (%69)
-- Güçlü seçim tanı metriği: **27/39** (%69), kapsam %31
-- İleriye dönük kilitli güçlü seçim: **3/4** (%75), kapsam %25
-- Maç öncesinde kaydı doğrulanabilen: **16/126 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
-- Brier score: **0.595** (düşük daha iyi; 2025-26 referans 0.600)
-- Log loss: **0.995** (düşük daha iyi; 2025-26 referans 1.005)
+- Yüksek güvenli maç isabeti: **37/53** (%70)
+- Güçlü seçim tanı metriği: **28/40** (%70), kapsam %31
+- İleriye dönük kilitli güçlü seçim: **4/5** (%80), kapsam %25
+- Maç öncesinde kaydı doğrulanabilen: **20/130 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
+- Brier score: **0.589** (düşük daha iyi; 2025-26 referans 0.600)
+- Log loss: **0.987** (düşük daha iyi; 2025-26 referans 1.005)
 
 _Tanı metriği bugünkü yayın politikasını geçmiş maçlara uygular ve ürün iddiası değildir. İleriye dönük metrik, karar maçtan önce snapshot'a kilitlendikten sonra birikir._
 
@@ -23,9 +23,9 @@ _"Beyan edilen ort. olasılık" ile "İsabet" arasındaki fark büyükse (özell
 
 | Güven bandı | Maç | İsabet | Beyan edilen ort. olasılık | Brier | Log loss | Referans (2025-26: isabet / brier / logloss) |
 | --- | --- | --- | --- | --- | --- | --- |
-| HIGH | 51 | 35/51 (%69) | %62 | 0.474 | 0.823 | %64 / 0.516 / 0.885 |
+| HIGH | 53 | 37/53 (%70) | %63 | 0.462 | 0.807 | %64 / 0.516 / 0.885 |
 | MEDIUM | 38 | 10/38 (%26) | %45 | 0.704 | 1.147 | %54 / 0.619 / 1.032 |
-| LOW | 37 | 13/37 (%35) | %36 | 0.649 | 1.076 | %48 / 0.670 / 1.103 |
+| LOW | 39 | 14/39 (%36) | %36 | 0.648 | 1.074 | %48 / 0.670 / 1.103 |
 
 ### Seçilen tarafa göre isabet
 
@@ -34,8 +34,8 @@ _Model hangi tarafı seçtiğinde ne oldu? Belirli bir seçimde (ör. deplasman 
 | Seçim | Maç | İsabet | Gerçekleşen (Ev / X / Dep) |
 | --- | --- | --- | --- |
 | Ev | 62 | 35/62 (%56) | 35 / 10 / 17 |
-| Beraberlik | 22 | 4/22 (%18) | 10 / 4 / 8 |
-| Deplasman | 42 | 19/42 (%45) | 14 / 9 / 19 |
+| Beraberlik | 23 | 4/23 (%17) | 10 / 4 / 9 |
+| Deplasman | 45 | 22/45 (%49) | 14 / 9 / 22 |
 
 ### Ham model ve ekrandaki seçim
 
@@ -43,16 +43,25 @@ Ham seçim en yüksek olasılıklı sonuçtur; ekrandaki seçim karar kuralını
 
 | Örneklem | Maç | Ham isabet | Ekran isabeti | Ham beraberlik | Ekran beraberliği | Kuralın kazandırdığı / kaybettirdiği |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sezon arşivi | 126 | 64/126 | 58/126 | 0/23 | 4/23 | 4 / 10 (21 farklı seçim) |
-| Maç öncesi kilitli | 16 | 8/16 | 6/16 | 0/6 | 1/6 | 1 / 3 (6 farklı seçim) |
+| Sezon arşivi | 130 | 67/130 | 61/130 | 0/23 | 4/23 | 4 / 10 (22 farklı seçim) |
+| Maç öncesi kilitli | 20 | 11/20 | 9/20 | 0/6 | 1/6 | 1 / 3 (7 farklı seçim) |
 
 Eşleşmeyen veya eksik seçim: arşiv 0, kilitli 0.
 
 ### Beraberlik uyarısı deneyi
 
-Maçtan önce kilitlenen 1 maçta aday 0, mevcut kural 0 kez tuttu. 0 uyarının 0 tanesi doğru; toplam gerçek beraberlik 1.
+Maçtan önce kilitlenen 5 maçta aday 3, mevcut kural 3 kez tuttu. 1 uyarının 0 tanesi doğru; toplam gerçek beraberlik 1.
 
 [Olasılık kovaları ve seçici yayın politikası →](prediction_calibration_audit_2026_2027.html)
+
+## Hafta 15 — 3/4 isabet (%75)
+
+| Maç | Skor | Tahmin | Sonuç | Güven |
+| --- | --- | --- | --- | --- |
+| ARCA ÇORUM FK - AMED SPORTİF FAALİYETLER | 0 - 4 | Deplasman | ✅ | HIGH |
+| ERZURUMSPOR FK - KASIMPAŞA A.Ş. | 0 - 1 | Beraberlik | ❌ | LOW |
+| CORENDON ALANYASPOR - SAMSUNSPOR A.Ş. | 1 - 2 | Deplasman | ✅ | LOW |
+| EYÜPSPOR - GALATASARAY A.Ş. | 0 - 4 | Deplasman | ✅ | HIGH |
 
 ## Hafta 14 — 3/9 isabet (%33)
 

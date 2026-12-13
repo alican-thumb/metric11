@@ -68,16 +68,16 @@
 <h2>Genel Karne</h2>
 
 <ul>
-<li>Değerlendirilen maç: <strong>126</strong></li>
-<li>Maç sonucu (ev / beraberlik / deplasman): <strong>58/126</strong> (%46)</li>
-<li>Tam skor: <strong>7/126</strong> (%6); karşılaştırılamayan maç: 0.</li>
+<li>Değerlendirilen maç: <strong>130</strong></li>
+<li>Maç sonucu (ev / beraberlik / deplasman): <strong>61/130</strong> (%47)</li>
+<li>Tam skor: <strong>7/130</strong> (%5); karşılaştırılamayan maç: 0.</li>
 <li>Beraberlik yakalama: <strong>4/23</strong> (%17)</li>
-<li>Yüksek güvenli maç isabeti: <strong>35/51</strong> (%69)</li>
-<li>Güçlü seçim tanı metriği: <strong>27/39</strong> (%69), kapsam %31</li>
-<li>İleriye dönük kilitli güçlü seçim: <strong>3/4</strong> (%75), kapsam %25</li>
-<li>Maç öncesinde kaydı doğrulanabilen: <strong>16/126 maç</strong>. Geri kalan maçlar ileriye dönük isabete dahil değildir.</li>
-<li>Brier score: <strong>0.595</strong> (düşük daha iyi; 2025-26 referans 0.600)</li>
-<li>Log loss: <strong>0.995</strong> (düşük daha iyi; 2025-26 referans 1.005)</li>
+<li>Yüksek güvenli maç isabeti: <strong>37/53</strong> (%70)</li>
+<li>Güçlü seçim tanı metriği: <strong>28/40</strong> (%70), kapsam %31</li>
+<li>İleriye dönük kilitli güçlü seçim: <strong>4/5</strong> (%80), kapsam %25</li>
+<li>Maç öncesinde kaydı doğrulanabilen: <strong>20/130 maç</strong>. Geri kalan maçlar ileriye dönük isabete dahil değildir.</li>
+<li>Brier score: <strong>0.589</strong> (düşük daha iyi; 2025-26 referans 0.600)</li>
+<li>Log loss: <strong>0.987</strong> (düşük daha iyi; 2025-26 referans 1.005)</li>
 </ul>
 
 <p><em>Tanı metriği bugünkü yayın politikasını geçmiş maçlara uygular ve ürün iddiası değildir. İleriye dönük metrik, karar maçtan önce snapshot&#x27;a kilitlendikten sonra birikir.</em></p>
@@ -97,11 +97,11 @@
 </tr></thead><tbody>
 <tr>
 <td>HIGH</td>
-<td>51</td>
-<td>35/51 (%69)</td>
-<td>%62</td>
-<td>0.474</td>
-<td>0.823</td>
+<td>53</td>
+<td>37/53 (%70)</td>
+<td>%63</td>
+<td>0.462</td>
+<td>0.807</td>
 <td>%64 / 0.516 / 0.885</td>
 </tr>
 <tr>
@@ -115,11 +115,11 @@
 </tr>
 <tr>
 <td>LOW</td>
-<td>37</td>
-<td>13/37 (%35)</td>
+<td>39</td>
+<td>14/39 (%36)</td>
 <td>%36</td>
-<td>0.649</td>
-<td>1.076</td>
+<td>0.648</td>
+<td>1.074</td>
 <td>%48 / 0.670 / 1.103</td>
 </tr>
 </tbody></table>
@@ -142,15 +142,15 @@
 </tr>
 <tr>
 <td>Beraberlik</td>
-<td>22</td>
-<td>4/22 (%18)</td>
-<td>10 / 4 / 8</td>
+<td>23</td>
+<td>4/23 (%17)</td>
+<td>10 / 4 / 9</td>
 </tr>
 <tr>
 <td>Deplasman</td>
-<td>42</td>
-<td>19/42 (%45)</td>
-<td>14 / 9 / 19</td>
+<td>45</td>
+<td>22/45 (%49)</td>
+<td>14 / 9 / 22</td>
 </tr>
 </tbody></table>
 
@@ -169,21 +169,21 @@
 </tr></thead><tbody>
 <tr>
 <td>Sezon arşivi</td>
-<td>126</td>
-<td>64/126</td>
-<td>58/126</td>
+<td>130</td>
+<td>67/130</td>
+<td>61/130</td>
 <td>0/23</td>
 <td>4/23</td>
-<td>4 / 10 (21 farklı seçim)</td>
+<td>4 / 10 (22 farklı seçim)</td>
 </tr>
 <tr>
 <td>Maç öncesi kilitli</td>
-<td>16</td>
-<td>8/16</td>
-<td>6/16</td>
+<td>20</td>
+<td>11/20</td>
+<td>9/20</td>
 <td>0/6</td>
 <td>1/6</td>
-<td>1 / 3 (6 farklı seçim)</td>
+<td>1 / 3 (7 farklı seçim)</td>
 </tr>
 </tbody></table>
 
@@ -191,9 +191,48 @@
 
 <h3>Beraberlik uyarısı deneyi</h3>
 
-<p>Maçtan önce kilitlenen 1 maçta aday 0, mevcut kural 0 kez tuttu. 0 uyarının 0 tanesi doğru; toplam gerçek beraberlik 1.</p>
+<p>Maçtan önce kilitlenen 5 maçta aday 3, mevcut kural 3 kez tuttu. 1 uyarının 0 tanesi doğru; toplam gerçek beraberlik 1.</p>
 
 <p><a href="prediction_calibration_audit_2026_2027.html">Olasılık kovaları ve seçici yayın politikası →</a></p>
+
+<h2>Hafta 15 — 3/4 isabet (%75)</h2>
+
+<table class="md-table"><thead><tr>
+<th>Maç</th>
+<th>Skor</th>
+<th>Tahmin</th>
+<th>Sonuç</th>
+<th>Güven</th>
+</tr></thead><tbody>
+<tr>
+<td>ARCA ÇORUM FK - AMED SPORTİF FAALİYETLER</td>
+<td>0 - 4</td>
+<td>Deplasman</td>
+<td>✅</td>
+<td>HIGH</td>
+</tr>
+<tr>
+<td>ERZURUMSPOR FK - KASIMPAŞA A.Ş.</td>
+<td>0 - 1</td>
+<td>Beraberlik</td>
+<td>❌</td>
+<td>LOW</td>
+</tr>
+<tr>
+<td>CORENDON ALANYASPOR - SAMSUNSPOR A.Ş.</td>
+<td>1 - 2</td>
+<td>Deplasman</td>
+<td>✅</td>
+<td>LOW</td>
+</tr>
+<tr>
+<td>EYÜPSPOR - GALATASARAY A.Ş.</td>
+<td>0 - 4</td>
+<td>Deplasman</td>
+<td>✅</td>
+<td>HIGH</td>
+</tr>
+</tbody></table>
 
 <h2>Hafta 14 — 3/9 isabet (%33)</h2>
 
