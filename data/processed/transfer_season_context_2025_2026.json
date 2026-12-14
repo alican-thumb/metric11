@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T17:19:34.817710+00:00",
+  "generated_at": "2026-12-14T20:27:15.293539+00:00",
   "season": "2025_2026",
   "summary": {
     "free_agents_count": 94,
     "final_year_count": 337,
-    "transfer_signals_count": 25,
+    "transfer_signals_count": 27,
     "transfer_status_counts": {
       "OFFICIAL": 0,
-      "CORROBORATED": 0,
-      "RUMOR": 5,
-      "REVIEW_REQUIRED": 20
+      "CORROBORATED": 1,
+      "RUMOR": 4,
+      "REVIEW_REQUIRED": 22
     },
     "promotion_events_count": 1,
     "free_agent_total_market_value_eur": 180425000
@@ -460,6 +460,102 @@
   ],
   "transfer_signals": [
     {
+      "player_name": "RENATO SAM-NA NHAGA",
+      "from_club": "GALATASARAY A.Ş.",
+      "to_club": "Başakşehir",
+      "transfer_type": "permanent",
+      "window": "summer_2026",
+      "signal_type": "transfer_fee",
+      "confidence": "MEDIUM",
+      "tm_market_value_eur": null,
+      "direction_quality": "TARGET_IDENTIFIED",
+      "article_id": "ab4bf6da3fb1",
+      "title": "Galatasaray'da Renato Nhaga ayrılığı: Başakşehir bonservisiyle transfer istiyor - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2YzFZN0I0Zk5JZW9LdHNzX2FwcWM3Y2ROTlJmVWhweVRZSUVaNDdtMjFpRVNONlhPaTBrZTNCOFZVemJfREpEb25Fa0djVFk?oc=5",
+      "source": "懂球帝",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Başakşehir transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-13T08:40:09+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "HIGH",
+      "verification_status": "CORROBORATED",
+      "interpretation": "Birden fazla kaynak aynı yönlü iddiayı taşıyor; resmi açıklama beklenir.",
+      "source_count": 2,
+      "sources": [
+        "懂球帝",
+        "Sporx.com"
+      ],
+      "evidence": [
+        {
+          "source": "懂球帝",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Başakşehir transfer",
+          "title": "Galatasaray'da Renato Nhaga ayrılığı: Başakşehir bonservisiyle transfer istiyor - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2YzFZN0I0Zk5JZW9LdHNzX2FwcWM3Y2ROTlJmVWhweVRZSUVaNDdtMjFpRVNONlhPaTBrZTNCOFZVemJfREpEb25Fa0djVFk?oc=5",
+          "published_at": "2026-12-13T08:40:09+00:00",
+          "first_observed_at": null
+        },
+        {
+          "source": "Sporx.com",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Başakşehir transfer",
+          "title": "Galatasaray'da ayrılık gündemde! Başakşehir, Nhaga'nın peşinde - Sporx.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0xkelN5aDQ1TmlsQ0JlWVQ3RlFuNy0wLVBKUkZTRzRkM2U4clJGRGR1c2lHQXJydWlTQndoQndQQWNYOE81dklmcDlkY3BRWldERW8yQkVLLVVwbEl5UVd6cGJVSHdRNlBOczBXVnEyd3hPanRCMXROQ1J4dEpLY3JTdjhRakVaYUZoU1RiYnpGT2VGV05uNTVMSHItaUHSAaIBQVVfeXFMT1NyanBWMTNnNmU2dDRjYjJkald1eElBNWtxN0pXOGF2UUU3YmpGUVRWWW1VTl9JNks0S0J5RWlON29vVVVkNVVWRTNmUWo0TVpNS09Ja0VtT1lKdUJrSnA4MjFrS2RicXdpaUEtU2p1T1FSYnBsYVd5cGMyekV1MnpxNUx0Skp0b3VfRnZiclZVc0lCSFpwZk1oem9yejRIVUJ3?oc=5",
+          "published_at": "2026-12-11T10:59:00+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": "3. Lig takımının genç yıldızı",
+      "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "official_transfer",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
+      "article_id": "ed4009a05670",
+      "title": "3. Lig takımının genç yıldızı Beşiktaş'a transfer oldu - Gazete Vatan",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHpiQ2JsVXZoOWRaZTFNeDlmUS1fdmpDWXlEMEVNSEVLTXpXcE4yWWZGMnNvUGpnRURIS2ZUTHRJT3VQSTJ1bFVDT0JUTklISzZkeDB0azBOZU1KMzUxZkdaVkNOQ2VTTFhTc2dFR1l5cFc5anUtR0dRWXM3cEN6ZzJHUzAtM1gtbFhLbk9LTkNBTHZvOXdXM1pXVzFRdw?oc=5",
+      "source": "Gazete Vatan",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Beşiktaş transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-14T13:38:47+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "MEDIUM",
+      "verification_status": "RUMOR",
+      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
+      "source_count": 1,
+      "sources": [
+        "Gazete Vatan"
+      ],
+      "evidence": [
+        {
+          "source": "Gazete Vatan",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Beşiktaş transfer",
+          "title": "3. Lig takımının genç yıldızı Beşiktaş'a transfer oldu - Gazete Vatan",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHpiQ2JsVXZoOWRaZTFNeDlmUS1fdmpDWXlEMEVNSEVLTXpXcE4yWWZGMnNvUGpnRURIS2ZUTHRJT3VQSTJ1bFVDT0JUTklISzZkeDB0azBOZU1KMzUxZkdaVkNOQ2VTTFhTc2dFR1l5cFc5anUtR0dRWXM3cEN6ZzJHUzAtM1gtbFhLbk9LTkNBTHZvOXdXM1pXVzFRdw?oc=5",
+          "published_at": "2026-12-14T13:38:47+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
       "player_name": "Roggerio Nyakossi",
       "from_club": null,
       "to_club": "Trabzonspor",
@@ -495,47 +591,6 @@
           "title": "Trabzonspor'un Nwaiwu önlemi: Roggerio Nyakossi - Fotospor",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0R6QkMyMDdlMFdFR1E4Z2VGSTNCR3M0bEVIaERick5ibW9pNUt2eVRwZzFITldXTHBTWjhUbnRzQ1ZpbHB2dVVjR1hlNllGQ2g5anZxaFAzZHJKbkNMdmRBalpORU43X0wxTnpKaTd5Q3JHcXowSTNZNVV2OWpUX2t3MG9kZG1vVWV3ZWt2Q1V1eHlPM1gw?oc=5",
           "published_at": "2026-12-14T12:21:08+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": "Stanimir Stoilov",
-      "from_club": null,
-      "to_club": "Göztepe",
-      "signal_type": "interest",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
-      "article_id": "705a4b659eb0",
-      "title": "Göztepe'de Stanimir Stoilov transferi açıkladı - Gazete Vatan",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmtLYnJnR2tWb3FCdHV1LW5Za2dZb1hsYldSTzlzZmhvdVpHTC1JbDl5Y1Nra1dFWGVRTzA0b01PZFUweHBZRVVkUmhvS3dnTC1Nb2Q1Q1lvQkZmSEt3a2l3WU1jaTdPZEZ3TmtxMzg5bmRDdi0xVVg1MDZRVnlHbHIzR3FJSE1Ca3draFNLQlVyVWF5S2dJdTR0dkY?oc=5",
-      "source": "Gazete Vatan",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Göztepe transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-14T08:16:57+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "MEDIUM",
-      "verification_status": "RUMOR",
-      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
-      "source_count": 1,
-      "sources": [
-        "Gazete Vatan"
-      ],
-      "evidence": [
-        {
-          "source": "Gazete Vatan",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Göztepe transfer",
-          "title": "Göztepe'de Stanimir Stoilov transferi açıkladı - Gazete Vatan",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmtLYnJnR2tWb3FCdHV1LW5Za2dZb1hsYldSTzlzZmhvdVpHTC1JbDl5Y1Nra1dFWGVRTzA0b01PZFUweHBZRVVkUmhvS3dnTC1Nb2Q1Q1lvQkZmSEt3a2l3WU1jaTdPZEZ3TmtxMzg5bmRDdi0xVVg1MDZRVnlHbHIzR3FJSE1Ca3draFNLQlVyVWF5S2dJdTR0dkY?oc=5",
-          "published_at": "2026-12-14T08:16:57+00:00",
           "first_observed_at": null
         }
       ],
@@ -585,65 +640,24 @@
       "model_use": false
     },
     {
-      "player_name": "Tochi Chukwuani",
-      "from_club": null,
-      "to_club": "Samsunspor",
-      "signal_type": "interest",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
-      "article_id": "6a6d6471c384",
-      "title": "Samsunspor'da Tochi Chukwuani transferi iddiası! - Samsun Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXBfT0VFN29PcTdrbHpFelhfYV9JZDNILUxfWTZRMFIxeGdhcTdoLVQ1eFctbElsNmZvbV9mNUFPNFJhUHVGVVJqWVZ3QXdUSm55NGc0Ri1fMl9rNkRxNFBtMFFSSlgzNDZQcmxXUkdueEtPRU9GUlc5MVJsZjI2WGxLbV82VE9jZF9odTdB?oc=5",
-      "source": "Samsun Gazetesi",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Samsunspor transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-13T15:59:00+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "MEDIUM",
-      "verification_status": "RUMOR",
-      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
-      "source_count": 1,
-      "sources": [
-        "Samsun Gazetesi"
-      ],
-      "evidence": [
-        {
-          "source": "Samsun Gazetesi",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Samsunspor transfer",
-          "title": "Samsunspor'da Tochi Chukwuani transferi iddiası! - Samsun Gazetesi",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXBfT0VFN29PcTdrbHpFelhfYV9JZDNILUxfWTZRMFIxeGdhcTdoLVQ1eFctbElsNmZvbV9mNUFPNFJhUHVGVVJqWVZ3QXdUSm55NGc0Ri1fMl9rNkRxNFBtMFFSSlgzNDZQcmxXUkdueEtPRU9GUlc5MVJsZjI2WGxLbV82VE9jZF9odTdB?oc=5",
-          "published_at": "2026-12-13T15:59:00+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": "RENATO SAM-NA NHAGA",
-      "from_club": "GALATASARAY A.Ş.",
-      "to_club": "Başakşehir",
+      "player_name": "BATISTA ADELINO MENDY",
+      "from_club": "TRABZONSPOR A.Ş.",
+      "to_club": "Fenerbahçe",
       "transfer_type": "permanent",
       "window": "summer_2026",
-      "signal_type": "transfer_fee",
+      "signal_type": "departure",
       "confidence": "LOW",
       "tm_market_value_eur": null,
       "direction_quality": "TARGET_IDENTIFIED",
-      "article_id": "ab4bf6da3fb1",
-      "title": "Galatasaray'da Renato Nhaga ayrılığı: Başakşehir bonservisiyle transfer istiyor - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2YzFZN0I0Zk5JZW9LdHNzX2FwcWM3Y2ROTlJmVWhweVRZSUVaNDdtMjFpRVNONlhPaTBrZTNCOFZVemJfREpEb25Fa0djVFk?oc=5",
-      "source": "懂球帝",
+      "article_id": "fb2580f7cdde",
+      "title": "Batista Mendy Neden Oynamıyor? Batista Mendy Sakat Mı, Cezalı Mı, Kadro Dışı Mı? Batista Mendy Fenerbahçe Maçında Oynayacak Mı? Mendy Trabzonspor'dan Ayrılıyor Mu? - Doğubayazıt Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObVplVXRsaEZCODl5cjRmVVJLNmVNaEpEQmhyZW81bmVvZnEya1VROW82NWRGOFJzdXZxRGxXZ3FtUXpacjhURWtuTWRBd2tnbHNib0dzLUVneEJqNXpDUHhqbnpqY0psU044d19xaFdQX29SVnJfSVlSWmVnUGQwTnlkTnRwekdEVUdyeGY5blZ6SU5IVFFIdTNYLUo1X0N0TTFyWW5EOXQxbi1vVk5CMWljTURnSmg2RloyR2hZUkktZ0VYSEZpSW9QdHVJdEZTcWRBX3BHMEpvd1FCbmdsLUhhM3RJMUlzLTJ5SHhrNmt0WGRmY1hPcEE0bVVDTUxnYVRoRUphNWVqWUZOcXdOUmZ2ZTEzcGs?oc=5",
+      "source": "Doğubayazıt Gazetesi",
       "source_type": "google_news",
       "account_type": null,
-      "query": "Başakşehir transfer",
+      "query": "Süper Lig sakat cezalı",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-13T08:40:09+00:00",
+      "published_at": "2026-12-10T20:35:00+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "HIGH",
@@ -651,18 +665,227 @@
       "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
       "source_count": 1,
       "sources": [
-        "懂球帝"
+        "Doğubayazıt Gazetesi"
       ],
       "evidence": [
         {
-          "source": "懂球帝",
+          "source": "Doğubayazıt Gazetesi",
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
-          "query": "Başakşehir transfer",
-          "title": "Galatasaray'da Renato Nhaga ayrılığı: Başakşehir bonservisiyle transfer istiyor - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2YzFZN0I0Zk5JZW9LdHNzX2FwcWM3Y2ROTlJmVWhweVRZSUVaNDdtMjFpRVNONlhPaTBrZTNCOFZVemJfREpEb25Fa0djVFk?oc=5",
-          "published_at": "2026-12-13T08:40:09+00:00",
+          "query": "Süper Lig sakat cezalı",
+          "title": "Batista Mendy Neden Oynamıyor? Batista Mendy Sakat Mı, Cezalı Mı, Kadro Dışı Mı? Batista Mendy Fenerbahçe Maçında Oynayacak Mı? Mendy Trabzonspor'dan Ayrılıyor Mu? - Doğubayazıt Gazetesi",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObVplVXRsaEZCODl5cjRmVVJLNmVNaEpEQmhyZW81bmVvZnEya1VROW82NWRGOFJzdXZxRGxXZ3FtUXpacjhURWtuTWRBd2tnbHNib0dzLUVneEJqNXpDUHhqbnpqY0psU044d19xaFdQX29SVnJfSVlSWmVnUGQwTnlkTnRwekdEVUdyeGY5blZ6SU5IVFFIdTNYLUo1X0N0TTFyWW5EOXQxbi1vVk5CMWljTURnSmg2RloyR2hZUkktZ0VYSEZpSW9QdHVJdEZTcWRBX3BHMEpvd1FCbmdsLUhhM3RJMUlzLTJ5SHhrNmt0WGRmY1hPcEE0bVVDTUxnYVRoRUphNWVqWUZOcXdOUmZ2ZTEzcGs?oc=5",
+          "published_at": "2026-12-10T20:35:00+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": "DUSAN VLAHOVIC",
+      "from_club": "BEŞİKTAŞ A.Ş.",
+      "to_club": null,
+      "transfer_type": "permanent",
+      "window": "summer_2026",
+      "signal_type": "departure",
+      "confidence": "LOW",
+      "tm_market_value_eur": null,
+      "direction_quality": "TARGET_UNRESOLVED",
+      "article_id": "7ab1afa27d8f",
+      "title": "Dusan Vlahovic’ten transfer açıklaması! Beşiktaş’tan ayrılacak mı? - A Spor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3FSYjBGLVg4dWNWYV8tREdlWnRMRk1jeEVmazFPQXlsRllMXzN6YWlMVF9SbFBJRncxb3MtYms4WkM1U2hldTgwU1RhSlU2cjRBby1CaDRFYUhFRzJrTnphZGdRZXNWVFVISlVfXzVJSDFHaGxyNllhV2w5bXJLVFVRcm5fS05ZdmJTb2QzYnhUVDBUdXFYRXhmbGtMOWpWVFZjZtIBqgFBVV95cUxNQ3dFOXZkR1NSNEd0ZF9GMmZ1YnB5UEZzTzI0emZPWk40YUdlMnRpNGtHN3ZjdHpld3VCZExHUWQ5Z1drbnBPMWdfUFcweHp6M2t4UFpFOUZsY3RLZVlENlVMMkR0SU9SLUM1RnVBemFtbFFHZ0tuOGQwWThYS2RndFJobmRKMGJEV2tYQmJkeEE5VWFpZkdkR05TdVZ5TGt1WXY5dVlRTkt3UQ?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Gaziantep FK transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-14T19:38:02+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "HIGH",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "A Spor"
+      ],
+      "evidence": [
+        {
+          "source": "A Spor",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Gaziantep FK transfer",
+          "title": "Dusan Vlahovic’ten transfer açıklaması! Beşiktaş’tan ayrılacak mı? - A Spor - A Spor",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3FSYjBGLVg4dWNWYV8tREdlWnRMRk1jeEVmazFPQXlsRllMXzN6YWlMVF9SbFBJRncxb3MtYms4WkM1U2hldTgwU1RhSlU2cjRBby1CaDRFYUhFRzJrTnphZGdRZXNWVFVISlVfXzVJSDFHaGxyNllhV2w5bXJLVFVRcm5fS05ZdmJTb2QzYnhUVDBUdXFYRXhmbGtMOWpWVFZjZtIBqgFBVV95cUxNQ3dFOXZkR1NSNEd0ZF9GMmZ1YnB5UEZzTzI0emZPWk40YUdlMnRpNGtHN3ZjdHpld3VCZExHUWQ5Z1drbnBPMWdfUFcweHp6M2t4UFpFOUZsY3RLZVlENlVMMkR0SU9SLUM1RnVBemFtbFFHZ0tuOGQwWThYS2RndFJobmRKMGJEV2tYQmJkeEE5VWFpZkdkR05TdVZ5TGt1WXY5dVlRTkt3UQ?oc=5",
+          "published_at": "2026-12-14T19:38:02+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Fenerbahçe",
+      "signal_type": "transfer_fee",
+      "window": "winter_2027",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "f062f31f5ad8",
+      "title": "Fenerbahçe'ye dev rakip! Transfer zora girdi bonservis zorlayacak",
+      "link": "https://www.takvim.com.tr/spor/fenerbahce/2026/12/14/fenerbahceye-dev-rakip-transfer-zora-girdi-bonservis-zorlayacak",
+      "source": "Takvim Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-14T21:36:58+03:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Takvim Spor"
+      ],
+      "evidence": [
+        {
+          "source": "Takvim Spor",
+          "source_tier": "MEDIA",
+          "source_type": "rss",
+          "account_type": null,
+          "query": null,
+          "title": "Fenerbahçe'ye dev rakip! Transfer zora girdi bonservis zorlayacak",
+          "link": "https://www.takvim.com.tr/spor/fenerbahce/2026/12/14/fenerbahceye-dev-rakip-transfer-zora-girdi-bonservis-zorlayacak",
+          "published_at": "2026-12-14T21:36:58+03:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "departure",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "f1e8ec051dc9",
+      "title": "Beşiktaş deplasmandan 3 puanla ayrıldı",
+      "link": "https://www.aa.com.tr/tr/spor/besiktas-deplasmandan-3-puanla-ayrildi/4158738",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-14T20:54:06+03:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Anadolu Ajansı Spor"
+      ],
+      "evidence": [
+        {
+          "source": "Anadolu Ajansı Spor",
+          "source_tier": "AGENCY",
+          "source_type": "rss",
+          "account_type": null,
+          "query": null,
+          "title": "Beşiktaş deplasmandan 3 puanla ayrıldı",
+          "link": "https://www.aa.com.tr/tr/spor/besiktas-deplasmandan-3-puanla-ayrildi/4158738",
+          "published_at": "2026-12-14T20:54:06+03:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": "EL CHADAILLE BITSHIABU KATSHIBUYI-NDENGA NGANA",
+      "from_club": "GALATASARAY A.Ş.",
+      "to_club": null,
+      "transfer_type": "permanent",
+      "window": "summer_2026",
+      "signal_type": "departure",
+      "confidence": "LOW",
+      "tm_market_value_eur": null,
+      "direction_quality": "TARGET_UNRESOLVED",
+      "article_id": "b79fee67c239",
+      "title": "Galatasaray'da 4 futbolcu için kiralama planı: Bitshiabu'yla da yollar ayrılacak - T24",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNk9IcHhZeTVYcHNaNUplUzNuS25Oa1dRMVl3QWlpc1RRZ2dQMVpFZGpQdlNoTGdrZFVPWTZKcGxhNk9nVDRhbUFrQVd1elViTlZHOS1JZWVxNlN3STV2RTNTZjlYWDU3amJWQXNCUHB1YVlKX3Z5dHdXTnVjWUxjR1hObFhrLW1vbC1YVktFT1NhWmcyanpURFNtNGFWNG94Um4wSE1oY3JrUUpJbmc?oc=5",
+      "source": "T24",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Galatasaray transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-14T17:25:00+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "MEDIUM",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "T24"
+      ],
+      "evidence": [
+        {
+          "source": "T24",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Galatasaray transfer",
+          "title": "Galatasaray'da 4 futbolcu için kiralama planı: Bitshiabu'yla da yollar ayrılacak - T24",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNk9IcHhZeTVYcHNaNUplUzNuS25Oa1dRMVl3QWlpc1RRZ2dQMVpFZGpQdlNoTGdrZFVPWTZKcGxhNk9nVDRhbUFrQVd1elViTlZHOS1JZWVxNlN3STV2RTNTZjlYWDU3amJWQXNCUHB1YVlKX3Z5dHdXTnVjWUxjR1hObFhrLW1vbC1YVktFT1NhWmcyanpURFNtNGFWNG94Um4wSE1oY3JrUUpJbmc?oc=5",
+          "published_at": "2026-12-14T17:25:00+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "interest",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "388538a86557",
+      "title": "Beşiktaş yeniden Joe Willock'un peşinde! Teklif belli oldu - Beşiktaş - Spor Haberleri - Milliyet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU8zRGpsQlZLLV9ITmZuRWN0WUhvUlQyMWY2ODh2cTBsZnVFemFMaDlpbXRvTExGUTdkUlhVQno4YUszRlp5UVNJcVltVWVfVGVwTkRMd1BsRF9UTUVWZ2FsbkpteHhqQVNaN0JLS1FRQkswcXhveTY2TkN6eHVzSTFSZjJnTzlSR0VXODlkRERGVGJ4SGFoRWdFT0prOUpG?oc=5",
+      "source": "Milliyet",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Beşiktaş transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-14T15:12:57+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Milliyet"
+      ],
+      "evidence": [
+        {
+          "source": "Milliyet",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Beşiktaş transfer",
+          "title": "Beşiktaş yeniden Joe Willock'un peşinde! Teklif belli oldu - Beşiktaş - Spor Haberleri - Milliyet",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU8zRGpsQlZLLV9ITmZuRWN0WUhvUlQyMWY2ODh2cTBsZnVFemFMaDlpbXRvTExGUTdkUlhVQno4YUszRlp5UVNJcVltVWVfVGVwTkRMd1BsRF9UTUVWZ2FsbkpteHhqQVNaN0JLS1FRQkswcXhveTY2TkN6eHVzSTFSZjJnTzlSR0VXODlkRERGVGJ4SGFoRWdFT0prOUpG?oc=5",
+          "published_at": "2026-12-14T15:12:57+00:00",
           "first_observed_at": null
         }
       ],
@@ -704,47 +927,6 @@
           "title": "Trabzonspor'un yıldızını Avrupa devleri istiyor! 8 kulüp transfer için peşine düştü",
           "link": "https://www.takvim.com.tr/spor/trabzonspor/2026/12/14/trabzonsporun-yildizi-icin-devler-siraya-girdi-8-talibi-var",
           "published_at": "2026-12-14T17:56:58+03:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": null,
-      "to_club": "Trabzonspor",
-      "signal_type": "interest",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "ee7037fafa53",
-      "title": "Trabzonspor 5,5 milyona almıştı! Avrupa’dan 8 kulüp peşinde - Takvim",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3YzcTlZQzFsZFBNZmRKcU1nUk55TUJKTWRoVHBsTEl0SUFrSW5GLVBpdy1DMjRDQTF6eFBWR0k1NmNmaXhKUUdYam1BVnhxOGlFeXpIZFA4a3kwMFd4eWRkUTlZWGY4c2JJTjNidjhYaWJkaHF0SDFoemNKZHZaUEY0NDJobnF0X09KdHFJaV9FZDhvZ25NVUpOUE02Nl9sNzVzNFlQWlRGMDNSSUt0QWNaZw?oc=5",
-      "source": "Takvim",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Trabzonspor transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-14T14:56:58+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "Takvim"
-      ],
-      "evidence": [
-        {
-          "source": "Takvim",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Trabzonspor transfer",
-          "title": "Trabzonspor 5,5 milyona almıştı! Avrupa’dan 8 kulüp peşinde - Takvim",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3YzcTlZQzFsZFBNZmRKcU1nUk55TUJKTWRoVHBsTEl0SUFrSW5GLVBpdy1DMjRDQTF6eFBWR0k1NmNmaXhKUUdYam1BVnhxOGlFeXpIZFA4a3kwMFd4eWRkUTlZWGY4c2JJTjNidjhYaWJkaHF0SDFoemNKZHZaUEY0NDJobnF0X09KdHFJaV9FZDhvZ25NVUpOUE02Nl9sNzVzNFlQWlRGMDNSSUt0QWNaZw?oc=5",
-          "published_at": "2026-12-14T14:56:58+00:00",
           "first_observed_at": null
         }
       ],
@@ -973,21 +1155,21 @@
     },
     {
       "player_name": null,
-      "from_club": "Galatasaray",
-      "to_club": "Göztepe",
-      "signal_type": "deal_close",
+      "from_club": null,
+      "to_club": "Galatasaray",
+      "signal_type": "signing",
       "window": "summer_2026",
       "confidence": "LOW",
       "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "d0c04848882d",
-      "title": "Galatasaray Göztepe'yle anlaşmaya vardı: 15 milyon euroya imza atıldı, 4 yıllık sözleşme yapıldı 16 maçta 8 gol 3 asistlik performans! - SuperHaber",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckVhUWZCb3dQWDBSM0k3WElDS0ZqVlZpSEF2bVVHa1RhOFdHMUtzdGdiZ0VydDlabk9RMEduLXF1ZWhQcGtoWWJHMEw2LWJZbnlRQm44RW9ybG9qRmtBNUlmN2lCV0N5bFdfd2dBcU9kWjIwZWMyMk9lc2poZTd1UHU1YV9OZy1sbEpNQWE1aXhzZUxJYnpoSnhiNllpZW0yZmNBYS1yUzhtaHNNb1k5ZUVNVEZTWjFOUm1F0gHAAUFVX3lxTE1zeDNhZTFfOEZpaE5UcmlKSVZybHVPNmRwNk01TEVEMVhFZ3VFUjV2OWpieW5xRHRGT3RpbHltRWdDUEtUMFBvN3lYc3RxRTF3LXp6ZUdGeXROWm0yeEE5cW1SaC1CSVV5bFBqOEFTUEVLNUxpZVJ5Vi1ZelJud0pkM0prTGNYM0c0MEVjaUpDTTg1XzdLQnBpb29GMEY1cnJmVHQzdExwRHNTeG80OXRlenN3LVVLNFhMZEZLTUc3Uw?oc=5",
-      "source": "SuperHaber",
+      "article_id": "40986589e93b",
+      "title": "Galatasaray yıldız oyuncuyu açıkladı: 2 yıllık sözleşme imzaladı - Halk TV",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NkcjJNXzh0Q0p2NElBazN4XzdGWkFwbGxQVjFIN1o0TVg1OThTa2FmYmVERjBoT3VGVk9IWDdhM3E4UXR5Y3BLTGxNdzFBRzNWMWlNaVhXRHYySkhTd0ZsVFJidDNTekFISWZVN3RqZ0lXcWJaWDliRENnQm1lZXJGMTlHZXZ4ZGxuYnhLS1l5V2NmSVBZT01kRjJzSWNQ?oc=5",
+      "source": "Halk TV",
       "source_type": "google_news",
       "account_type": null,
-      "query": "Göztepe transfer",
+      "query": "Galatasaray transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-14T08:38:01+00:00",
+      "published_at": "2026-12-14T09:02:36+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "LOW",
@@ -995,18 +1177,18 @@
       "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
       "source_count": 1,
       "sources": [
-        "SuperHaber"
+        "Halk TV"
       ],
       "evidence": [
         {
-          "source": "SuperHaber",
+          "source": "Halk TV",
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
-          "query": "Göztepe transfer",
-          "title": "Galatasaray Göztepe'yle anlaşmaya vardı: 15 milyon euroya imza atıldı, 4 yıllık sözleşme yapıldı 16 maçta 8 gol 3 asistlik performans! - SuperHaber",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckVhUWZCb3dQWDBSM0k3WElDS0ZqVlZpSEF2bVVHa1RhOFdHMUtzdGdiZ0VydDlabk9RMEduLXF1ZWhQcGtoWWJHMEw2LWJZbnlRQm44RW9ybG9qRmtBNUlmN2lCV0N5bFdfd2dBcU9kWjIwZWMyMk9lc2poZTd1UHU1YV9OZy1sbEpNQWE1aXhzZUxJYnpoSnhiNllpZW0yZmNBYS1yUzhtaHNNb1k5ZUVNVEZTWjFOUm1F0gHAAUFVX3lxTE1zeDNhZTFfOEZpaE5UcmlKSVZybHVPNmRwNk01TEVEMVhFZ3VFUjV2OWpieW5xRHRGT3RpbHltRWdDUEtUMFBvN3lYc3RxRTF3LXp6ZUdGeXROWm0yeEE5cW1SaC1CSVV5bFBqOEFTUEVLNUxpZVJ5Vi1ZelJud0pkM0prTGNYM0c0MEVjaUpDTTg1XzdLQnBpb29GMEY1cnJmVHQzdExwRHNTeG80OXRlenN3LVVLNFhMZEZLTUc3Uw?oc=5",
-          "published_at": "2026-12-14T08:38:01+00:00",
+          "query": "Galatasaray transfer",
+          "title": "Galatasaray yıldız oyuncuyu açıkladı: 2 yıllık sözleşme imzaladı - Halk TV",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NkcjJNXzh0Q0p2NElBazN4XzdGWkFwbGxQVjFIN1o0TVg1OThTa2FmYmVERjBoT3VGVk9IWDdhM3E4UXR5Y3BLTGxNdzFBRzNWMWlNaVhXRHYySkhTd0ZsVFJidDNTekFISWZVN3RqZ0lXcWJaWDliRENnQm1lZXJGMTlHZXZ4ZGxuYnhLS1l5V2NmSVBZT01kRjJzSWNQ?oc=5",
+          "published_at": "2026-12-14T09:02:36+00:00",
           "first_observed_at": null
         }
       ],
@@ -1026,7 +1208,7 @@
       "source": "Haber Sarı Kırmızı",
       "source_type": "google_news",
       "account_type": null,
-      "query": "Fenerbahçe transfer",
+      "query": "Galatasaray transfer",
       "source_tier": "MEDIA",
       "published_at": "2026-12-13T20:22:00+00:00",
       "first_observed_at": null,
@@ -1044,7 +1226,7 @@
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
-          "query": "Fenerbahçe transfer",
+          "query": "Galatasaray transfer",
           "title": "Onur Yıldız: \"Fenerbahçe, Galatasaray'a inat olsun diye transfer etti, şimdi problem yaşıyorlar\" - Haber Sarı Kırmızı",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaFdtQ28yUUpqbXF6cm1Zd3pKd2h0WVFYSDUzRkJzNFVQTFRwM0kzdHpxbllnYmxNWlhfS2lyVDAxcFdsQWxpRGt5X2QxVmY4RzdlVmNENEFtTjE1cVdWVDJSdnQ4dGg0MGQ5X0tqcU9nVWJoYXo1NHg4cldod2E3a1VUbHZEMkdkQ1dJMG9HRzZtSFVzd2Z4R2VESVpDRlZteThiMW94eDNwSDBzaEh1bTRnQ1ZvRVVlOEZr?oc=5",
           "published_at": "2026-12-13T20:22:00+00:00",
@@ -1219,103 +1401,21 @@
     },
     {
       "player_name": null,
-      "from_club": null,
-      "to_club": "Fenerbahçe",
-      "signal_type": "transfer_fee",
-      "window": "winter_2027",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "985707318a67",
-      "title": "Fenerbahçe’nin ocak dosyasında beş isim var! Premier Lig’den iki aday, stoperde B planı",
-      "link": "https://www.takvim.com.tr/spor/fenerbahce/2026/12/12/fenerbahcede-transfer-dosyasi-acildi-yildizlar-listede-rakip-galatasaray",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-12T17:00:36+03:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "Takvim Spor"
-      ],
-      "evidence": [
-        {
-          "source": "Takvim Spor",
-          "source_tier": "MEDIA",
-          "source_type": "rss",
-          "account_type": null,
-          "query": null,
-          "title": "Fenerbahçe’nin ocak dosyasında beş isim var! Premier Lig’den iki aday, stoperde B planı",
-          "link": "https://www.takvim.com.tr/spor/fenerbahce/2026/12/12/fenerbahcede-transfer-dosyasi-acildi-yildizlar-listede-rakip-galatasaray",
-          "published_at": "2026-12-12T17:00:36+03:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": "Galatasaray",
-      "to_club": null,
-      "signal_type": "transfer_fee",
-      "window": "winter_2027",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "165acd9301fa",
-      "title": "Galatasaray'dan 30 milyon euroluk transfer harekatı! O yıldız gidecek",
-      "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/12/galatasaray-alexsandroyu-istiyor-transfer-icin-gabriel-sara-yolcu",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-12T16:14:50+03:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "Takvim Spor"
-      ],
-      "evidence": [
-        {
-          "source": "Takvim Spor",
-          "source_tier": "MEDIA",
-          "source_type": "rss",
-          "account_type": null,
-          "query": null,
-          "title": "Galatasaray'dan 30 milyon euroluk transfer harekatı! O yıldız gidecek",
-          "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/12/galatasaray-alexsandroyu-istiyor-transfer-icin-gabriel-sara-yolcu",
-          "published_at": "2026-12-12T16:14:50+03:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": "Galatasaray",
+      "from_club": "Fenerbahçe",
       "to_club": "Başakşehir",
-      "signal_type": "interest",
+      "signal_type": "deal_close",
       "window": "summer_2026",
       "confidence": "LOW",
       "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "dc6ce73484ef",
-      "title": "Okan Buruk'un kararı bekleniyor! Başakşehir, Galatasaray'ın genç yıldızını gözüne kestirdi - Medipol Başakşehir - Mynet",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUNKcXdXTFh3Z2s4YlFQbTZ0Rmx6bjZfMlBJdVJIY3o1djVIWEFPMGRXVV9weVhyWTg3NU13UkFyaU00VEtQMnNwMFBmaFJOdEN6bGtoUnZ1bEtkYjFrNFZGeEhQYmhuU1ZBR1BzM1FjYzlIMTlPN2VlcmU4dVNIRWJURnNJUFBQX3BvUU1yZjlOUUFPTVVKaFJBN1NKbDdKQkNNdmowZXlEcEJHLXRrdUJ5M2k1cldWMHfSAbwBQVVfeXFMTjhhWVh2Zkx4TDlRSnBxSDlIZUR0T0Q5WWlwLUZPci0ySGdaUTEyMEVsX05BR1dIUjhjcjhYS0pjbWN5dUNfajhramlVY2NnS0QxU3kwcTYzaC1xQ3ZMWVZaYks1R0pXSjJKVl9lRGlZeUIwd1FKcl9Bb1VwdWFQcGVzbzRfM3BIc3VZeUlhNTNTbzVMbTRlQUtPY2NrZHZkSXlSQlpXZnhQNzdDSklFQjJVamQ0NFdMNWVDcDY?oc=5",
-      "source": "Mynet",
+      "article_id": "9a40cf310b98",
+      "title": "Fenerbahçe Başakşehir ile anlaşmaya vardı: 3 yıllık sözleşme yapıldı, 7 milyon euroya imzalar atıldı 16 maçta 9 gol atan yıldız hayırlı olsun! - SuperHaber",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjVPOUtvdzJZTUNSRVBfWFdTVmZsX2QtRjRVX1ZqZ0hqUm9taU8wUkY0ckRBdk1QZWpxc2xvaE9uYlRRelR4eXdNTkRxZGVlakYzUDNpemU4NUtHdzlLT2p4MllxaElleXRUZzJ1dzlGbGhRQnZ0dDNKSG1YMnI0MWYzVS1nNjhhRjBoZENYa2lsTldDWk1PS2VHQkZlVjdTdF82Y0ZVYmxuc2d3dTNxb1NKajVuTG4tZ1FTWTZR0gG-AUFVX3lxTE5KNU85S293MllNQ1JFUF9YV1NWZmxfZC1GNFVfVmpnSGpSb21pTzBSRjRyREF2TVBlanFzbG9oT25iVFF6VHh5d01ORHFkZWVqRjNQM2l6ZTg1S0d3OUtPangyWXFoSWV5dFRnMnV3OUZsaFFCdnR0M0pIbVgycjQxZjNVLWc2OGFGMGhkQ1hraWxOV0NaTU9LZUdCRmVWN1N0XzZjRlVibG5zZ3d1M3FvU0pqNW5Mbi1nUVNZNlE?oc=5",
+      "source": "SuperHaber",
       "source_type": "google_news",
       "account_type": null,
       "query": "Başakşehir transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-11T19:28:24+00:00",
+      "published_at": "2026-12-12T10:00:15+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "LOW",
@@ -1323,18 +1423,18 @@
       "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
       "source_count": 1,
       "sources": [
-        "Mynet"
+        "SuperHaber"
       ],
       "evidence": [
         {
-          "source": "Mynet",
+          "source": "SuperHaber",
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
           "query": "Başakşehir transfer",
-          "title": "Okan Buruk'un kararı bekleniyor! Başakşehir, Galatasaray'ın genç yıldızını gözüne kestirdi - Medipol Başakşehir - Mynet",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUNKcXdXTFh3Z2s4YlFQbTZ0Rmx6bjZfMlBJdVJIY3o1djVIWEFPMGRXVV9weVhyWTg3NU13UkFyaU00VEtQMnNwMFBmaFJOdEN6bGtoUnZ1bEtkYjFrNFZGeEhQYmhuU1ZBR1BzM1FjYzlIMTlPN2VlcmU4dVNIRWJURnNJUFBQX3BvUU1yZjlOUUFPTVVKaFJBN1NKbDdKQkNNdmowZXlEcEJHLXRrdUJ5M2k1cldWMHfSAbwBQVVfeXFMTjhhWVh2Zkx4TDlRSnBxSDlIZUR0T0Q5WWlwLUZPci0ySGdaUTEyMEVsX05BR1dIUjhjcjhYS0pjbWN5dUNfajhramlVY2NnS0QxU3kwcTYzaC1xQ3ZMWVZaYks1R0pXSjJKVl9lRGlZeUIwd1FKcl9Bb1VwdWFQcGVzbzRfM3BIc3VZeUlhNTNTbzVMbTRlQUtPY2NrZHZkSXlSQlpXZnhQNzdDSklFQjJVamQ0NFdMNWVDcDY?oc=5",
-          "published_at": "2026-12-11T19:28:24+00:00",
+          "title": "Fenerbahçe Başakşehir ile anlaşmaya vardı: 3 yıllık sözleşme yapıldı, 7 milyon euroya imzalar atıldı 16 maçta 9 gol atan yıldız hayırlı olsun! - SuperHaber",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjVPOUtvdzJZTUNSRVBfWFdTVmZsX2QtRjRVX1ZqZ0hqUm9taU8wUkY0ckRBdk1QZWpxc2xvaE9uYlRRelR4eXdNTkRxZGVlakYzUDNpemU4NUtHdzlLT2p4MllxaElleXRUZzJ1dzlGbGhRQnZ0dDNKSG1YMnI0MWYzVS1nNjhhRjBoZENYa2lsTldDWk1PS2VHQkZlVjdTdF82Y0ZVYmxuc2d3dTNxb1NKajVuTG4tZ1FTWTZR0gG-AUFVX3lxTE5KNU85S293MllNQ1JFUF9YV1NWZmxfZC1GNFVfVmpnSGpSb21pTzBSRjRyREF2TVBlanFzbG9oT25iVFF6VHh5d01ORHFkZWVqRjNQM2l6ZTg1S0d3OUtPangyWXFoSWV5dFRnMnV3OUZsaFFCdnR0M0pIbVgycjQxZjNVLWc2OGFGMGhkQ1hraWxOV0NaTU9LZUdCRmVWN1N0XzZjRlVibG5zZ3d1M3FvU0pqNW5Mbi1nUVNZNlE?oc=5",
+          "published_at": "2026-12-12T10:00:15+00:00",
           "first_observed_at": null
         }
       ],

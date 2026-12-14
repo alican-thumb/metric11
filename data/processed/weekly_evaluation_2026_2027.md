@@ -4,24 +4,24 @@ Oynanan her maçın sonucu, tahmin motorunun takım formu/Elo durumunu ilerletir
 
 ## Maç başlamadan kaydedilen tahminler
 
-- Maç sonucu: **10/24** (%42)
-- Tam skor: **0/24** (%0)
-- Olasılık hatası (Brier): **0.571**. Düşük değer daha iyi.
+- Maç sonucu: **11/25** (%44)
+- Tam skor: **0/25** (%0)
+- Olasılık hatası (Brier): **0.558**. Düşük değer daha iyi.
 
 Yalnızca başlama saatinden önce kaydedildiği doğrulanan tahminler sayılır. Aşağıdaki sezon arşivinde geriye dönük hesaplamalar da vardır.
 
 ## Genel Karne
 
-- Değerlendirilen maç: **134**
-- Maç sonucu (ev / beraberlik / deplasman): **62/134** (%46)
-- Tam skor: **7/134** (%5); karşılaştırılamayan maç: 0.
+- Değerlendirilen maç: **135**
+- Maç sonucu (ev / beraberlik / deplasman): **63/135** (%47)
+- Tam skor: **7/135** (%5); karşılaştırılamayan maç: 0.
 - Beraberlik yakalama: **4/23** (%17)
-- Yüksek güvenli maç isabeti: **38/54** (%70)
-- Güçlü seçim tanı metriği: **29/41** (%71), kapsam %31
-- İleriye dönük kilitli güçlü seçim: **5/6** (%83), kapsam %25
-- Maç öncesinde kaydı doğrulanabilen: **24/134 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
-- Brier score: **0.588** (düşük daha iyi; 2025-26 referans 0.600)
-- Log loss: **0.986** (düşük daha iyi; 2025-26 referans 1.005)
+- Yüksek güvenli maç isabeti: **39/55** (%71)
+- Güçlü seçim tanı metriği: **30/42** (%71), kapsam %31
+- İleriye dönük kilitli güçlü seçim: **6/7** (%86), kapsam %28
+- Maç öncesinde kaydı doğrulanabilen: **25/135 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
+- Brier score: **0.586** (düşük daha iyi; 2025-26 referans 0.600)
+- Log loss: **0.983** (düşük daha iyi; 2025-26 referans 1.005)
 
 _Tanı metriği bugünkü yayın politikasını geçmiş maçlara uygular ve ürün iddiası değildir. İleriye dönük metrik, karar maçtan önce snapshot'a kilitlendikten sonra birikir._
 
@@ -31,7 +31,7 @@ _"Beyan edilen ort. olasılık" ile "İsabet" arasındaki fark büyükse (özell
 
 | Güven bandı | Maç | İsabet | Beyan edilen ort. olasılık | Brier | Log loss | Referans (2025-26: isabet / brier / logloss) |
 | --- | --- | --- | --- | --- | --- | --- |
-| HIGH | 54 | 38/54 (%70) | %63 | 0.459 | 0.803 | %64 / 0.516 / 0.885 |
+| HIGH | 55 | 39/55 (%71) | %62 | 0.456 | 0.798 | %64 / 0.516 / 0.885 |
 | MEDIUM | 40 | 10/40 (%25) | %44 | 0.700 | 1.142 | %54 / 0.619 / 1.032 |
 | LOW | 40 | 14/40 (%35) | %36 | 0.650 | 1.077 | %48 / 0.670 / 1.103 |
 
@@ -43,7 +43,7 @@ _Model hangi tarafı seçtiğinde ne oldu? Belirli bir seçimde (ör. deplasman 
 | --- | --- | --- | --- |
 | Ev | 63 | 36/63 (%57) | 36 / 10 / 17 |
 | Beraberlik | 26 | 4/26 (%15) | 13 / 4 / 9 |
-| Deplasman | 45 | 22/45 (%49) | 14 / 9 / 22 |
+| Deplasman | 46 | 23/46 (%50) | 14 / 9 / 23 |
 
 ### Ham model ve ekrandaki seçim
 
@@ -51,8 +51,8 @@ Ham seçim en yüksek olasılıklı sonuçtur; ekrandaki seçim karar kuralını
 
 | Örneklem | Maç | Ham isabet | Ekran isabeti | Ham beraberlik | Ekran beraberliği | Kuralın kazandırdığı / kaybettirdiği |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sezon arşivi | 134 | 69/134 | 62/134 | 0/23 | 4/23 | 4 / 11 (25 farklı seçim) |
-| Maç öncesi kilitli | 24 | 13/24 | 10/24 | 0/6 | 1/6 | 1 / 4 (10 farklı seçim) |
+| Sezon arşivi | 135 | 70/135 | 63/135 | 0/23 | 4/23 | 4 / 11 (25 farklı seçim) |
+| Maç öncesi kilitli | 25 | 14/25 | 11/25 | 0/6 | 1/6 | 1 / 4 (10 farklı seçim) |
 
 Eşleşmeyen veya eksik seçim: arşiv 0, kilitli 0.
 
@@ -62,7 +62,7 @@ Maçtan önce kilitlenen 9 maçta aday 5, mevcut kural 4 kez tuttu. 4 uyarının
 
 [Olasılık kovaları ve seçici yayın politikası →](prediction_calibration_audit_2026_2027.html)
 
-## Hafta 15 — 4/8 isabet (%50)
+## Hafta 15 — 5/9 isabet (%56)
 
 | Maç | Skor | Tahmin | Sonuç | Güven |
 | --- | --- | --- | --- | --- |
@@ -74,6 +74,7 @@ Maçtan önce kilitlenen 9 maçta aday 5, mevcut kural 4 kez tuttu. 4 uyarının
 | ÇAYKUR RİZESPOR A.Ş. - İSTANBUL BAŞAKŞEHİR FK | 2 - 0 | Beraberlik | ❌ | LOW |
 | GÖZTEPE A.Ş. - TÜMOSAN KONYASPOR | 3 - 1 | Ev | ✅ | HIGH |
 | FENERBAHÇE A.Ş. - TRABZONSPOR A.Ş. | 3 - 1 | Beraberlik | ❌ | MEDIUM |
+| GAZİANTEP FUTBOL KULÜBÜ A.Ş. - BEŞİKTAŞ A.Ş. | 1 - 3 | Deplasman | ✅ | HIGH |
 
 ## Hafta 14 — 3/9 isabet (%33)
 
