@@ -1,13 +1,15 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-16T17:07:28.893940+00:00
-Toplam ilgili haber: 22
+Üretim zamanı: 2026-12-16T19:58:07.693275+00:00
+Toplam ilgili haber: 23
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
-- [Trabzonspor'dan Kızılyıldız maçı öncesi taraftarlara uyarı](https://www.aksam.com.tr/spor/trabzonspordan-kizilyildiz-maci-oncesi-taraftarlara-uyari/haber-1723048) — Aksam Spor · 2026-12-16T17:59:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Trabzonspor'dan taraftara Kızılyıldız maçı uyarısı!](https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspordan-taraftara-kizilyildiz-maci-uyarisi) — Sabah Spor · 2026-12-16T17:39:39+03:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Trabzonspor, Kızılyıldız maçına hazır!](https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspor-kizilyildiz-macina-hazir) — Sabah Spor · 2026-12-16T22:32:53+03:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Trabzonspor, Kızılyıldız karşılaşmasına hazır](https://www.aksam.com.tr/spor/trabzonspor-kizilyildiz-karsilasmasina-hazir/haber-1723089) — Aksam Spor · 2026-12-16T22:26:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Thomas Reis'tan derbi mağlubiyeti yorumu! "Güçlü olmalıyız"](https://www.aksam.com.tr/spor/thomas-reistan-derbi-maglubiyeti-yorumu-guclu-olmaliyiz/haber-1723075) — Aksam Spor · 2026-12-16T20:51:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
+- ["İlk 8 için çok iyi bir şansımız var"](https://www.haberturk.com/spor/trabzonspor-teknik-direktoru-thomas-reis-konferans-ligi-ni-ilk-8-de-bitirmek-icin-cok-iyi-bir-sansimiz-var-3935537) — Haberturk Spor · 2026-12-16T18:31:47+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [MOHAMED SALAH KIZILYILDIZ MAÇINDA OYNAYACAK MI? Salah Sakatlık Durumu Nedir,Kaç Maç Yok? Muhammed Salah Hangi Maçları Kaçıracak?](https://www.cnnturk.com/spor/futbol/mohamed-salah-kizilyildiz-macinda-oynayacak-mi-salah-sakatlik-durumu-nedir-kac-mac-yok-muhammed-salah-hangi-maclari-kaciracak-3508017) — CNN Türk Spor · 2026-12-16T17:10:18+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Kızılyıldız Teknik Direktörü Albert Riera'dan Trabzonspor maçı sözleri: 'Planımız hazır, biz de hazırız!'](https://www.hurriyet.com.tr/sporarena/kizilyildiz-teknik-direktoru-albert-rieradan-trabzonspor-maci-sozleri-planimiz-hazir-biz-de-haziriz-43416562) — Hürriyet Spor · 2026-12-16T14:28:07+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Devler ligi golcüsü geliyor! Galatasaray istedi Trabzonspor bitiriyor: Ermedin Demirovic - Fotospor](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdXg0TWNwalhMQi1BaExBYnlScXY2RE9jSWdiN0ZsVWFGZHhKRk1lR3JWak9iRUlPaHpydnN6ZF9rZ096X196WmNJUnBDME8yM0FmYThXbHQ4ZDZJb3NDOGs0dC1FTkV6RUk1U0tyZkhOZ3BxMWVzblBzXzBEQ3MzcWliWW1YTmRXRW92NUNJUFVpbnBmaE16WExpaXR5MDdFSWNUR3UxakRqZFRwWkdQaW9YSjF5MDVDa1BEYWVCbmhHOEpRVkloVGRLdzEzdw?oc=5) — Fotospor · 2026-12-16T13:54:09+00:00 · turnuva=CL · kulüp=Galatasaray, Trabzonspor
@@ -27,4 +29,3 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Galatasaray'ın rakibi Feyenoord'da beklenen istifa! Giovanni van Bronckhorst ayrıldı](https://www.hurriyet.com.tr/sporarena/galatasarayin-rakibi-feyenoordda-beklenen-istifa-giovanni-van-bronckhorst-ayrildi-43414960) — Hürriyet Spor · 2026-12-15T10:37:00+00:00 · turnuva=CL · kulüp=Galatasaray
 - [Kızılyıldız-Trabzonspor maçının hakem belli oldu](https://www.hurriyet.com.tr/sporarena/kizilyildiz-trabzonspor-macinin-hakem-belli-oldu-43414846) — Hürriyet Spor · 2026-12-15T09:39:19+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Trabzonspor'a kötü haber! Muhammed Salah İngiltere yolcusu: İşte kaçıracağı maçlar](https://www.takvim.com.tr/spor/trabzonspor/2026/12/14/trabzonsporda-salah-gelismesi-ingiltereye-gidiyor) — Takvim Spor · 2026-12-14T21:02:00+03:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
-- [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
