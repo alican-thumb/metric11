@@ -1,13 +1,16 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-17T10:50:42.901335+00:00
-Toplam ilgili haber: 21
+Üretim zamanı: 2026-12-17T12:57:20.498781+00:00
+Toplam ilgili haber: 24
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [GÜNÜN MAÇLARI 17 ARALIK 2026: Bugünkü Maçlar Neler? Bugün Kimin Maçı Var? 17 Aralık Perşembe Günün Maçları](https://www.cnnturk.com/spor/gunun-maclari-17-aralik-2026-bugunku-maclar-neler-bugun-kimin-maci-var-17-aralik-persembe-gunun-maclari-3508409) — CNN Türk Spor · 2026-12-17T14:08:50+00:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
 - [KIZILYILDIZ-TRABZONSPOR MAÇI HANGİ KANALDA? Kızılyıldız-Trabzonspor Maçı Ne Zaman, Saat Kaçta? UEFA Konferans Ligi Trabzonspor Maçı Canlı Yayın İzleme Bilgileri](https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-maci-hangi-kanalda-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-uefa-konferans-ligi-trabzonspor-maci-3508354) — CNN Türk Spor · 2026-12-17T12:58:37+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [KIZILYILDIZ TRABZONSPOR MAÇ KADROLARI VE EKSİKLER| Mohamed Salah Oynayacak Mı? Kızılyıldız Trabzonspor Maç Kadroları Nasıl? UEFA Konferans Ligi Kızılyıldız Trabzonspor İlk 11'ler](https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-mac-kadrolari-ve-eksikler-mohamed-salah-oynayacak-mi-kizilyildiz-trabzonspor-mac-kadrolari-nasil-uefa-3508270) — CNN Türk Spor · 2026-12-17T11:29:08+00:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Konferans Ligi’nde son hafta heyecanı! Trabzonspor sert Kızılyıldız deplasmanında, Getafe gol atmayı unuttu… İşte Misli’den günün tüyoları!](https://www.hurriyet.com.tr/sporarena/konferans-liginde-son-hafta-heyecani-trabzonspor-sert-kizilyildiz-deplasmaninda-getafe-gol-atmayi-unuttu-iste-misliden-gunun-43417506) — Hürriyet Spor · 2026-12-17T11:24:06+00:00 · turnuva=ECL · kulüp=Trabzonspor
+- [UEFA Konferans Ligi’nde günün favorileri ev sahipleri! İşte Misli’de günün en çok oynanan maçları...](https://www.hurriyet.com.tr/sporarena/uefa-konferans-liginde-gunun-favorileri-ev-sahipleri-iste-mislide-gunun-en-cok-oynanan-maclari-43417498) — Hürriyet Spor · 2026-12-17T11:21:11+00:00 · turnuva=ECL · kulüp=—
 - [MOHAMED SALAH KIZILYILDIZ MAÇINDA OYNAYACAK MI? Salah Sakatlık Durumu Nedir, Kaç Maç Yok? Muhammed Salah Hangi Maçları Kaçıracak?](https://www.cnnturk.com/spor/futbol/mohamed-salah-kizilyildiz-macinda-oynayacak-mi-salah-sakatlik-durumu-nedir-kac-mac-yok-muhammed-salah-hangi-maclari-kaciracak-3508017) — CNN Türk Spor · 2026-12-17T10:27:55+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Fırtına Avrupa'da ilk 8 peşinde!](https://www.haberturk.com/spor/kizilyildiz-trabzonspor-maci-canli-anlatim-kizilyildiz-ts-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-iste-muhtemel-11-ler-ve-mac-kadrosu-3935688) — Haberturk Spor · 2026-12-17T10:08:04+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Beşiktaş Fuzul, Basketbol Avrupa Ligi'nde yarın Kızılyıldız'a konuk olacak](https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-yarin-kizilyildiza-konuk-olacak/4162188) — Anadolu Ajansı Spor · 2026-12-17T10:03:36+03:00 · turnuva=EL · kulüp=Beşiktaş
