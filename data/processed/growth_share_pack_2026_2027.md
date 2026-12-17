@@ -1,27 +1,27 @@
 # metric11 Haftalık Dağıtım Paketi
 
 - Hafta: 16
-- Üretim: 2026-12-17T12:55:39.508959+00:00
+- Üretim: 2026-12-17T22:00:52.763304+00:00
 - Yayın modu: Editör kontrolünden sonra manuel paylaşım
 
 ## Kazanırsa şampiyonluk ihtimali ne oluyor?
 
 ### X
-Süper Lig şampiyonluk yarışında yeni tablo: Galatasaray %59, Trabzonspor %31. Sıradaki maçını kazanırsa %63, kaybederse %46. En büyük değişim: Galatasaray 1 puan düştü.
+Süper Lig şampiyonluk yarışında yeni tablo: Galatasaray %60, Trabzonspor %30. Sıradaki maçını kazanırsa %63, kaybederse %47. En büyük değişim: Beşiktaş 1 puan yükseldi.
 
 https://metric11.com/super-lig-sampiyonluk-senaryolari-2026-27.html?utm_source=x&utm_medium=social&utm_campaign=super_lig_week_16&utm_content=championship_race
 
 ### Telegram
 🏆 <b>Şampiyonluk yarışı güncellendi</b>
 
-Süper Lig şampiyonluk yarışında yeni tablo: Galatasaray %59, Trabzonspor %31. Sıradaki maçını kazanırsa %63, kaybederse %46. En büyük değişim: Galatasaray 1 puan düştü.
+Süper Lig şampiyonluk yarışında yeni tablo: Galatasaray %60, Trabzonspor %30. Sıradaki maçını kazanırsa %63, kaybederse %47. En büyük değişim: Beşiktaş 1 puan yükseldi.
 
 Detaylı senaryolar: https://metric11.com/super-lig-sampiyonluk-senaryolari-2026-27.html?utm_source=telegram&utm_medium=social&utm_campaign=super_lig_week_16&utm_content=championship_race
 
 ### Instagram
 🏆 Şampiyonluk yarışı güncellendi
 
-Süper Lig şampiyonluk yarışında yeni tablo: Galatasaray %59, Trabzonspor %31. Sıradaki maçını kazanırsa %63, kaybederse %46. En büyük değişim: Galatasaray 1 puan düştü.
+Süper Lig şampiyonluk yarışında yeni tablo: Galatasaray %60, Trabzonspor %30. Sıradaki maçını kazanırsa %63, kaybederse %47. En büyük değişim: Beşiktaş 1 puan yükseldi.
 
 Tüm senaryolar metric11.com'da.
 
