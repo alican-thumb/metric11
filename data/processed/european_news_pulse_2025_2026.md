@@ -1,26 +1,22 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-18T05:13:14.961938+00:00
-Toplam ilgili haber: 40
+Üretim zamanı: 2026-12-18T08:10:59.142910+00:00
+Toplam ilgili haber: 33
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [Thomas Reis: Sonuçta hedefimize ulaştık](https://www.cnnturk.com/spor/futbol/thomas-reis-sonucta-hedefimize-ulastik-3508754) — CNN Türk Spor · 2026-12-18T08:05:39+00:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Kızılyıldız-Trabzonspor maçı sonrası yazdı: Sensiz cennet bile sürgün sayılır](https://www.hurriyet.com.tr/sporarena/kizilyildiz-trabzonspor-maci-sonrasi-yazdi-sensiz-cennet-bile-surgun-sayilir-43418179) — Hürriyet Spor · 2026-12-18T05:02:00+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Türkiye kaçıncı sırada? Trabzonspor yenildi ülke puanları güncellendi](https://www.takvim.com.tr/galeri/spor/ulke-puanlari-konferans-ligi-maclari-sonrasi-guncellendi) — Takvim Spor · 2026-12-18T02:45:19+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [UEFA Konferans Ligi'nde toplu sonuçlar](https://www.sabah.com.tr/spor/futbol/2026/12/17/uefa-konferans-liginde-toplu-sonuclar) — Sabah Spor · 2026-12-18T02:38:00+03:00 · turnuva=ECL · kulüp=—
 - [Albert Riera: "Bugün oyuncularımızın öz güveni sayesinde kazandık"](https://www.sabah.com.tr/spor/futbol/2026/12/17/albert-riera-bugun-oyuncularimizin-oz-guveni-sayesinde-kazandik) — Sabah Spor · 2026-12-18T02:36:07+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Trabzonspor Konferans Ligi'nde mart biletini kaptı! İşte puan durumu](https://www.takvim.com.tr/galeri/spor/konferans-ligi-puan-durumu-2026-2027-sezonu-6-hafta) — Takvim Spor · 2026-12-18T01:55:17+03:00 · turnuva=EL · kulüp=Trabzonspor
-- [Thomas Reis'tan kırmızı kart açıklaması! "Yalnızca şunu söyledim..."](https://www.aksam.com.tr/spor/thomas-reistan-kirmizi-kart-aciklamasi-yalnizca-sunu-soyledim/haber-1723473) — Aksam Spor · 2026-12-18T01:48:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Thomas Reis kırmızı kart gördü](https://www.sabah.com.tr/spor/futbol/2026/12/17/thomas-reis-kirmizi-kart-gordu) — Sabah Spor · 2026-12-18T01:44:06+03:00 · turnuva=ECL · kulüp=Trabzonspor
-- [İşte Konferans Ligi'nde gecenin sonuçları...](https://www.aksam.com.tr/spor/iste-konferans-liginde-gecenin-sonuclari/haber-1723472) — Aksam Spor · 2026-12-18T01:36:00+03:00 · turnuva=ECL · kulüp=—
-- [Konferans Ligi'nde dev adım! İşte muhtemel rakipler...](https://www.aksam.com.tr/spor/konferans-liginde-dev-adim-iste-muhtemel-rakipler/haber-1723466) — Aksam Spor · 2026-12-18T01:17:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [UEFA Konferans Ligi'nde 6. hafta maçları sona erdi](https://www.aa.com.tr/tr/spor/uefa-konferans-liginde-6-hafta-maclari-sona-erdi/4163279) — Anadolu Ajansı Spor · 2026-12-18T01:11:32+03:00 · turnuva=ECL · kulüp=—
 - [Trabzonspor'un UEFA Konferans Ligi'ndeki muhtemel rakipleri kimler? İşte finale uzanan yol](https://www.takvim.com.tr/spor/trabzonspor/2026/12/17/trabzonsporun-uefa-konferans-ligindeki-muhtemel-rakipleri) — Takvim Spor · 2026-12-18T01:10:46+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Libero TV'de Reis'e sert sözler: Bu oyunu ne yapacağız?](https://www.takvim.com.tr/spor/2026/12/17/kizilyildiz-trabzonspor-maci-yorumlari-libero-tvde) — Takvim Spor · 2026-12-18T00:58:41+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Trabzonspor, Konferans Ligi'nde son 16 turuna yükseldi](https://www.aa.com.tr/tr/spor/trabzonspor-konferans-liginde-son-16-turuna-yukseldi-/4163274) — Anadolu Ajansı Spor · 2026-12-18T00:56:34+03:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Franculino Dju, 52 gün sonra yeniden kadroda](https://www.aksam.com.tr/spor/franculino-dju-52-gun-sonra-yeniden-kadroda/haber-1723461) — Aksam Spor · 2026-12-18T00:18:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - ["Oyuncuların öz güveni sayesinde kazandık"](https://www.haberturk.com/spor/albert-riera-oyuncularimizin-oz-guveni-sayesinde-kazandik-3935876) — Haberturk Spor · 2026-12-17T23:35:25+00:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Thomas Reis'tan Kızılyıldız deplasmanında 5 değişiklik](https://www.aksam.com.tr/spor/thomas-reistan-kizilyildiz-deplasmaninda-5-degisiklik/haber-1723456) — Aksam Spor · 2026-12-17T23:20:00+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - ["F.Bahçe maçında yaptığımız hatayı yaptık"](https://www.haberturk.com/spor/trabzonspor-da-thomas-reis-fenerbahce-macinda-yaptigimiz-hatayi-yaptik-3935874) — Haberturk Spor · 2026-12-17T22:57:14+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - ["Son 16 turuna kaldığımız için mutluyuz"](https://www.haberturk.com/spor/sidny-lopes-cabral-ilk-8-de-bitirdigimiz-icin-mutluyuz-3935873) — Haberturk Spor · 2026-12-17T22:48:36+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - ["İlk 8'de bitirdiğimiz için mutluyum"](https://www.haberturk.com/spor/trabzonspor-da-tim-jabol-folcarelli-ilk-8-de-bitirdigimiz-icin-mutluyum-3935870) — Haberturk Spor · 2026-12-17T22:37:30+00:00 · turnuva=ECL · kulüp=Trabzonspor
@@ -37,12 +33,9 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [KIZILYILDIZ TRABZONSPOR MAÇI NE ZAMAN? UEFA Konferans Ligi Kızılyıldız Trabzonspor Maçı Saat Kaçta, Hangi Kanalda? Trabzonspor İlk 8'e Kalacak Mı?](https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-maci-ne-zaman-uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-saat-kacta-hangi-kanalda-trabzonspor-ilk-3507353) — CNN Türk Spor · 2026-12-17T17:35:24+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Konferans Ligi’nde son hafta heyecanı! Trabzonspor sert Kızılyıldız deplasmanında, Getafe gol atmayı unuttu… İşte Misli’den günün tüyoları!](https://www.hurriyet.com.tr/sporarena/konferans-liginde-son-hafta-heyecani-trabzonspor-sert-kizilyildiz-deplasmaninda-getafe-gol-atmayi-unuttu-iste-misliden-gunun-43417506) — Hürriyet Spor · 2026-12-17T11:24:06+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [UEFA Konferans Ligi’nde günün favorileri ev sahipleri! İşte Misli’de günün en çok oynanan maçları...](https://www.hurriyet.com.tr/sporarena/uefa-konferans-liginde-gunun-favorileri-ev-sahipleri-iste-mislide-gunun-en-cok-oynanan-maclari-43417498) — Hürriyet Spor · 2026-12-17T11:21:11+00:00 · turnuva=ECL · kulüp=—
-- [Beşiktaş Fuzul, Basketbol Avrupa Ligi'nde yarın Kızılyıldız'a konuk olacak](https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-yarin-kizilyildiza-konuk-olacak/4162188) — Anadolu Ajansı Spor · 2026-12-17T10:03:36+03:00 · turnuva=EL · kulüp=Beşiktaş
+- [Beşiktaş Fuzul, Basketbol Avrupa Ligi'nde Kızılyıldız'a konuk olacak](https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-kizilyildiza-konuk-olacak/4162188) — Anadolu Ajansı Spor · 2026-12-17T10:03:36+03:00 · turnuva=EL · kulüp=Beşiktaş
 - [Buruk'un sistemi Osimhen ve Leao'yu aratmadı](https://www.haberturk.com/spor/foto/okan-buruk-un-sistemi-victor-osimhen-ve-rafael-leao-yu-aratmadi-galatasaray-zorlu-fiksturden-cikti-3935658) — Haberturk Spor · 2026-12-17T08:36:35+00:00 · turnuva=CL · kulüp=Galatasaray
 - [Fırtına mart ayını garantiledi! Trabzonspor Kızılyıldız'a yenilmesine rağmen ilk 8'de](https://www.takvim.com.tr/spor/trabzonspor/2026/12/17/canli-kizilyildiz-trabzonspor-uefa-konferans-ligi-maci) — Takvim Spor · 2026-12-17T07:52:12+03:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Trabzonspor, Konferans Ligi'nde Kızıl Yıldız ile karşılaşıyor! Maçın heyecanı canlı sohbet ile Misli'de](https://www.hurriyet.com.tr/sporarena/trabzonspor-konferans-liginde-kizil-yildiz-ile-karsilasiyor-macin-heyecani-canli-sohbet-ile-mislide-43416999) — Hürriyet Spor · 2026-12-17T06:52:28+00:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Trabzonspor'dan Salah ve Fabinho'nun sakatlık durumu hakkında açıklama](https://www.cnnturk.com/spor/futbol/trabzonspordan-salah-ve-fabinhonun-sakatlik-durumu-hakkinda-aciklama-3507891) — CNN Türk Spor · 2026-12-16T13:15:06+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Trabzonspor'dan sakatlık açıklaması! Salah o maçta yok](https://www.takvim.com.tr/spor/trabzonspor/2026/12/16/trabzonspordan-muhammed-salah-aciklamasi) — Takvim Spor · 2026-12-16T12:47:35+03:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
-- [Fenerbahçe Medicana, CEV Şampiyonlar Ligi'nde Numia Vero Volley'e konuk olacak](https://www.aa.com.tr/tr/spor/fenerbahce-medicana-cev-sampiyonlar-liginde-numia-vero-volleye-konuk-olacak/4160971) — Anadolu Ajansı Spor · 2026-12-16T11:49:00+03:00 · turnuva=CL · kulüp=Fenerbahçe
 - [Trabzonspor'a kötü haber! Muhammed Salah İngiltere yolcusu: İşte kaçıracağı maçlar](https://www.takvim.com.tr/spor/trabzonspor/2026/12/14/trabzonsporda-salah-gelismesi-ingiltereye-gidiyor) — Takvim Spor · 2026-12-14T21:02:00+03:00 · turnuva=ECL · kulüp=Fenerbahçe, Trabzonspor
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
