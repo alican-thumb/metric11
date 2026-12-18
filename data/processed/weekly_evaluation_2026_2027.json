@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-18T16:16:08.279386",
+  "generated_at": "2026-12-18T21:55:21.816509",
   "season": "2026-2027",
   "summary": {
-    "evaluated_matches": 135,
+    "evaluated_matches": 137,
     "exact_score": {
-      "evaluated": 135,
+      "evaluated": 137,
       "correct": 7,
       "missing": 0,
-      "accuracy": 0.0519
+      "accuracy": 0.0511
     },
-    "correct": 63,
-    "accuracy": 0.4667,
-    "actual_draws": 23,
+    "correct": 64,
+    "accuracy": 0.4672,
+    "actual_draws": 24,
     "draws_caught": 4,
-    "draw_recall": 0.1739,
+    "draw_recall": 0.1667,
     "high_conf_matches": 55,
     "high_conf_correct": 39,
     "high_conf_accuracy": 0.7091,
-    "brier_score": 0.5857,
-    "log_loss": 0.9828,
+    "brier_score": 0.5861,
+    "log_loss": 0.9836,
     "confidence_breakdown": {
       "HIGH": {
         "matches": 55,
@@ -30,13 +30,13 @@
         "log_loss": 0.7985
       },
       "MEDIUM": {
-        "matches": 40,
-        "correct": 10,
-        "accuracy": 0.25,
-        "avg_stated_probability": 0.442,
-        "calibration_gap": -0.192,
-        "brier_score": 0.6999,
-        "log_loss": 1.1421
+        "matches": 42,
+        "correct": 11,
+        "accuracy": 0.2619,
+        "avg_stated_probability": 0.4435,
+        "calibration_gap": -0.1816,
+        "brier_score": 0.6957,
+        "log_loss": 1.1372
       },
       "LOW": {
         "matches": 40,
@@ -50,11 +50,11 @@
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 63,
-        "correct": 36,
-        "accuracy": 0.5714,
+        "matches": 64,
+        "correct": 37,
+        "accuracy": 0.5781,
         "actual": {
-          "home": 36,
+          "home": 37,
           "draw": 10,
           "away": 17
         }
@@ -70,53 +70,53 @@
         }
       },
       "away": {
-        "matches": 46,
+        "matches": 47,
         "correct": 23,
-        "accuracy": 0.5,
+        "accuracy": 0.4894,
         "actual": {
           "home": 14,
-          "draw": 9,
+          "draw": 10,
           "away": 23
         }
       }
     },
     "pick_comparison": {
       "archive": {
-        "matches": 135,
+        "matches": 137,
         "excluded": 0,
-        "actual_draws": 23,
+        "actual_draws": 24,
         "changed": 25,
         "rule_helped": 4,
         "rule_hurt": 11,
         "raw": {
-          "correct": 70,
-          "accuracy": 0.5185,
+          "correct": 71,
+          "accuracy": 0.5182,
           "draw_picks": 1,
           "draws_caught": 0
         },
         "display": {
-          "correct": 63,
-          "accuracy": 0.4667,
+          "correct": 64,
+          "accuracy": 0.4672,
           "draw_picks": 26,
           "draws_caught": 4
         }
       },
       "locked": {
-        "matches": 25,
+        "matches": 27,
         "excluded": 0,
-        "actual_draws": 6,
+        "actual_draws": 7,
         "changed": 10,
         "rule_helped": 1,
         "rule_hurt": 4,
         "raw": {
-          "correct": 14,
-          "accuracy": 0.56,
+          "correct": 15,
+          "accuracy": 0.5556,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
-          "correct": 11,
-          "accuracy": 0.44,
+          "correct": 12,
+          "accuracy": 0.4444,
           "draw_picks": 10,
           "draws_caught": 1
         }
@@ -131,40 +131,40 @@
       "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
-      "population_matches": 135,
+      "population_matches": 137,
       "published_matches": 42,
       "correct": 30,
       "accuracy": 0.7143,
-      "coverage": 0.3111,
+      "coverage": 0.3066,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 25,
+      "population_matches": 27,
       "published_matches": 7,
       "correct": 6,
       "accuracy": 0.8571,
-      "coverage": 0.28,
+      "coverage": 0.2593,
       "prospective_only": true
     }
   },
   "prematch": {
-    "evaluated_matches": 25,
+    "evaluated_matches": 27,
     "exact_score": {
-      "evaluated": 25,
+      "evaluated": 27,
       "correct": 0,
       "missing": 0,
       "accuracy": 0.0
     },
-    "correct": 11,
-    "accuracy": 0.44,
-    "actual_draws": 6,
+    "correct": 12,
+    "accuracy": 0.4444,
+    "actual_draws": 7,
     "draws_caught": 1,
-    "draw_recall": 0.1667,
+    "draw_recall": 0.1429,
     "high_conf_matches": 11,
     "high_conf_correct": 9,
     "high_conf_accuracy": 0.8182,
-    "brier_score": 0.5584,
-    "log_loss": 0.9349,
+    "brier_score": 0.5623,
+    "log_loss": 0.9426,
     "confidence_breakdown": {
       "HIGH": {
         "matches": 11,
@@ -176,13 +176,13 @@
         "log_loss": 0.701
       },
       "MEDIUM": {
-        "matches": 7,
-        "correct": 0,
-        "accuracy": 0.0,
-        "avg_stated_probability": 0.357,
-        "calibration_gap": -0.357,
-        "brier_score": 0.6801,
-        "log_loss": 1.1237
+        "matches": 9,
+        "correct": 1,
+        "accuracy": 0.1111,
+        "avg_stated_probability": 0.3829,
+        "calibration_gap": -0.2718,
+        "brier_score": 0.6648,
+        "log_loss": 1.1049
       },
       "LOW": {
         "matches": 7,
@@ -196,11 +196,11 @@
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 7,
-        "correct": 4,
-        "accuracy": 0.5714,
+        "matches": 8,
+        "correct": 5,
+        "accuracy": 0.625,
         "actual": {
-          "home": 4,
+          "home": 5,
           "draw": 3,
           "away": 0
         }
@@ -216,53 +216,53 @@
         }
       },
       "away": {
-        "matches": 8,
+        "matches": 9,
         "correct": 6,
-        "accuracy": 0.75,
+        "accuracy": 0.6667,
         "actual": {
           "home": 0,
-          "draw": 2,
+          "draw": 3,
           "away": 6
         }
       }
     },
     "pick_comparison": {
       "archive": {
-        "matches": 25,
+        "matches": 27,
         "excluded": 0,
-        "actual_draws": 6,
+        "actual_draws": 7,
         "changed": 10,
         "rule_helped": 1,
         "rule_hurt": 4,
         "raw": {
-          "correct": 14,
-          "accuracy": 0.56,
+          "correct": 15,
+          "accuracy": 0.5556,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
-          "correct": 11,
-          "accuracy": 0.44,
+          "correct": 12,
+          "accuracy": 0.4444,
           "draw_picks": 10,
           "draws_caught": 1
         }
       },
       "locked": {
-        "matches": 25,
+        "matches": 27,
         "excluded": 0,
-        "actual_draws": 6,
+        "actual_draws": 7,
         "changed": 10,
         "rule_helped": 1,
         "rule_hurt": 4,
         "raw": {
-          "correct": 14,
-          "accuracy": 0.56,
+          "correct": 15,
+          "accuracy": 0.5556,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
-          "correct": 11,
-          "accuracy": 0.44,
+          "correct": 12,
+          "accuracy": 0.4444,
           "draw_picks": 10,
           "draws_caught": 1
         }
@@ -277,70 +277,70 @@
       "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
-      "population_matches": 25,
+      "population_matches": 27,
       "published_matches": 7,
       "correct": 6,
       "accuracy": 0.8571,
-      "coverage": 0.28,
+      "coverage": 0.2593,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 25,
+      "population_matches": 27,
       "published_matches": 7,
       "correct": 6,
       "accuracy": 0.8571,
-      "coverage": 0.28,
+      "coverage": 0.2593,
       "prospective_only": true
     }
   },
-  "last_played_week": 15,
+  "last_played_week": 16,
   "last_week": {
-    "week": 15,
+    "week": 16,
     "summary": {
-      "evaluated_matches": 9,
+      "evaluated_matches": 2,
       "exact_score": {
-        "evaluated": 9,
+        "evaluated": 2,
         "correct": 0,
         "missing": 0,
         "accuracy": 0.0
       },
-      "correct": 5,
-      "accuracy": 0.5556,
-      "actual_draws": 0,
+      "correct": 1,
+      "accuracy": 0.5,
+      "actual_draws": 1,
       "draws_caught": 0,
-      "draw_recall": null,
-      "high_conf_matches": 4,
-      "high_conf_correct": 4,
-      "high_conf_accuracy": 1.0,
-      "brier_score": 0.46,
-      "log_loss": 0.8085,
+      "draw_recall": 0.0,
+      "high_conf_matches": 0,
+      "high_conf_correct": 0,
+      "high_conf_accuracy": null,
+      "brier_score": 0.6112,
+      "log_loss": 1.0389,
       "confidence_breakdown": {
         "HIGH": {
-          "matches": 4,
-          "correct": 4,
-          "accuracy": 1.0,
-          "avg_stated_probability": 0.6232,
-          "calibration_gap": 0.3768,
-          "brier_score": 0.2249,
-          "log_loss": 0.4803
+          "matches": 0,
+          "correct": 0,
+          "accuracy": null,
+          "avg_stated_probability": null,
+          "calibration_gap": null,
+          "brier_score": null,
+          "log_loss": null
         },
         "MEDIUM": {
           "matches": 2,
-          "correct": 0,
-          "accuracy": 0.0,
-          "avg_stated_probability": 0.3015,
-          "calibration_gap": -0.3015,
-          "brier_score": 0.6233,
-          "log_loss": 1.0405
+          "correct": 1,
+          "accuracy": 0.5,
+          "avg_stated_probability": 0.4735,
+          "calibration_gap": 0.0265,
+          "brier_score": 0.6112,
+          "log_loss": 1.0389
         },
         "LOW": {
-          "matches": 3,
-          "correct": 1,
-          "accuracy": 0.3333,
-          "avg_stated_probability": 0.3277,
-          "calibration_gap": 0.0056,
-          "brier_score": 0.6647,
-          "log_loss": 1.0914
+          "matches": 0,
+          "correct": 0,
+          "accuracy": null,
+          "avg_stated_probability": null,
+          "calibration_gap": null,
+          "brier_score": null,
+          "log_loss": null
         }
       },
       "pick_side_breakdown": {
@@ -355,318 +355,143 @@
           }
         },
         "draw": {
-          "matches": 4,
+          "matches": 0,
           "correct": 0,
-          "accuracy": 0.0,
-          "actual": {
-            "home": 3,
-            "draw": 0,
-            "away": 1
-          }
-        },
-        "away": {
-          "matches": 4,
-          "correct": 4,
-          "accuracy": 1.0,
+          "accuracy": null,
           "actual": {
             "home": 0,
             "draw": 0,
-            "away": 4
+            "away": 0
+          }
+        },
+        "away": {
+          "matches": 1,
+          "correct": 0,
+          "accuracy": 0.0,
+          "actual": {
+            "home": 0,
+            "draw": 1,
+            "away": 0
           }
         }
       },
       "pick_comparison": {
         "archive": {
-          "matches": 9,
+          "matches": 2,
           "excluded": 0,
-          "actual_draws": 0,
-          "changed": 4,
+          "actual_draws": 1,
+          "changed": 0,
           "rule_helped": 0,
-          "rule_hurt": 1,
+          "rule_hurt": 0,
           "raw": {
-            "correct": 6,
-            "accuracy": 0.6667,
+            "correct": 1,
+            "accuracy": 0.5,
             "draw_picks": 0,
             "draws_caught": 0
           },
           "display": {
-            "correct": 5,
-            "accuracy": 0.5556,
-            "draw_picks": 4,
+            "correct": 1,
+            "accuracy": 0.5,
+            "draw_picks": 0,
             "draws_caught": 0
           }
         },
         "locked": {
-          "matches": 9,
+          "matches": 2,
           "excluded": 0,
-          "actual_draws": 0,
-          "changed": 4,
+          "actual_draws": 1,
+          "changed": 0,
           "rule_helped": 0,
-          "rule_hurt": 1,
+          "rule_hurt": 0,
           "raw": {
-            "correct": 6,
-            "accuracy": 0.6667,
+            "correct": 1,
+            "accuracy": 0.5,
             "draw_picks": 0,
             "draws_caught": 0
           },
           "display": {
-            "correct": 5,
-            "accuracy": 0.5556,
-            "draw_picks": 4,
+            "correct": 1,
+            "accuracy": 0.5,
+            "draw_picks": 0,
             "draws_caught": 0
           }
         }
       },
       "draw_warning_experiment": {
-        "matches": 8,
-        "candidate_correct": 5,
-        "display_correct": 4,
+        "matches": 0,
+        "candidate_correct": 0,
+        "display_correct": 0,
         "actual_draws": 0,
-        "warnings": 4,
+        "warnings": 0,
         "correct_warnings": 0
       },
       "selective_publication_diagnostic": {
-        "population_matches": 9,
-        "published_matches": 3,
-        "correct": 3,
-        "accuracy": 1.0,
-        "coverage": 0.3333,
+        "population_matches": 2,
+        "published_matches": 0,
+        "correct": 0,
+        "accuracy": null,
+        "coverage": 0.0,
         "prospective_only": false
       },
       "selective_publication_prospective": {
-        "population_matches": 9,
-        "published_matches": 3,
-        "correct": 3,
-        "accuracy": 1.0,
-        "coverage": 0.3333,
+        "population_matches": 2,
+        "published_matches": 0,
+        "correct": 0,
+        "accuracy": null,
+        "coverage": 0.0,
         "prospective_only": true
       }
     },
     "matches": [
       {
-        "match_id": "317915",
-        "date_time": "11.12.2026 20:00",
-        "home_team": "ARCA ÇORUM FK",
-        "away_team": "AMED SPORTİF FAALİYETLER",
-        "actual_score": "0 - 4",
-        "actual": "away",
+        "match_id": "317920",
+        "date_time": "18.12.2026 20:00",
+        "home_team": "KASIMPAŞA A.Ş.",
+        "away_team": "FENERBAHÇE A.Ş.",
+        "actual_score": "0 - 0",
+        "actual": "draw",
         "predicted": "away",
-        "raw_predicted": "away",
-        "correct": true,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "HIGH",
-        "publication_decision": "NO_STRONG_PICK",
-        "published_pick": null,
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "away",
-          "draw_warning": false
-        },
-        "home_win_probability": 0.173,
-        "draw_probability": 0.215,
-        "away_win_probability": 0.612
-      },
-      {
-        "match_id": "317918",
-        "date_time": "12.12.2026 13:30",
-        "home_team": "ERZURUMSPOR FK",
-        "away_team": "KASIMPAŞA A.Ş.",
-        "actual_score": "0 - 1",
-        "actual": "away",
-        "predicted": "draw",
-        "raw_predicted": "home",
-        "correct": false,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "LOW",
-        "publication_decision": "NO_STRONG_PICK",
-        "published_pick": null,
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "home",
-          "draw_warning": true
-        },
-        "home_win_probability": 0.421,
-        "draw_probability": 0.281,
-        "away_win_probability": 0.299
-      },
-      {
-        "match_id": "317912",
-        "date_time": "12.12.2026 16:00",
-        "home_team": "CORENDON ALANYASPOR",
-        "away_team": "SAMSUNSPOR A.Ş.",
-        "actual_score": "1 - 2",
-        "actual": "away",
-        "predicted": "away",
-        "raw_predicted": "away",
-        "correct": true,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "LOW",
-        "publication_decision": "NO_STRONG_PICK",
-        "published_pick": null,
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "away",
-          "draw_warning": false
-        },
-        "home_win_probability": 0.325,
-        "draw_probability": 0.264,
-        "away_win_probability": 0.411
-      },
-      {
-        "match_id": "317911",
-        "date_time": "12.12.2026 19:00",
-        "home_team": "EYÜPSPOR",
-        "away_team": "GALATASARAY A.Ş.",
-        "actual_score": "0 - 4",
-        "actual": "away",
-        "predicted": "away",
-        "raw_predicted": "away",
-        "correct": true,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "HIGH",
-        "publication_decision": "PUBLISH",
-        "published_pick": "away",
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "away",
-          "draw_warning": false
-        },
-        "home_win_probability": 0.084,
-        "draw_probability": 0.166,
-        "away_win_probability": 0.751
-      },
-      {
-        "match_id": "317917",
-        "date_time": "13.12.2026 13:30",
-        "home_team": "KOCAELİSPOR",
-        "away_team": "GENÇLERBİRLİĞİ",
-        "actual_score": "2 - 1",
-        "actual": "home",
-        "predicted": "draw",
-        "raw_predicted": "home",
-        "correct": false,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "MEDIUM",
-        "publication_decision": "WEAK",
-        "published_pick": null,
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "home",
-          "draw_warning": true
-        },
-        "home_win_probability": 0.464,
-        "draw_probability": 0.31,
-        "away_win_probability": 0.226
-      },
-      {
-        "match_id": "317913",
-        "date_time": "13.12.2026 16:00",
-        "home_team": "ÇAYKUR RİZESPOR A.Ş.",
-        "away_team": "İSTANBUL BAŞAKŞEHİR FK",
-        "actual_score": "2 - 0",
-        "actual": "home",
-        "predicted": "draw",
-        "raw_predicted": "away",
-        "correct": false,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "LOW",
-        "publication_decision": "WEAK",
-        "published_pick": null,
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "away",
-          "draw_warning": true
-        },
-        "home_win_probability": 0.308,
-        "draw_probability": 0.291,
-        "away_win_probability": 0.401
-      },
-      {
-        "match_id": "317914",
-        "date_time": "13.12.2026 16:00",
-        "home_team": "GÖZTEPE A.Ş.",
-        "away_team": "TÜMOSAN KONYASPOR",
-        "actual_score": "3 - 1",
-        "actual": "home",
-        "predicted": "home",
-        "raw_predicted": "home",
-        "correct": true,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "HIGH",
-        "publication_decision": "PUBLISH",
-        "published_pick": "home",
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "home",
-          "draw_warning": false
-        },
-        "home_win_probability": 0.541,
-        "draw_probability": 0.268,
-        "away_win_probability": 0.191
-      },
-      {
-        "match_id": "317916",
-        "date_time": "13.12.2026 19:00",
-        "home_team": "FENERBAHÇE A.Ş.",
-        "away_team": "TRABZONSPOR A.Ş.",
-        "actual_score": "3 - 1",
-        "actual": "home",
-        "predicted": "draw",
         "raw_predicted": "away",
         "correct": false,
         "exact_score_correct": false,
         "data_confidence": "PLAYED",
         "prediction_confidence": "MEDIUM",
-        "publication_decision": "WEAK",
+        "publication_decision": "NO_STRONG_PICK",
         "published_pick": null,
-        "publication_is_prospective": true,
-        "challenger": {
-          "version": "draw-warning-v1",
-          "pick": "away",
-          "draw_warning": true
-        },
-        "home_win_probability": 0.269,
-        "draw_probability": 0.293,
-        "away_win_probability": 0.438
-      },
-      {
-        "match_id": "317910",
-        "date_time": "14.12.2026 20:00",
-        "home_team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-        "away_team": "BEŞİKTAŞ A.Ş.",
-        "actual_score": "1 - 3",
-        "actual": "away",
-        "predicted": "away",
-        "raw_predicted": "away",
-        "correct": true,
-        "exact_score_correct": false,
-        "data_confidence": "PLAYED",
-        "prediction_confidence": "HIGH",
-        "publication_decision": "PUBLISH",
-        "published_pick": "away",
         "publication_is_prospective": true,
         "challenger": {
           "version": "argmax-warning-v2",
           "pick": "away",
           "draw_warning": false
         },
-        "home_win_probability": 0.162,
-        "draw_probability": 0.249,
-        "away_win_probability": 0.589
+        "home_win_probability": 0.316,
+        "draw_probability": 0.246,
+        "away_win_probability": 0.438
+      },
+      {
+        "match_id": "317922",
+        "date_time": "18.12.2026 20:00",
+        "home_team": "AMED SPORTİF FAALİYETLER",
+        "away_team": "GÖZTEPE A.Ş.",
+        "actual_score": "3 - 0",
+        "actual": "home",
+        "predicted": "home",
+        "raw_predicted": "home",
+        "correct": true,
+        "exact_score_correct": false,
+        "data_confidence": "PLAYED",
+        "prediction_confidence": "MEDIUM",
+        "publication_decision": "NO_STRONG_PICK",
+        "published_pick": null,
+        "publication_is_prospective": true,
+        "challenger": {
+          "version": "argmax-warning-v2",
+          "pick": "home",
+          "draw_warning": false
+        },
+        "home_win_probability": 0.509,
+        "draw_probability": 0.23,
+        "away_win_probability": 0.261
       }
     ]
   },
@@ -5808,6 +5633,207 @@
           "home_win_probability": 0.162,
           "draw_probability": 0.249,
           "away_win_probability": 0.589
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "summary": {
+        "evaluated_matches": 2,
+        "exact_score": {
+          "evaluated": 2,
+          "correct": 0,
+          "missing": 0,
+          "accuracy": 0.0
+        },
+        "correct": 1,
+        "accuracy": 0.5,
+        "actual_draws": 1,
+        "draws_caught": 0,
+        "draw_recall": 0.0,
+        "high_conf_matches": 0,
+        "high_conf_correct": 0,
+        "high_conf_accuracy": null,
+        "brier_score": 0.6112,
+        "log_loss": 1.0389,
+        "confidence_breakdown": {
+          "HIGH": {
+            "matches": 0,
+            "correct": 0,
+            "accuracy": null,
+            "avg_stated_probability": null,
+            "calibration_gap": null,
+            "brier_score": null,
+            "log_loss": null
+          },
+          "MEDIUM": {
+            "matches": 2,
+            "correct": 1,
+            "accuracy": 0.5,
+            "avg_stated_probability": 0.4735,
+            "calibration_gap": 0.0265,
+            "brier_score": 0.6112,
+            "log_loss": 1.0389
+          },
+          "LOW": {
+            "matches": 0,
+            "correct": 0,
+            "accuracy": null,
+            "avg_stated_probability": null,
+            "calibration_gap": null,
+            "brier_score": null,
+            "log_loss": null
+          }
+        },
+        "pick_side_breakdown": {
+          "home": {
+            "matches": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "actual": {
+              "home": 1,
+              "draw": 0,
+              "away": 0
+            }
+          },
+          "draw": {
+            "matches": 0,
+            "correct": 0,
+            "accuracy": null,
+            "actual": {
+              "home": 0,
+              "draw": 0,
+              "away": 0
+            }
+          },
+          "away": {
+            "matches": 1,
+            "correct": 0,
+            "accuracy": 0.0,
+            "actual": {
+              "home": 0,
+              "draw": 1,
+              "away": 0
+            }
+          }
+        },
+        "pick_comparison": {
+          "archive": {
+            "matches": 2,
+            "excluded": 0,
+            "actual_draws": 1,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 1,
+              "accuracy": 0.5,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 1,
+              "accuracy": 0.5,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          },
+          "locked": {
+            "matches": 2,
+            "excluded": 0,
+            "actual_draws": 1,
+            "changed": 0,
+            "rule_helped": 0,
+            "rule_hurt": 0,
+            "raw": {
+              "correct": 1,
+              "accuracy": 0.5,
+              "draw_picks": 0,
+              "draws_caught": 0
+            },
+            "display": {
+              "correct": 1,
+              "accuracy": 0.5,
+              "draw_picks": 0,
+              "draws_caught": 0
+            }
+          }
+        },
+        "draw_warning_experiment": {
+          "matches": 0,
+          "candidate_correct": 0,
+          "display_correct": 0,
+          "actual_draws": 0,
+          "warnings": 0,
+          "correct_warnings": 0
+        },
+        "selective_publication_diagnostic": {
+          "population_matches": 2,
+          "published_matches": 0,
+          "correct": 0,
+          "accuracy": null,
+          "coverage": 0.0,
+          "prospective_only": false
+        },
+        "selective_publication_prospective": {
+          "population_matches": 2,
+          "published_matches": 0,
+          "correct": 0,
+          "accuracy": null,
+          "coverage": 0.0,
+          "prospective_only": true
+        }
+      },
+      "matches": [
+        {
+          "match_id": "317920",
+          "date_time": "18.12.2026 20:00",
+          "home_team": "KASIMPAŞA A.Ş.",
+          "away_team": "FENERBAHÇE A.Ş.",
+          "actual_score": "0 - 0",
+          "actual": "draw",
+          "predicted": "away",
+          "raw_predicted": "away",
+          "correct": false,
+          "exact_score_correct": false,
+          "data_confidence": "PLAYED",
+          "prediction_confidence": "MEDIUM",
+          "publication_decision": "NO_STRONG_PICK",
+          "published_pick": null,
+          "publication_is_prospective": true,
+          "challenger": {
+            "version": "argmax-warning-v2",
+            "pick": "away",
+            "draw_warning": false
+          },
+          "home_win_probability": 0.316,
+          "draw_probability": 0.246,
+          "away_win_probability": 0.438
+        },
+        {
+          "match_id": "317922",
+          "date_time": "18.12.2026 20:00",
+          "home_team": "AMED SPORTİF FAALİYETLER",
+          "away_team": "GÖZTEPE A.Ş.",
+          "actual_score": "3 - 0",
+          "actual": "home",
+          "predicted": "home",
+          "raw_predicted": "home",
+          "correct": true,
+          "exact_score_correct": false,
+          "data_confidence": "PLAYED",
+          "prediction_confidence": "MEDIUM",
+          "publication_decision": "NO_STRONG_PICK",
+          "published_pick": null,
+          "publication_is_prospective": true,
+          "challenger": {
+            "version": "argmax-warning-v2",
+            "pick": "home",
+            "draw_warning": false
+          },
+          "home_win_probability": 0.509,
+          "draw_probability": 0.23,
+          "away_win_probability": 0.261
         }
       ]
     }
