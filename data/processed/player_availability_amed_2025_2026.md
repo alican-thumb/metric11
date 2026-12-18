@@ -5,7 +5,7 @@
 - Eksik sinyali olan maç: 0
 - Otomatik ceza sinyali: 0
 - Manuel kayıt: 0
-- Güncel haber/sakat-cezalı sinyali: 2
+- Güncel haber/sakat-cezalı sinyali: 4
 - Haber istihbaratı sinyali: 0
 - Not: Kırmızı/çift sarı için sonraki maç cezası varsayılır. Sarı kart birikimi 4 kartta 1 maç varsayımıdır; resmi ceza listesiyle doğrulanmalıdır.
 
@@ -13,5 +13,7 @@
 
 - INJURED | Ali Turap Bülbül | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
 - INJURED | Ermal Krasniqi | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
+- INJURED | Berk Kızıldemir | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
+- SUSPENDED | Samuel Ballet | kaynak=beIN SPORTS sakat ve cezalı listesi | güven=MEDIUM_CONTEXT
 
 ## Maç Bazlı Eksikler
