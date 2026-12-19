@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T11:56:49.482502+00:00",
+  "generated_at": "2026-12-19T15:30:55.877798+00:00",
   "season": "2025_2026",
   "maturity_days": 14,
   "summary": {
-    "transfer_signals": 30,
+    "transfer_signals": 24,
     "official_events": 16,
     "official_events_with_timestamp": 5,
     "official_events_with_first_observed_timestamp": 16,
@@ -12,13 +12,13 @@
     "measured_lead_times": 0,
     "first_seen_lead_times": 11,
     "tracked_x_sources_waiting": 20,
-    "retained_claim_observations": 5374
+    "retained_claim_observations": 5376
   },
   "provider_coverage": {
     "google_news": {
-      "articles": 239,
+      "articles": 238,
       "queries": 30,
-      "successful_queries": 29
+      "successful_queries": 30
     },
     "telegram": {
       "messages": 6,
@@ -36,7 +36,7 @@
       "source": "Google News / medya",
       "source_tier": "CHANNEL",
       "source_type": "media",
-      "observations": 5371,
+      "observations": 5373,
       "scoreable_claims": 1565,
       "official_conversions": 13,
       "lead_hours": [],
@@ -56,7 +56,7 @@
       "lead_time_unavailable": 2,
       "matured_unconfirmed": 1508,
       "pending_claims": 44,
-      "unresolved_claims": 3806,
+      "unresolved_claims": 3808,
       "status": "FIRST_SEEN_BOUND",
       "score": 0.7,
       "average_lead_hours": null,
@@ -304,7 +304,7 @@
       "source": "CNN Türk Spor",
       "source_tier": "MEDIA",
       "source_type": "rss",
-      "observations": 177,
+      "observations": 178,
       "scoreable_claims": 36,
       "official_conversions": 1,
       "lead_hours": [],
@@ -312,7 +312,7 @@
       "lead_time_unavailable": 1,
       "matured_unconfirmed": 32,
       "pending_claims": 3,
-      "unresolved_claims": 141,
+      "unresolved_claims": 142,
       "status": "PARTIAL_MEASUREMENT",
       "score": 2.4,
       "average_lead_hours": null,
@@ -1109,6 +1109,26 @@
       "false_alarm_proxy_pct": 100.0
     },
     {
+      "source": "SuperHaber",
+      "source_tier": "MEDIA",
+      "source_type": "google_news",
+      "observations": 17,
+      "scoreable_claims": 2,
+      "official_conversions": 0,
+      "lead_hours": [],
+      "first_seen_lead_hours": [],
+      "lead_time_unavailable": 0,
+      "matured_unconfirmed": 1,
+      "pending_claims": 1,
+      "unresolved_claims": 15,
+      "status": "PARTIAL_MEASUREMENT",
+      "score": 0.0,
+      "average_lead_hours": null,
+      "average_first_seen_lead_hours": null,
+      "official_conversion_rate_pct": 0.0,
+      "false_alarm_proxy_pct": 100.0
+    },
+    {
       "source": "Anadolu Ajansı",
       "source_tier": "MEDIA",
       "source_type": null,
@@ -1141,26 +1161,6 @@
       "matured_unconfirmed": 4,
       "pending_claims": 1,
       "unresolved_claims": 11,
-      "status": "PARTIAL_MEASUREMENT",
-      "score": 0.0,
-      "average_lead_hours": null,
-      "average_first_seen_lead_hours": null,
-      "official_conversion_rate_pct": 0.0,
-      "false_alarm_proxy_pct": 100.0
-    },
-    {
-      "source": "SuperHaber",
-      "source_tier": "MEDIA",
-      "source_type": "google_news",
-      "observations": 16,
-      "scoreable_claims": 2,
-      "official_conversions": 0,
-      "lead_hours": [],
-      "first_seen_lead_hours": [],
-      "lead_time_unavailable": 0,
-      "matured_unconfirmed": 1,
-      "pending_claims": 1,
-      "unresolved_claims": 14,
       "status": "PARTIAL_MEASUREMENT",
       "score": 0.0,
       "average_lead_hours": null,
@@ -7949,7 +7949,7 @@
     {
       "name": "Ekrem Konur",
       "google_query": "Ekrem Konur Süper Lig transfer",
-      "indexed_results": 2,
+      "indexed_results": 3,
       "query_error": null,
       "attributed_observations": 0,
       "scoreable_claims": 0,
