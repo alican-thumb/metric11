@@ -1,7 +1,7 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-19T05:01:58.956624+00:00
-Toplam ilgili haber: 17
+Üretim zamanı: 2026-12-19T07:53:25.869826+00:00
+Toplam ilgili haber: 15
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
@@ -11,8 +11,6 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [TRABZONSPOR'UN MUHTEMEL RAKİPLERİ: UEFA Konferans Ligi'nde Trabzonspor'un Muhtemel Rakipleri Kimler? Temsilcimiz Son 16'da!](https://www.cnnturk.com/spor/futbol/trabzonsporun-muhtemel-rakipleri-uefa-konferans-liginde-trabzonsporun-muhtemel-rakipleri-kimler-temsilcimiz-son-16da-3508845) — CNN Türk Spor · 2026-12-18T17:37:54+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı](https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888) — Anadolu Ajansı Spor · 2026-12-18T16:36:47+03:00 · turnuva=— · kulüp=—
 - [G.Saray-Muşspor maçı Esenler'de oynanacak!](https://www.haberturk.com/spor/galatasaray-musspor-maci-esenler-de-oynanacak-3936091) — Haberturk Spor · 2026-12-18T14:53:29+00:00 · turnuva=— · kulüp=Galatasaray
-- [Thomas Reis: Sonuçta hedefimize ulaştık](https://www.cnnturk.com/spor/futbol/thomas-reis-sonucta-hedefimize-ulastik-3508754) — CNN Türk Spor · 2026-12-18T08:05:39+00:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Kızılyıldız-Trabzonspor maçı sonrası yazdı: Sensiz cennet bile sürgün sayılır](https://www.hurriyet.com.tr/sporarena/kizilyildiz-trabzonspor-maci-sonrasi-yazdi-sensiz-cennet-bile-surgun-sayilir-43418179) — Hürriyet Spor · 2026-12-18T05:02:00+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Türkiye kaçıncı sırada? Trabzonspor yenildi ülke puanları güncellendi](https://www.takvim.com.tr/galeri/spor/ulke-puanlari-konferans-ligi-maclari-sonrasi-guncellendi) — Takvim Spor · 2026-12-18T02:45:19+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Trabzonspor Konferans Ligi'nde mart biletini kaptı! İşte puan durumu](https://www.takvim.com.tr/galeri/spor/konferans-ligi-puan-durumu-2026-2027-sezonu-6-hafta) — Takvim Spor · 2026-12-18T01:55:17+03:00 · turnuva=EL · kulüp=Trabzonspor
 - [UEFA Konferans Ligi'nde 6. hafta maçları sona erdi](https://www.aa.com.tr/tr/spor/uefa-konferans-liginde-6-hafta-maclari-sona-erdi/4163279) — Anadolu Ajansı Spor · 2026-12-18T01:11:32+03:00 · turnuva=ECL · kulüp=—
