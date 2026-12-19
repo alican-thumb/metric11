@@ -1,14 +1,14 @@
 {
   "metrics": {
     "baseline": {
-      "matches": 7,
+      "matches": 8,
       "hits": 3,
-      "brier": 0.5758842857142856
+      "brier": 0.6702294999999999
     },
     "blend": {
-      "matches": 7,
+      "matches": 8,
       "hits": 3,
-      "brier": 0.546917119027111
+      "brier": 0.6446801199255794
     }
   },
   "results": {
@@ -18,7 +18,8 @@
     "317910:2026-12-14T17:00:00+00:00:2026-12-14:gaziantep:besiktas": "away",
     "317920:2026-12-18T17:00:00+00:00:2026-12-18:kasimpasa:fenerbahce": "draw",
     "317924:2026-12-19T10:30:00+00:00:2026-12-19:konyaspor:eyupspor": "home",
-    "317921:2026-12-19T13:00:00+00:00:2026-12-19:basaksehir:erzurumspor": "draw"
+    "317921:2026-12-19T13:00:00+00:00:2026-12-19:basaksehir:erzurumspor": "draw",
+    "317925:2026-12-19T16:00:00+00:00:2026-12-19:galatasaray:alanyaspor": "draw"
   },
   "records": {
     "317917:2026-12-13T10:30:00+00:00:2026-12-13:kocaelispor:genclerbirligi": {
@@ -271,6 +272,29 @@
           "home": 0.5278139667544166,
           "draw": 0.2671381060924081,
           "away": 0.20504792715317527
+        }
+      }
+    },
+    "317919:2026-12-21T17:00:00+00:00:2026-12-21:trabzonspor:kocaelispor": {
+      "teams": [
+        "TRABZONSPOR A.Ş.",
+        "KOCAELİSPOR"
+      ],
+      "predicted_at": "2026-12-19T21:13:32.833794+00:00",
+      "source": "football-data",
+      "baseline": {
+        "home": 0.5424575424575424,
+        "draw": 0.2777222777222777,
+        "away": 0.17982017982017978
+      },
+      "blend": {
+        "version": "market30-v1",
+        "observed": "2026-12-19T21:13:17.973739+00:00",
+        "pick": "home",
+        "probabilities": {
+          "home": 0.5713897044822581,
+          "draw": 0.2558764121466298,
+          "away": 0.1727338833711121
         }
       }
     }
