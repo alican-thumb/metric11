@@ -54,7 +54,7 @@
 - {'role_label': 'Sol açık / çizgi kırıcı', 'candidate_name': 'KACPER SZYMON KOZLOWSKI', 'candidate_team': 'GAZİANTEP FUTBOL KULÜBÜ A.Ş.', 'fit_score': 112.4, 'position_confidence': 'HIGH'}
 - {'role_label': 'Sol açık / çizgi kırıcı', 'candidate_name': 'DORGELES NENE', 'candidate_team': 'FENERBAHÇE A.Ş.', 'fit_score': 95.82, 'position_confidence': 'HIGH'}
 - {'role_label': 'Sol açık / çizgi kırıcı', 'candidate_name': 'BARIŞ ALPER YILMAZ', 'candidate_team': 'GALATASARAY A.Ş.', 'fit_score': 92.79, 'position_confidence': 'HIGH'}
-- {'role_label': 'Sol açık / çizgi kırıcı', 'candidate_name': 'ERNEST MUÇİ', 'candidate_team': 'TRABZONSPOR A.Ş.', 'fit_score': 92.52, 'position_confidence': 'HIGH'}
+- {'role_label': 'Sol açık / çizgi kırıcı', 'candidate_name': 'ERNEST MUÇİ', 'candidate_team': 'TRABZONSPOR A.Ş.', 'fit_score': 92.51, 'position_confidence': 'HIGH'}
 - {'role_label': 'Sol açık / çizgi kırıcı', 'candidate_name': 'KAZEEM ADEREMI J. OLAIGBE', 'candidate_team': 'TRABZONSPOR A.Ş.', 'fit_score': 91.82, 'position_confidence': 'HIGH'}
 
 ### card_heavy_referees
