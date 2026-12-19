@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:30:49.867019",
+  "generated_at": "2026-12-19T16:58:53.327280",
   "season": "2026-2027",
   "source_note": "Tahminler 2025-26 sezonunun tamamı ve 2026-27'de şimdiye kadar oynanmış (139 maç) sonuçlardan türetilen güncel takım formu/Elo/transfer durumuna dayanır; sezon ilerledikçe bu sayfa her gün otomatik olarak yeniden hesaplanır, statik bir anlık görüntü değildir.",
   "total_weeks": 34,
@@ -32868,11 +32868,11 @@
           "data_confidence": "MEDIUM",
           "raw_predicted": "home",
           "predicted": "home",
-          "publication_is_prospective": false,
+          "publication_is_prospective": true,
           "draw_warning": false,
           "market": {
             "version": "market30-v1",
-            "observed": "2026-12-19T11:56:36.963386+00:00",
+            "observed": "2026-12-19T16:58:32.677646+00:00",
             "pick": "home",
             "probabilities": {
               "home": 0.5112217660566419,
@@ -32880,7 +32880,11 @@
               "away": 0.2469857629949203
             }
           },
-          "challenger": null,
+          "challenger": {
+            "version": "argmax-warning-v2",
+            "pick": "home",
+            "draw_warning": false
+          },
           "prediction_confidence": "MEDIUM",
           "publication_decision": "NO_STRONG_PICK",
           "publication_label": "Düşük güvenli tahmin",
@@ -33176,7 +33180,7 @@
           "draw_warning": false,
           "market": {
             "version": "market30-v1",
-            "observed": "2026-12-19T11:56:36.963386+00:00",
+            "observed": "2026-12-19T16:58:32.677646+00:00",
             "pick": "home",
             "probabilities": {
               "home": 0.5713694661356834,
@@ -34708,49 +34712,49 @@
           "publication_label": "Yüksek güvenli tahmin",
           "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
           "published_pick": "away",
-          "expected_home_goals": 0.85,
-          "expected_away_goals": 1.73,
+          "expected_home_goals": 0.9,
+          "expected_away_goals": 1.8,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.132
+              "probability": 0.121
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.114
+              "probability": 0.109
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.112
+              "probability": 0.109
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.096
+              "probability": 0.098
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.076
+              "probability": 0.067
             }
           ],
           "recommended_scoreline": {
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.132
+            "probability": 0.121
           },
-          "home_win_probability": 0.182,
-          "draw_probability": 0.236,
-          "away_win_probability": 0.582,
+          "home_win_probability": 0.184,
+          "draw_probability": 0.229,
+          "away_win_probability": 0.587,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -34978,37 +34982,37 @@
           "draw_warning": false,
           "market": null,
           "challenger": null,
-          "prediction_confidence": "HIGH",
+          "prediction_confidence": "MEDIUM",
           "publication_decision": "NO_STRONG_PICK",
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 0.53,
-          "expected_away_goals": 1.19,
+          "expected_home_goals": 0.61,
+          "expected_away_goals": 1.24,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.212
+              "probability": 0.195
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.178
+              "probability": 0.157
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.126
+              "probability": 0.121
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.113
+              "probability": 0.119
             },
             {
               "score": "1-0",
@@ -35021,11 +35025,11 @@
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.212
+            "probability": 0.195
           },
-          "home_win_probability": 0.166,
-          "draw_probability": 0.311,
-          "away_win_probability": 0.523,
+          "home_win_probability": 0.181,
+          "draw_probability": 0.3,
+          "away_win_probability": 0.518,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -36054,7 +36058,7 @@
           "raw_predicted": "home",
           "predicted": "home",
           "publication_is_prospective": false,
-          "draw_warning": true,
+          "draw_warning": false,
           "market": null,
           "challenger": null,
           "prediction_confidence": "LOW",
@@ -36062,49 +36066,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Olasılık farkı yüksek güven eşiğini karşılamıyor.",
           "published_pick": null,
-          "expected_home_goals": 1.27,
-          "expected_away_goals": 1.12,
+          "expected_home_goals": 1.32,
+          "expected_away_goals": 1.19,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.13
+              "probability": 0.128
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.117
+              "probability": 0.107
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.103
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.092
+              "probability": 0.096
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.083
+              "probability": 0.084
+            },
+            {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.081
             }
           ],
           "recommended_scoreline": {
-            "score": "1-1",
+            "score": "1-0",
             "home_goals": 1,
-            "away_goals": 1,
-            "probability": 0.13
+            "away_goals": 0,
+            "probability": 0.107
           },
           "home_win_probability": 0.398,
-          "draw_probability": 0.277,
-          "away_win_probability": 0.325,
+          "draw_probability": 0.269,
+          "away_win_probability": 0.333,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -36874,49 +36878,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.01,
-          "expected_away_goals": 1.66,
+          "expected_home_goals": 1.09,
+          "expected_away_goals": 1.71,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.116
+              "probability": 0.113
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.115
+              "probability": 0.104
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.096
+              "probability": 0.097
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.095
+              "probability": 0.089
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.07
+              "probability": 0.066
             }
           ],
           "recommended_scoreline": {
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.115
+            "probability": 0.104
           },
-          "home_win_probability": 0.232,
-          "draw_probability": 0.244,
-          "away_win_probability": 0.524,
+          "home_win_probability": 0.241,
+          "draw_probability": 0.239,
+          "away_win_probability": 0.52,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -38645,7 +38649,7 @@
           "raw_predicted": "away",
           "predicted": "away",
           "publication_is_prospective": false,
-          "draw_warning": true,
+          "draw_warning": false,
           "market": null,
           "challenger": null,
           "prediction_confidence": "MEDIUM",
@@ -38653,14 +38657,14 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
           "published_pick": null,
-          "expected_home_goals": 0.9,
-          "expected_away_goals": 1.24,
+          "expected_home_goals": 0.98,
+          "expected_away_goals": 1.29,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.145
+              "probability": 0.134
             },
             {
               "score": "1-1",
@@ -38672,30 +38676,30 @@
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.117
+              "probability": 0.103
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.106
+              "probability": 0.101
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.09
+              "probability": 0.086
             }
           ],
           "recommended_scoreline": {
-            "score": "1-1",
-            "home_goals": 1,
+            "score": "0-1",
+            "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.131
+            "probability": 0.134
           },
-          "home_win_probability": 0.269,
-          "draw_probability": 0.29,
-          "away_win_probability": 0.44,
+          "home_win_probability": 0.282,
+          "draw_probability": 0.281,
+          "away_win_probability": 0.437,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -39763,20 +39767,20 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.68,
-          "expected_away_goals": 0.74,
+          "expected_home_goals": 1.74,
+          "expected_away_goals": 0.8,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.15
+              "probability": 0.137
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.126
+              "probability": 0.119
             },
             {
               "score": "1-1",
@@ -39788,24 +39792,24 @@
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.093
+              "probability": 0.096
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.089
+              "probability": 0.079
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.15
+            "probability": 0.137
           },
-          "home_win_probability": 0.599,
-          "draw_probability": 0.239,
-          "away_win_probability": 0.162,
+          "home_win_probability": 0.596,
+          "draw_probability": 0.234,
+          "away_win_probability": 0.17,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -41801,7 +41805,7 @@
           "is_played": false,
           "actual_score": null,
           "data_confidence": "LOW",
-          "raw_predicted": "home",
+          "raw_predicted": "away",
           "predicted": "draw",
           "publication_is_prospective": false,
           "draw_warning": false,
@@ -41812,49 +41816,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Beraberlik tahminlerinin bu sezonki geçmiş isabeti sınırlı.",
           "published_pick": null,
-          "expected_home_goals": 1.18,
-          "expected_away_goals": 1.18,
+          "expected_home_goals": 1.24,
+          "expected_away_goals": 1.25,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.131
+              "probability": 0.129
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.111
+              "probability": 0.104
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.111
+              "probability": 0.103
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.094
+              "probability": 0.083
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.078
+              "probability": 0.08
             }
           ],
           "recommended_scoreline": {
             "score": "1-1",
             "home_goals": 1,
             "away_goals": 1,
-            "probability": 0.131
+            "probability": 0.129
           },
           "home_win_probability": 0.361,
-          "draw_probability": 0.279,
-          "away_win_probability": 0.36,
+          "draw_probability": 0.271,
+          "away_win_probability": 0.368,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -42081,20 +42085,20 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.05,
-          "expected_away_goals": 0.79,
+          "expected_home_goals": 1.13,
+          "expected_away_goals": 0.84,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.167
+              "probability": 0.158
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.159
+              "probability": 0.14
             },
             {
               "score": "1-1",
@@ -42106,24 +42110,24 @@
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.125
+              "probability": 0.117
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.088
+              "probability": 0.09
             }
           ],
           "recommended_scoreline": {
             "score": "0-0",
             "home_goals": 0,
             "away_goals": 0,
-            "probability": 0.159
+            "probability": 0.14
           },
-          "home_win_probability": 0.411,
-          "draw_probability": 0.32,
-          "away_win_probability": 0.268,
+          "home_win_probability": 0.424,
+          "draw_probability": 0.307,
+          "away_win_probability": 0.269,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -42844,32 +42848,26 @@
           "away_team": "İSTANBUL BAŞAKŞEHİR FK",
           "is_played": false,
           "actual_score": null,
-          "data_confidence": "HIGH",
+          "data_confidence": "MEDIUM",
           "raw_predicted": "home",
           "predicted": "home",
           "publication_is_prospective": false,
           "draw_warning": false,
           "market": null,
           "challenger": null,
-          "prediction_confidence": "HIGH",
-          "publication_decision": "PUBLISH",
-          "publication_label": "Yüksek güvenli tahmin",
-          "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
-          "published_pick": "home",
-          "expected_home_goals": 1.72,
-          "expected_away_goals": 1.1,
+          "prediction_confidence": "MEDIUM",
+          "publication_decision": "NO_STRONG_PICK",
+          "publication_label": "Düşük güvenli tahmin",
+          "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
+          "published_pick": null,
+          "expected_home_goals": 1.78,
+          "expected_away_goals": 1.17,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.113
-            },
-            {
-              "score": "1-0",
-              "home_goals": 1,
-              "away_goals": 0,
-              "probability": 0.102
+              "probability": 0.109
             },
             {
               "score": "2-1",
@@ -42878,27 +42876,33 @@
               "probability": 0.097
             },
             {
+              "score": "1-0",
+              "home_goals": 1,
+              "away_goals": 0,
+              "probability": 0.093
+            },
+            {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.088
+              "probability": 0.083
             },
             {
-              "score": "0-1",
-              "home_goals": 0,
-              "away_goals": 1,
-              "probability": 0.065
+              "score": "1-2",
+              "home_goals": 1,
+              "away_goals": 2,
+              "probability": 0.064
             }
           ],
           "recommended_scoreline": {
-            "score": "1-0",
-            "home_goals": 1,
-            "away_goals": 0,
-            "probability": 0.102
+            "score": "2-1",
+            "home_goals": 2,
+            "away_goals": 1,
+            "probability": 0.097
           },
-          "home_win_probability": 0.52,
-          "draw_probability": 0.238,
-          "away_win_probability": 0.242,
+          "home_win_probability": 0.518,
+          "draw_probability": 0.233,
+          "away_win_probability": 0.249,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -44270,14 +44274,14 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.2,
-          "expected_away_goals": 0.91,
+          "expected_home_goals": 1.25,
+          "expected_away_goals": 0.98,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.146
+              "probability": 0.134
             },
             {
               "score": "1-1",
@@ -44289,19 +44293,19 @@
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.122
+              "probability": 0.107
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.111
+              "probability": 0.105
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.087
+              "probability": 0.084
             }
           ],
           "recommended_scoreline": {
@@ -44310,9 +44314,9 @@
             "away_goals": 1,
             "probability": 0.132
           },
-          "home_win_probability": 0.426,
-          "draw_probability": 0.295,
-          "away_win_probability": 0.279,
+          "home_win_probability": 0.425,
+          "draw_probability": 0.285,
+          "away_win_probability": 0.289,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -45122,49 +45126,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.4,
-          "expected_away_goals": 1.7,
+          "expected_home_goals": 1.48,
+          "expected_away_goals": 1.75,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.107
+              "probability": 0.103
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.091
-            },
-            {
-              "score": "0-1",
-              "home_goals": 0,
-              "away_goals": 1,
-              "probability": 0.076
+              "probability": 0.09
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.075
+              "probability": 0.076
             },
             {
-              "score": "0-2",
+              "score": "0-1",
               "home_goals": 0,
+              "away_goals": 1,
+              "probability": 0.07
+            },
+            {
+              "score": "2-2",
+              "home_goals": 2,
               "away_goals": 2,
-              "probability": 0.065
+              "probability": 0.066
             }
           ],
           "recommended_scoreline": {
             "score": "1-2",
             "home_goals": 1,
             "away_goals": 2,
-            "probability": 0.091
+            "probability": 0.09
           },
-          "home_win_probability": 0.319,
-          "draw_probability": 0.236,
-          "away_win_probability": 0.445,
+          "home_win_probability": 0.327,
+          "draw_probability": 0.231,
+          "away_win_probability": 0.442,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -46825,49 +46829,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.04,
-          "expected_away_goals": 1.28,
+          "expected_home_goals": 1.11,
+          "expected_away_goals": 1.34,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.131
+              "probability": 0.128
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.125
+              "probability": 0.115
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.102
+              "probability": 0.096
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.098
+              "probability": 0.086
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.084
+              "probability": 0.086
             }
           ],
           "recommended_scoreline": {
             "score": "1-1",
             "home_goals": 1,
             "away_goals": 1,
-            "probability": 0.131
+            "probability": 0.128
           },
-          "home_win_probability": 0.302,
-          "draw_probability": 0.279,
-          "away_win_probability": 0.419,
+          "home_win_probability": 0.311,
+          "draw_probability": 0.271,
+          "away_win_probability": 0.418,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -47644,61 +47648,61 @@
           "away_team": "İSTANBUL BAŞAKŞEHİR FK",
           "is_played": false,
           "actual_score": null,
-          "data_confidence": "LOW",
+          "data_confidence": "MEDIUM",
           "raw_predicted": "away",
-          "predicted": "draw",
+          "predicted": "away",
           "publication_is_prospective": false,
           "draw_warning": false,
           "market": null,
           "challenger": null,
-          "prediction_confidence": "LOW",
-          "publication_decision": "WEAK",
+          "prediction_confidence": "MEDIUM",
+          "publication_decision": "NO_STRONG_PICK",
           "publication_label": "Düşük güvenli tahmin",
-          "publication_reason": "Beraberlik tahminlerinin bu sezonki geçmiş isabeti sınırlı.",
+          "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
           "published_pick": null,
-          "expected_home_goals": 1.01,
-          "expected_away_goals": 1.27,
+          "expected_home_goals": 1.06,
+          "expected_away_goals": 1.34,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.131
+              "probability": 0.129
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.13
+              "probability": 0.122
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.104
+              "probability": 0.096
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.103
+              "probability": 0.091
             },
             {
-              "score": "0-2",
-              "home_goals": 0,
+              "score": "1-2",
+              "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.083
+              "probability": 0.086
             }
           ],
           "recommended_scoreline": {
-            "score": "1-1",
-            "home_goals": 1,
+            "score": "0-1",
+            "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.131
+            "probability": 0.122
           },
           "home_win_probability": 0.295,
-          "draw_probability": 0.282,
-          "away_win_probability": 0.423,
+          "draw_probability": 0.273,
+          "away_win_probability": 0.432,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -48602,49 +48606,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.2,
-          "expected_away_goals": 1.06,
+          "expected_home_goals": 1.25,
+          "expected_away_goals": 1.14,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.133
+              "probability": 0.131
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.125
+              "probability": 0.115
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.11
+              "probability": 0.104
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.104
+              "probability": 0.092
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.08
+              "probability": 0.082
             }
           ],
           "recommended_scoreline": {
             "score": "1-1",
             "home_goals": 1,
             "away_goals": 1,
-            "probability": 0.133
+            "probability": 0.131
           },
-          "home_win_probability": 0.392,
-          "draw_probability": 0.285,
-          "away_win_probability": 0.323,
+          "home_win_probability": 0.39,
+          "draw_probability": 0.277,
+          "away_win_probability": 0.333,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -49804,49 +49808,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
           "published_pick": null,
-          "expected_home_goals": 1.47,
-          "expected_away_goals": 1.08,
+          "expected_home_goals": 1.55,
+          "expected_away_goals": 1.12,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.124
+              "probability": 0.12
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.115
+              "probability": 0.107
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.091
+              "probability": 0.093
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.085
+              "probability": 0.083
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.084
+              "probability": 0.078
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.115
+            "probability": 0.107
           },
-          "home_win_probability": 0.461,
-          "draw_probability": 0.261,
-          "away_win_probability": 0.278,
+          "home_win_probability": 0.471,
+          "draw_probability": 0.253,
+          "away_win_probability": 0.276,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -50908,26 +50912,20 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.51,
-          "expected_away_goals": 0.63,
+          "expected_home_goals": 1.58,
+          "expected_away_goals": 0.68,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.178
+              "probability": 0.165
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.134
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.118
+              "probability": 0.131
             },
             {
               "score": "1-1",
@@ -50936,21 +50934,27 @@
               "probability": 0.112
             },
             {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.104
+            },
+            {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.084
+              "probability": 0.089
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.178
+            "probability": 0.165
           },
-          "home_win_probability": 0.587,
-          "draw_probability": 0.259,
-          "away_win_probability": 0.154,
+          "home_win_probability": 0.592,
+          "draw_probability": 0.25,
+          "away_win_probability": 0.158,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -52171,26 +52175,20 @@
           "publication_label": "Yüksek güvenli tahmin",
           "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
           "published_pick": "away",
-          "expected_home_goals": 0.64,
-          "expected_away_goals": 1.46,
+          "expected_home_goals": 0.68,
+          "expected_away_goals": 1.54,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.18
+              "probability": 0.167
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.131
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.123
+              "probability": 0.128
             },
             {
               "score": "1-1",
@@ -52199,21 +52197,27 @@
               "probability": 0.114
             },
             {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.109
+            },
+            {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.083
+              "probability": 0.088
             }
           ],
           "recommended_scoreline": {
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.18
+            "probability": 0.167
           },
-          "home_win_probability": 0.162,
-          "draw_probability": 0.267,
-          "away_win_probability": 0.571,
+          "home_win_probability": 0.165,
+          "draw_probability": 0.256,
+          "away_win_probability": 0.579,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -53648,26 +53652,26 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 0.57,
-          "expected_away_goals": 1.47,
+          "expected_home_goals": 0.61,
+          "expected_away_goals": 1.55,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.192
+              "probability": 0.179
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.141
+              "probability": 0.138
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.131
+              "probability": 0.116
             },
             {
               "score": "1-1",
@@ -53679,18 +53683,18 @@
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.08
+              "probability": 0.085
             }
           ],
           "recommended_scoreline": {
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.192
+            "probability": 0.179
           },
-          "home_win_probability": 0.143,
-          "draw_probability": 0.265,
-          "away_win_probability": 0.592,
+          "home_win_probability": 0.146,
+          "draw_probability": 0.254,
+          "away_win_probability": 0.6,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -55141,31 +55145,25 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Olasılık farkı yüksek güven eşiğini karşılamıyor.",
           "published_pick": null,
-          "expected_home_goals": 1.43,
-          "expected_away_goals": 1.33,
+          "expected_home_goals": 1.5,
+          "expected_away_goals": 1.38,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.12
-            },
-            {
-              "score": "1-0",
-              "home_goals": 1,
-              "away_goals": 0,
-              "probability": 0.091
+              "probability": 0.116
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.086
+              "probability": 0.087
             },
             {
-              "score": "0-1",
-              "home_goals": 0,
-              "away_goals": 1,
+              "score": "1-0",
+              "home_goals": 1,
+              "away_goals": 0,
               "probability": 0.084
             },
             {
@@ -55173,16 +55171,22 @@
               "home_goals": 1,
               "away_goals": 2,
               "probability": 0.08
+            },
+            {
+              "score": "0-1",
+              "home_goals": 0,
+              "away_goals": 1,
+              "probability": 0.077
             }
           ],
           "recommended_scoreline": {
-            "score": "1-0",
-            "home_goals": 1,
-            "away_goals": 0,
-            "probability": 0.091
+            "score": "2-1",
+            "home_goals": 2,
+            "away_goals": 1,
+            "probability": 0.087
           },
-          "home_win_probability": 0.396,
-          "draw_probability": 0.255,
+          "home_win_probability": 0.403,
+          "draw_probability": 0.248,
           "away_win_probability": 0.349,
           "head_to_head": {
             "available": false,
@@ -55467,49 +55471,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.24,
-          "expected_away_goals": 0.41,
+          "expected_home_goals": 1.32,
+          "expected_away_goals": 0.47,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.237
+              "probability": 0.222
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.191
+              "probability": 0.168
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.148
+              "probability": 0.146
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.098
+              "probability": 0.103
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.079
+              "probability": 0.078
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.237
+            "probability": 0.222
           },
-          "home_win_probability": 0.576,
-          "draw_probability": 0.302,
-          "away_win_probability": 0.122,
+          "home_win_probability": 0.58,
+          "draw_probability": 0.289,
+          "away_win_probability": 0.131,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -56683,32 +56687,32 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Olasılık farkı yüksek güven eşiğini karşılamıyor.",
           "published_pick": null,
-          "expected_home_goals": 1.25,
-          "expected_away_goals": 1.45,
+          "expected_home_goals": 1.3,
+          "expected_away_goals": 1.53,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.122
+              "probability": 0.117
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.098
+              "probability": 0.09
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.088
+              "probability": 0.09
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.084
+              "probability": 0.077
             },
             {
               "score": "2-1",
@@ -56721,11 +56725,11 @@
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.098
+            "probability": 0.09
           },
           "home_win_probability": 0.324,
-          "draw_probability": 0.257,
-          "away_win_probability": 0.419,
+          "draw_probability": 0.25,
+          "away_win_probability": 0.427,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -57494,49 +57498,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 0.81,
-          "expected_away_goals": 1.45,
+          "expected_home_goals": 0.85,
+          "expected_away_goals": 1.53,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.152
+              "probability": 0.141
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.123
+              "probability": 0.121
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.11
+              "probability": 0.108
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.105
+              "probability": 0.093
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.089
+              "probability": 0.092
             }
           ],
           "recommended_scoreline": {
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.152
+            "probability": 0.141
           },
-          "home_win_probability": 0.209,
-          "draw_probability": 0.268,
-          "away_win_probability": 0.523,
+          "home_win_probability": 0.21,
+          "draw_probability": 0.259,
+          "away_win_probability": 0.531,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -58875,49 +58879,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Beraberlik tahminlerinin bu sezonki geçmiş isabeti sınırlı.",
           "published_pick": null,
-          "expected_home_goals": 1.16,
-          "expected_away_goals": 1.04,
+          "expected_home_goals": 1.24,
+          "expected_away_goals": 1.09,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.134
+              "probability": 0.132
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.128
+              "probability": 0.121
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.115
+              "probability": 0.106
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.111
+              "probability": 0.097
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.078
+              "probability": 0.081
             }
           ],
           "recommended_scoreline": {
             "score": "1-1",
             "home_goals": 1,
             "away_goals": 1,
-            "probability": 0.134
+            "probability": 0.132
           },
-          "home_win_probability": 0.385,
-          "draw_probability": 0.29,
-          "away_win_probability": 0.324,
+          "home_win_probability": 0.396,
+          "draw_probability": 0.281,
+          "away_win_probability": 0.323,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -60174,21 +60178,9 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 0.95,
-          "expected_away_goals": 1.05,
+          "expected_home_goals": 1.02,
+          "expected_away_goals": 1.1,
           "top_scorelines": [
-            {
-              "score": "0-1",
-              "home_goals": 0,
-              "away_goals": 1,
-              "probability": 0.142
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.136
-            },
             {
               "score": "1-1",
               "home_goals": 1,
@@ -60196,27 +60188,39 @@
               "probability": 0.135
             },
             {
+              "score": "0-1",
+              "home_goals": 0,
+              "away_goals": 1,
+              "probability": 0.131
+            },
+            {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.129
+              "probability": 0.123
             },
             {
-              "score": "0-2",
+              "score": "0-0",
               "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.12
+            },
+            {
+              "score": "1-2",
+              "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.075
+              "probability": 0.074
             }
           ],
           "recommended_scoreline": {
-            "score": "0-0",
-            "home_goals": 0,
-            "away_goals": 0,
-            "probability": 0.136
+            "score": "1-1",
+            "home_goals": 1,
+            "away_goals": 1,
+            "probability": 0.135
           },
-          "home_win_probability": 0.319,
-          "draw_probability": 0.308,
-          "away_win_probability": 0.372,
+          "home_win_probability": 0.332,
+          "draw_probability": 0.297,
+          "away_win_probability": 0.37,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -60836,32 +60840,32 @@
           "publication_label": "Yüksek güvenli tahmin",
           "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
           "published_pick": "away",
-          "expected_home_goals": 0.85,
-          "expected_away_goals": 1.85,
+          "expected_home_goals": 0.9,
+          "expected_away_goals": 1.93,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.124
+              "probability": 0.114
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.115
+              "probability": 0.11
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.106
+              "probability": 0.102
             },
             {
               "score": "1-2",
               "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.098
+              "probability": 0.099
             },
             {
               "score": "0-3",
@@ -60874,11 +60878,11 @@
             "score": "0-1",
             "home_goals": 0,
             "away_goals": 1,
-            "probability": 0.124
+            "probability": 0.114
           },
-          "home_win_probability": 0.168,
-          "draw_probability": 0.222,
-          "away_win_probability": 0.61,
+          "home_win_probability": 0.169,
+          "draw_probability": 0.216,
+          "away_win_probability": 0.615,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -62656,49 +62660,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.17,
-          "expected_away_goals": 0.62,
+          "expected_home_goals": 1.23,
+          "expected_away_goals": 0.69,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.196
+              "probability": 0.181
             },
             {
               "score": "0-0",
               "home_goals": 0,
               "away_goals": 0,
-              "probability": 0.167
+              "probability": 0.148
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.121
+              "probability": 0.124
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.114
+              "probability": 0.111
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.104
+              "probability": 0.101
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.196
+            "probability": 0.181
           },
-          "home_win_probability": 0.492,
-          "draw_probability": 0.312,
-          "away_win_probability": 0.196,
+          "home_win_probability": 0.491,
+          "draw_probability": 0.301,
+          "away_win_probability": 0.208,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -62843,49 +62847,49 @@
           "publication_label": "Yüksek güvenli tahmin",
           "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
           "published_pick": "home",
-          "expected_home_goals": 2.08,
-          "expected_away_goals": 0.45,
+          "expected_home_goals": 2.16,
+          "expected_away_goals": 0.5,
           "top_scorelines": [
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.172
+              "probability": 0.163
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.165
+              "probability": 0.151
             },
             {
               "score": "3-0",
               "home_goals": 3,
               "away_goals": 0,
-              "probability": 0.12
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.079
+              "probability": 0.117
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.078
+              "probability": 0.082
+            },
+            {
+              "score": "1-1",
+              "home_goals": 1,
+              "away_goals": 1,
+              "probability": 0.076
             }
           ],
           "recommended_scoreline": {
             "score": "2-0",
             "home_goals": 2,
             "away_goals": 0,
-            "probability": 0.172
+            "probability": 0.163
           },
           "home_win_probability": 0.758,
-          "draw_probability": 0.173,
-          "away_win_probability": 0.068,
+          "draw_probability": 0.169,
+          "away_win_probability": 0.073,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -64854,49 +64858,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 0.77,
-          "expected_away_goals": 1.16,
+          "expected_home_goals": 0.84,
+          "expected_away_goals": 1.21,
           "top_scorelines": [
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.169
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.146
+              "probability": 0.156
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.13
+              "probability": 0.131
+            },
+            {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.129
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.112
+              "probability": 0.108
             },
             {
               "score": "0-2",
               "home_goals": 0,
               "away_goals": 2,
-              "probability": 0.098
+              "probability": 0.094
             }
           ],
           "recommended_scoreline": {
-            "score": "0-0",
-            "home_goals": 0,
-            "away_goals": 0,
-            "probability": 0.146
+            "score": "1-1",
+            "home_goals": 1,
+            "away_goals": 1,
+            "probability": 0.131
           },
-          "home_win_probability": 0.243,
-          "draw_probability": 0.307,
-          "away_win_probability": 0.45,
+          "home_win_probability": 0.257,
+          "draw_probability": 0.297,
+          "away_win_probability": 0.446,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -65333,49 +65337,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
           "published_pick": null,
-          "expected_home_goals": 1.4,
-          "expected_away_goals": 0.97,
+          "expected_home_goals": 1.45,
+          "expected_away_goals": 1.04,
           "top_scorelines": [
-            {
-              "score": "1-0",
-              "home_goals": 1,
-              "away_goals": 0,
-              "probability": 0.131
-            },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.127
+              "probability": 0.125
             },
             {
-              "score": "0-0",
-              "home_goals": 0,
+              "score": "1-0",
+              "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.094
+              "probability": 0.12
+            },
+            {
+              "score": "2-1",
+              "home_goals": 2,
+              "away_goals": 1,
+              "probability": 0.091
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.092
+              "probability": 0.088
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.091
+              "probability": 0.086
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.131
+            "probability": 0.12
           },
-          "home_win_probability": 0.468,
-          "draw_probability": 0.271,
-          "away_win_probability": 0.261,
+          "home_win_probability": 0.467,
+          "draw_probability": 0.264,
+          "away_win_probability": 0.269,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -66396,49 +66400,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.22,
-          "expected_away_goals": 0.73,
+          "expected_home_goals": 1.28,
+          "expected_away_goals": 0.8,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.173
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.141
+              "probability": 0.159
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.127
+              "probability": 0.128
+            },
+            {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.125
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.106
+              "probability": 0.102
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.104
+              "probability": 0.1
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.173
+            "probability": 0.159
           },
-          "home_win_probability": 0.477,
-          "draw_probability": 0.3,
-          "away_win_probability": 0.223,
+          "home_win_probability": 0.476,
+          "draw_probability": 0.29,
+          "away_win_probability": 0.234,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -68182,61 +68186,61 @@
           "away_team": "ÇAYKUR RİZESPOR A.Ş.",
           "is_played": false,
           "actual_score": null,
-          "data_confidence": "LOW",
+          "data_confidence": "MEDIUM",
           "raw_predicted": "home",
-          "predicted": "draw",
+          "predicted": "home",
           "publication_is_prospective": false,
           "draw_warning": false,
           "market": null,
           "challenger": null,
-          "prediction_confidence": "LOW",
-          "publication_decision": "WEAK",
+          "prediction_confidence": "MEDIUM",
+          "publication_decision": "NO_STRONG_PICK",
           "publication_label": "Düşük güvenli tahmin",
-          "publication_reason": "Beraberlik tahminlerinin bu sezonki geçmiş isabeti sınırlı.",
+          "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
           "published_pick": null,
-          "expected_home_goals": 1.34,
-          "expected_away_goals": 1.1,
+          "expected_home_goals": 1.42,
+          "expected_away_goals": 1.15,
           "top_scorelines": [
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.129
+              "probability": 0.125
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.117
-            },
-            {
-              "score": "0-1",
-              "home_goals": 0,
-              "away_goals": 1,
-              "probability": 0.096
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.088
+              "probability": 0.109
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.086
+              "probability": 0.089
+            },
+            {
+              "score": "0-1",
+              "home_goals": 0,
+              "away_goals": 1,
+              "probability": 0.088
+            },
+            {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.077
             }
           ],
           "recommended_scoreline": {
-            "score": "1-1",
+            "score": "1-0",
             "home_goals": 1,
-            "away_goals": 1,
-            "probability": 0.129
+            "away_goals": 0,
+            "probability": 0.109
           },
-          "home_win_probability": 0.422,
-          "draw_probability": 0.272,
-          "away_win_probability": 0.306,
+          "home_win_probability": 0.432,
+          "draw_probability": 0.263,
+          "away_win_probability": 0.305,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -69419,49 +69423,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.14,
-          "expected_away_goals": 0.8,
+          "expected_home_goals": 1.19,
+          "expected_away_goals": 0.87,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.164
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.145
+              "probability": 0.152
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.131
+              "probability": 0.132
+            },
+            {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.128
             },
             {
               "score": "0-1",
               "home_goals": 0,
               "away_goals": 1,
-              "probability": 0.115
+              "probability": 0.111
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.093
+              "probability": 0.091
             }
           ],
           "recommended_scoreline": {
-            "score": "0-0",
-            "home_goals": 0,
-            "away_goals": 0,
-            "probability": 0.145
+            "score": "1-1",
+            "home_goals": 1,
+            "away_goals": 1,
+            "probability": 0.132
           },
           "home_win_probability": 0.435,
-          "draw_probability": 0.309,
-          "away_win_probability": 0.256,
+          "draw_probability": 0.298,
+          "away_win_probability": 0.267,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -70934,49 +70938,49 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 0.96,
-          "expected_away_goals": 1.12,
+          "expected_home_goals": 1.08,
+          "expected_away_goals": 1.25,
           "top_scorelines": [
-            {
-              "score": "0-1",
-              "home_goals": 0,
-              "away_goals": 1,
-              "probability": 0.141
-            },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.134
+              "probability": 0.131
             },
             {
-              "score": "0-0",
+              "score": "0-1",
               "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.126
+              "away_goals": 1,
+              "probability": 0.122
             },
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.12
+              "probability": 0.106
             },
             {
-              "score": "0-2",
+              "score": "0-0",
               "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.098
+            },
+            {
+              "score": "1-2",
+              "home_goals": 1,
               "away_goals": 2,
-              "probability": 0.079
+              "probability": 0.082
             }
           ],
           "recommended_scoreline": {
             "score": "1-1",
             "home_goals": 1,
             "away_goals": 1,
-            "probability": 0.134
+            "probability": 0.131
           },
-          "home_win_probability": 0.308,
-          "draw_probability": 0.3,
-          "away_win_probability": 0.392,
+          "home_win_probability": 0.319,
+          "draw_probability": 0.281,
+          "away_win_probability": 0.401,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -72401,49 +72405,49 @@
           "publication_label": "Yüksek güvenli tahmin",
           "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
           "published_pick": "home",
-          "expected_home_goals": 1.92,
-          "expected_away_goals": 0.68,
+          "expected_home_goals": 2.0,
+          "expected_away_goals": 0.73,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.143
+              "probability": 0.131
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.137
+              "probability": 0.131
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.097
+              "probability": 0.095
             },
             {
               "score": "2-1",
               "home_goals": 2,
               "away_goals": 1,
-              "probability": 0.093
+              "probability": 0.095
             },
             {
               "score": "3-0",
               "home_goals": 3,
               "away_goals": 0,
-              "probability": 0.088
+              "probability": 0.087
             }
           ],
           "recommended_scoreline": {
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.143
+            "probability": 0.131
           },
-          "home_win_probability": 0.669,
-          "draw_probability": 0.208,
-          "away_win_probability": 0.123,
+          "home_win_probability": 0.672,
+          "draw_probability": 0.202,
+          "away_win_probability": 0.127,
           "head_to_head": {
             "available": false,
             "matches": 0,
@@ -73390,32 +73394,32 @@
           "publication_label": "Düşük güvenli tahmin",
           "publication_reason": "Yeni yükselen takımın Süper Lig geçmişi sınırlı olduğu için tahmin güveni düşürüldü.",
           "published_pick": null,
-          "expected_home_goals": 1.39,
-          "expected_away_goals": 0.38,
+          "expected_home_goals": 1.45,
+          "expected_away_goals": 0.44,
           "top_scorelines": [
             {
               "score": "1-0",
               "home_goals": 1,
               "away_goals": 0,
-              "probability": 0.238
-            },
-            {
-              "score": "0-0",
-              "home_goals": 0,
-              "away_goals": 0,
-              "probability": 0.171
+              "probability": 0.219
             },
             {
               "score": "2-0",
               "home_goals": 2,
               "away_goals": 0,
-              "probability": 0.165
+              "probability": 0.158
+            },
+            {
+              "score": "0-0",
+              "home_goals": 0,
+              "away_goals": 0,
+              "probability": 0.151
             },
             {
               "score": "1-1",
               "home_goals": 1,
               "away_goals": 1,
-              "probability": 0.09
+              "probability": 0.097
             },
             {
               "score": "3-0",
@@ -73428,11 +73432,11 @@
             "score": "1-0",
             "home_goals": 1,
             "away_goals": 0,
-            "probability": 0.238
+            "probability": 0.219
           },
-          "home_win_probability": 0.628,
-          "draw_probability": 0.273,
-          "away_win_probability": 0.099,
+          "home_win_probability": 0.624,
+          "draw_probability": 0.264,
+          "away_win_probability": 0.112,
           "head_to_head": {
             "available": false,
             "matches": 0,

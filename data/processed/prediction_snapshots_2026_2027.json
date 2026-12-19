@@ -31383,5 +31383,316 @@
       "pick": "home",
       "draw_warning": false
     }
+  },
+  "317926": {
+    "frozen_at": "2026-12-19T16:58:51.123580+00:00",
+    "kickoff_utc": "2026-12-20T16:00:00+00:00",
+    "teams": [
+      "BEŞİKTAŞ A.Ş.",
+      "ÇAYKUR RİZESPOR A.Ş."
+    ],
+    "model_version": "poisson-elo-argmax-2026-12-v2",
+    "prediction": {
+      "expected_home_goals": 1.51,
+      "expected_away_goals": 1.18,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.121
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.102
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.091
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.08
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.077
+        }
+      ],
+      "recommended_scoreline": {
+        "score": "1-0",
+        "home_goals": 1,
+        "away_goals": 0,
+        "probability": 0.102
+      },
+      "home_win_probability": 0.44,
+      "draw_probability": 0.268,
+      "away_win_probability": 0.292,
+      "head_to_head": {
+        "available": true,
+        "matches": 26,
+        "draw_rate": 0.308,
+        "last_meeting_date": "2026-05-15T17:00:00+00:00"
+      },
+      "transfer_signal": {
+        "home": {
+          "available": true,
+          "edge": -0.15,
+          "news_signal": null,
+          "squad_signal": {
+            "available": true,
+            "edge": -0.15,
+            "net_value_eur": -137250000,
+            "arrivals_value_eur": 0,
+            "departures_value_eur": 137250000,
+            "top_arrivals": [
+              {
+                "player": "ALEXANDER NUBEL",
+                "market_value_eur": 0
+              },
+              {
+                "player": "DOGAN ALEMDAR",
+                "market_value_eur": 0
+              },
+              {
+                "player": "UMIT AKDAG",
+                "market_value_eur": 0
+              },
+              {
+                "player": "KASSOUM OUATTARA",
+                "market_value_eur": 0
+              },
+              {
+                "player": "SALIH OZCAN",
+                "market_value_eur": 0
+              }
+            ],
+            "top_departures": [
+              {
+                "player": "TAMMY ABRAHAM",
+                "market_value_eur": 18000000
+              },
+              {
+                "player": "GEDSON FERNANDES",
+                "market_value_eur": 16000000
+              },
+              {
+                "player": "EL BILAL TOURE",
+                "market_value_eur": 13000000
+              },
+              {
+                "player": "KRISTJAN ASLLANI",
+                "market_value_eur": 12000000
+              },
+              {
+                "player": "ERNEST MUCI",
+                "market_value_eur": 11000000
+              }
+            ],
+            "pending_arrivals": [
+              {
+                "player": "AZEM YORTAC",
+                "market_value_eur": 0
+              },
+              {
+                "player": "OZAN SEVIM",
+                "market_value_eur": 0
+              },
+              {
+                "player": "CAN KELES",
+                "market_value_eur": 0
+              }
+            ]
+          }
+        },
+        "away": {
+          "available": true,
+          "edge": -0.15,
+          "news_signal": null,
+          "squad_signal": {
+            "available": true,
+            "edge": -0.15,
+            "net_value_eur": -17675000,
+            "arrivals_value_eur": 0,
+            "departures_value_eur": 17675000,
+            "top_arrivals": [
+              {
+                "player": "ZAFER GORGEN",
+                "market_value_eur": 0
+              },
+              {
+                "player": "HASAN YAGIZ DONE",
+                "market_value_eur": 0
+              },
+              {
+                "player": "SIAKA BAKAYOKO",
+                "market_value_eur": 0
+              },
+              {
+                "player": "TAYYIP TALHA SANUC",
+                "market_value_eur": 0
+              },
+              {
+                "player": "ZAKARIA ARISS",
+                "market_value_eur": 0
+              }
+            ],
+            "top_departures": [
+              {
+                "player": "JESURUN RAK SAKYI",
+                "market_value_eur": 6000000
+              },
+              {
+                "player": "MUHAMED BULJUBASIC",
+                "market_value_eur": 1500000
+              },
+              {
+                "player": "FRANTZDY PIERROT",
+                "market_value_eur": 1500000
+              },
+              {
+                "player": "SAMET AKAYDIN",
+                "market_value_eur": 1200000
+              },
+              {
+                "player": "GIANNIS PAPANIKOLAOU",
+                "market_value_eur": 1200000
+              }
+            ],
+            "pending_arrivals": []
+          }
+        }
+      },
+      "fixture_congestion": {
+        "home": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        }
+      },
+      "european_signal": {
+        "home": {
+          "available": true,
+          "edge": 0.0123,
+          "match_count": 10,
+          "record": {
+            "w": 3,
+            "d": 1,
+            "l": 2
+          },
+          "recent": [
+            {
+              "outcome": "loss",
+              "opponent": "Bayer Leverkusen",
+              "opponent_strength": "mid",
+              "date": "2026-12-10T20:00Z",
+              "score": "0-4"
+            },
+            {
+              "outcome": "win",
+              "opponent": "Hapoel Be'er",
+              "opponent_strength": "mid",
+              "date": "2026-11-26T17:45Z",
+              "score": "2-1"
+            },
+            {
+              "outcome": "loss",
+              "opponent": "Celtic",
+              "opponent_strength": "mid",
+              "date": "2026-11-05T20:00Z",
+              "score": "2-3"
+            },
+            {
+              "outcome": "draw",
+              "opponent": "Crystal Palace",
+              "opponent_strength": "mid",
+              "date": "2026-10-22T19:00Z",
+              "score": "2-2"
+            },
+            {
+              "outcome": "win",
+              "opponent": "TSG Hoffenheim",
+              "opponent_strength": "mid",
+              "date": "2026-10-15T19:00Z",
+              "score": "3-2"
+            },
+            {
+              "outcome": "win",
+              "opponent": "Marseille",
+              "opponent_strength": "mid",
+              "date": "2026-09-17T19:00Z",
+              "score": "4-1"
+            }
+          ]
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "match_count": 0
+        }
+      },
+      "suspension_signal": {
+        "home": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        },
+        "away": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        }
+      },
+      "home_elo": 1583.5,
+      "away_elo": 1529.6,
+      "home_points_per_match": 1.38,
+      "away_points_per_match": 1.5,
+      "strength_edge": 0.002,
+      "home_xg_efficiency": null,
+      "away_xg_efficiency": null,
+      "referee_adj": 0.0,
+      "referee_cards_per_match": null,
+      "referee_goals_per_match": null
+    },
+    "raw_predicted": "home",
+    "predicted": "home",
+    "publication": {
+      "prediction_confidence": "MEDIUM",
+      "publication_decision": "NO_STRONG_PICK",
+      "publication_label": "Düşük güvenli tahmin",
+      "publication_reason": "Modelin orta güven bandındaki geçmiş isabeti henüz yeterli değil.",
+      "published_pick": null
+    },
+    "draw_warning": false,
+    "market": {
+      "version": "market30-v1",
+      "observed": "2026-12-19T16:58:32.677646+00:00",
+      "pick": "home",
+      "probabilities": {
+        "home": 0.5112217660566419,
+        "draw": 0.24179247094843784,
+        "away": 0.2469857629949203
+      }
+    },
+    "challenger": {
+      "version": "argmax-warning-v2",
+      "pick": "home",
+      "draw_warning": false
+    }
   }
 }
