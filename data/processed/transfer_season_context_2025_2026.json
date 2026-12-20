@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T08:03:30.095703+00:00",
+  "generated_at": "2026-12-20T10:00:02.810477+00:00",
   "season": "2025_2026",
   "summary": {
     "free_agents_count": 94,
     "final_year_count": 337,
-    "transfer_signals_count": 24,
+    "transfer_signals_count": 27,
     "transfer_status_counts": {
       "OFFICIAL": 0,
       "CORROBORATED": 0,
-      "RUMOR": 5,
-      "REVIEW_REQUIRED": 19
+      "RUMOR": 6,
+      "REVIEW_REQUIRED": 21
     },
     "promotion_events_count": 1,
     "free_agent_total_market_value_eur": 180425000
@@ -460,6 +460,47 @@
   ],
   "transfer_signals": [
     {
+      "player_name": "Reggie Perry",
+      "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "official_transfer",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
+      "article_id": "3b51d9e0e169",
+      "title": "Beşiktaş, Reggie Perry’yi transfer etti - Ensonhaber",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxUEkzaUM2V0xsWlBJVEVfam53bEZ4S2l1V1FwbHVPSDFqeDlzVWl6cktlbzJ0cDNDLWJ6N3ByMHlWZUh3bkl5WGVjOUEzRjNORG05STlwVDdqSGhYc2JDY2hBY09sM1U0VGRYMlp1cC1ZY1VKMmQ5V0Z4LWZ5dw?oc=5",
+      "source": "Ensonhaber",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Beşiktaş transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-20T08:55:46+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "MEDIUM",
+      "verification_status": "RUMOR",
+      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
+      "source_count": 1,
+      "sources": [
+        "Ensonhaber"
+      ],
+      "evidence": [
+        {
+          "source": "Ensonhaber",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Beşiktaş transfer",
+          "title": "Beşiktaş, Reggie Perry’yi transfer etti - Ensonhaber",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxUEkzaUM2V0xsWlBJVEVfam53bEZ4S2l1V1FwbHVPSDFqeDlzVWl6cktlbzJ0cDNDLWJ6N3ByMHlWZUh3bkl5WGVjOUEzRjNORG05STlwVDdqSGhYc2JDY2hBY09sM1U0VGRYMlp1cC1ZY1VKMmQ5V0Z4LWZ5dw?oc=5",
+          "published_at": "2026-12-20T08:55:46+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
       "player_name": "Christian Pulisic",
       "from_club": null,
       "to_club": "Trabzonspor",
@@ -686,7 +727,7 @@
       "account_type": null,
       "query": null,
       "source_tier": "MEDIA",
-      "published_at": "2026-12-20T07:14:04+00:00",
+      "published_at": "2026-12-20T09:37:37+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "LOW",
@@ -705,48 +746,50 @@
           "query": null,
           "title": "Beşiktaş'ta hedef puan farkını azaltmak!",
           "link": "https://www.haberturk.com/spor/besiktas-caykur-rizespor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-muhtemel-11-ler-3936370",
-          "published_at": "2026-12-20T07:14:04+00:00",
+          "published_at": "2026-12-20T09:37:37+00:00",
           "first_observed_at": null
         }
       ],
       "model_use": false
     },
     {
-      "player_name": null,
-      "from_club": null,
-      "to_club": "Trabzonspor",
-      "signal_type": "transfer_fee",
+      "player_name": "ROMELU LUKAKU BOLINGOLI",
+      "from_club": "FENERBAHÇE A.Ş.",
+      "to_club": null,
+      "transfer_type": "permanent",
       "window": "summer_2026",
+      "signal_type": "interest",
       "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "89df16f7dfc0",
-      "title": "Richarlison için Trabzonspor iddiası! Fırtına, mutlu sona çok yakın",
-      "link": "https://www.aksam.com.tr/spor/richarlison-icin-trabzonspor-iddiasi-firtina-mutlu-sona-cok-yakin/haber-1723951",
-      "source": "Aksam Spor",
-      "source_type": "rss",
+      "tm_market_value_eur": null,
+      "direction_quality": "TARGET_UNRESOLVED",
+      "article_id": "3886911abc09",
+      "title": "Romelu Lukaku'ya İspanyol kancası! Eski kulübü Anderlecht de peşinde - Fotomaç",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMFVIOGFJMW9JZ3ZqbXZnal8xblBSeDBYYlR5azV5V1dkdnlHNzlqX1ZVWWZ3eHJ0M2dsUU1BdjNMa1ZHNDBqTUUyaWxYS2Q3S0FkSFVLck5DV3NtWF84NGVaOGljU0ZmY0hkZHYyRGx6ZDZOVndONXFTUHpEZk4xUFBBcjByMFFESDZwOUZvUEoyX2lNN05EbUh0QVg1NGVaeUNZNXdwR3pyVjRwOFNyeVNR0gG3AUFVX3lxTE9xMGFMYlRIX0VGQzFUZ0M3aFFYeFY5NGliaml3VmF1YkZNZzY4ZER5NzUzaTdXZEVzbFVxY2o1LXluS3FudnE3d2dsYy0wdGlqdUd3ZGVlMHY4akZiV1VJLS1MeTVvLTc5OHBWQ2dkUUZ5MGFOZGFwM1ZiMVVGQjBoM0llcUpWRHNYMnlFQWxfVWN3X3JGMWNVb3RVOEJHTVlyMmRhRlQ2Ml9EQmw0eVdZa2JHeUp3WQ?oc=5",
+      "source": "Fotomaç",
+      "source_type": "google_news",
       "account_type": null,
-      "query": null,
+      "query": "Fenerbahçe transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-20T10:10:00+03:00",
+      "published_at": "2026-12-20T08:33:19+00:00",
       "first_observed_at": null,
       "summary_tr": "",
-      "entity_confidence": "LOW",
+      "entity_confidence": "HIGH",
       "verification_status": "REVIEW_REQUIRED",
       "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
       "source_count": 1,
       "sources": [
-        "Aksam Spor"
+        "Fotomaç"
       ],
       "evidence": [
         {
-          "source": "Aksam Spor",
+          "source": "Fotomaç",
           "source_tier": "MEDIA",
-          "source_type": "rss",
+          "source_type": "google_news",
           "account_type": null,
-          "query": null,
-          "title": "Richarlison için Trabzonspor iddiası! Fırtına, mutlu sona çok yakın",
-          "link": "https://www.aksam.com.tr/spor/richarlison-icin-trabzonspor-iddiasi-firtina-mutlu-sona-cok-yakin/haber-1723951",
-          "published_at": "2026-12-20T10:10:00+03:00",
+          "query": "Fenerbahçe transfer",
+          "title": "Romelu Lukaku'ya İspanyol kancası! Eski kulübü Anderlecht de peşinde - Fotomaç",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMFVIOGFJMW9JZ3ZqbXZnal8xblBSeDBYYlR5azV5V1dkdnlHNzlqX1ZVWWZ3eHJ0M2dsUU1BdjNMa1ZHNDBqTUUyaWxYS2Q3S0FkSFVLck5DV3NtWF84NGVaOGljU0ZmY0hkZHYyRGx6ZDZOVndONXFTUHpEZk4xUFBBcjByMFFESDZwOUZvUEoyX2lNN05EbUh0QVg1NGVaeUNZNXdwR3pyVjRwOFNyeVNR0gG3AUFVX3lxTE9xMGFMYlRIX0VGQzFUZ0M3aFFYeFY5NGliaml3VmF1YkZNZzY4ZER5NzUzaTdXZEVzbFVxY2o1LXluS3FudnE3d2dsYy0wdGlqdUd3ZGVlMHY4akZiV1VJLS1MeTVvLTc5OHBWQ2dkUUZ5MGFOZGFwM1ZiMVVGQjBoM0llcUpWRHNYMnlFQWxfVWN3X3JGMWNVb3RVOEJHTVlyMmRhRlQ2Ml9EQmw0eVdZa2JHeUp3WQ?oc=5",
+          "published_at": "2026-12-20T08:33:19+00:00",
           "first_observed_at": null
         }
       ],
@@ -796,20 +839,20 @@
     {
       "player_name": null,
       "from_club": null,
-      "to_club": "Trabzonspor",
+      "to_club": "Fenerbahçe",
       "signal_type": "interest",
       "window": "summer_2026",
       "confidence": "LOW",
       "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "0831c0fdddde",
-      "title": "Trabzonspor’dan Danilo sürprizi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/19/trabzonspordan-danilo-surprizi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
+      "article_id": "9275b7b42f7b",
+      "title": "Fenerbahçe 6 yıldır peşinde olduğu yıldızı devre arasında bitirecek - Sözcü Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTVlQWUtJMkxkM0tZeTRTYXNSa2EwbXFZNGtiREVBRGFPTzRoOG1HczU1OHd5R0piNkJobGVYMHoxd3RRUDhyR2dYN2pxc2g5MEN1bGplbHBrRHowaFZHSjQwNGlFTmhuUjlSd05obWpUdWpNd2tvYTc0NTNPbXY1U25DYmx2Qm1PWFB5a0JGalQwbHEtMm9nLVVaQUpGb1dPZ1E?oc=5",
+      "source": "Sözcü Gazetesi",
+      "source_type": "google_news",
       "account_type": null,
-      "query": null,
+      "query": "Fenerbahçe transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-19T23:48:58+03:00",
+      "published_at": "2026-12-20T05:15:00+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "LOW",
@@ -817,18 +860,18 @@
       "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
       "source_count": 1,
       "sources": [
-        "Sabah Spor"
+        "Sözcü Gazetesi"
       ],
       "evidence": [
         {
-          "source": "Sabah Spor",
+          "source": "Sözcü Gazetesi",
           "source_tier": "MEDIA",
-          "source_type": "rss",
+          "source_type": "google_news",
           "account_type": null,
-          "query": null,
-          "title": "Trabzonspor’dan Danilo sürprizi!",
-          "link": "https://www.sabah.com.tr/spor/futbol/2026/12/19/trabzonspordan-danilo-surprizi",
-          "published_at": "2026-12-19T23:48:58+03:00",
+          "query": "Fenerbahçe transfer",
+          "title": "Fenerbahçe 6 yıldır peşinde olduğu yıldızı devre arasında bitirecek - Sözcü Gazetesi",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTVlQWUtJMkxkM0tZeTRTYXNSa2EwbXFZNGtiREVBRGFPTzRoOG1HczU1OHd5R0piNkJobGVYMHoxd3RRUDhyR2dYN2pxc2g5MEN1bGplbHBrRHowaFZHSjQwNGlFTmhuUjlSd05obWpUdWpNd2tvYTc0NTNPbXY1U25DYmx2Qm1PWFB5a0JGalQwbHEtMm9nLVVaQUpGb1dPZ1E?oc=5",
+          "published_at": "2026-12-20T05:15:00+00:00",
           "first_observed_at": null
         }
       ],
@@ -919,6 +962,47 @@
     {
       "player_name": null,
       "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "deal_close",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "c971db88b492",
+      "title": "Beşiktaş'ta savunmaya dinamo! 2,5 yıllık anlaşma sağlandı - Son Dakika",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUG9naXptX2ZyZDFnNnVQZzExdVhMMF9BbkRESkxOQTczZmdnNlptQ2hwQjMySFlqRnZUa1gyX0NfOUFwMVRFNExKYVV5aTBiUm15a0YySGtWUVcyNmxTMkV2cklVZkdZYXpwbWd1bUVZak12TXU4X1o1OVlnNUhwR2hocUIxamNLZEdJQmN1TjMtU25NLU9r0gGWAUFVX3lxTE9MMDJhVEc5MHl6dldmcDNjLTB5QUtRNWs1Y0Zic2p1bGxOeUp4c1hlUDVLVlFfVE5pX1NERTV3RjFtZktpYS1jR05mazFKX1pCOVM3SjFHTlk1UEFsNWczN3Q0SkNFMmpWbGJXVk0xU3luZE5TcEs3TWtMcndwbjdWUEpJRnBQZXFVR0ZXaHFBSUJJNlJ4Zw?oc=5",
+      "source": "Son Dakika",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Beşiktaş transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-19T17:35:56+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Son Dakika"
+      ],
+      "evidence": [
+        {
+          "source": "Son Dakika",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Beşiktaş transfer",
+          "title": "Beşiktaş'ta savunmaya dinamo! 2,5 yıllık anlaşma sağlandı - Son Dakika",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUG9naXptX2ZyZDFnNnVQZzExdVhMMF9BbkRESkxOQTczZmdnNlptQ2hwQjMySFlqRnZUa1gyX0NfOUFwMVRFNExKYVV5aTBiUm15a0YySGtWUVcyNmxTMkV2cklVZkdZYXpwbWd1bUVZak12TXU4X1o1OVlnNUhwR2hocUIxamNLZEdJQmN1TjMtU25NLU9r0gGWAUFVX3lxTE9MMDJhVEc5MHl6dldmcDNjLTB5QUtRNWs1Y0Zic2p1bGxOeUp4c1hlUDVLVlFfVE5pX1NERTV3RjFtZktpYS1jR05mazFKX1pCOVM3SjFHTlk1UEFsNWczN3Q0SkNFMmpWbGJXVk0xU3luZE5TcEs3TWtMcndwbjdWUEpJRnBQZXFVR0ZXaHFBSUJJNlJ4Zw?oc=5",
+          "published_at": "2026-12-19T17:35:56+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
       "to_club": "Fenerbahçe",
       "signal_type": "deal_close",
       "window": "winter_2027",
@@ -1001,20 +1085,20 @@
     {
       "player_name": null,
       "from_club": null,
-      "to_club": "Fenerbahçe",
-      "signal_type": "deal_close",
+      "to_club": "Beşiktaş",
+      "signal_type": "interest",
       "window": "summer_2026",
       "confidence": "LOW",
       "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "f3f1be5d0171",
-      "title": "Fenerbahçe anlaşmaya vardı! Arsenal'den geliyor",
-      "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-anlasmaya-vardi-arsenalden-geliyor-43419456",
-      "source": "Hürriyet Spor",
-      "source_type": "rss",
+      "article_id": "f7a4ec422d61",
+      "title": "Beşiktaş Emirhan İlkhan ın peşinde Transferdeki rakip - beinsports.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmw2ZVNldW1lNWZKSHJDR04ybGxBRmY0TzFVaGFueG11TE41dE9nYUVPLUl3a0MzbUdxaWhaYlNuQzd2a0g0UzJOdHB4eFBSbWJOV0VxWmpMX0ZlaDhHN1hpMG94ZnBoQ2V1QU5nZC11a2RtekltNzNpTldlaktfZG13b1RNbHF0XzdkUNIBnAFBVV95cUxNaFJ0ZW90eVVMOWNpaER2RFM5aE1MMWRoT3c0aktfY3RzOFUzazY3cE4zUzBCYlVPSWNXcjdGRm9UTXBXb2JZMDBQSWxaUXJvLTJWVm1sV3RyREhRczdVdHVNMGVmN2ZBSlJ1N3hkX3dnaFFoMFZtWHpYbTMwUFAzMmZtb3c1MldpNTlEM1E2YXFSbk1GRGlORTkxRzU?oc=5",
+      "source": "beinsports.com.tr",
+      "source_type": "google_news",
       "account_type": null,
-      "query": null,
+      "query": "Beşiktaş transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-19T04:58:00+00:00",
+      "published_at": "2026-12-19T10:11:14+00:00",
       "first_observed_at": null,
       "summary_tr": "",
       "entity_confidence": "LOW",
@@ -1022,18 +1106,18 @@
       "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
       "source_count": 1,
       "sources": [
-        "Hürriyet Spor"
+        "beinsports.com.tr"
       ],
       "evidence": [
         {
-          "source": "Hürriyet Spor",
+          "source": "beinsports.com.tr",
           "source_tier": "MEDIA",
-          "source_type": "rss",
+          "source_type": "google_news",
           "account_type": null,
-          "query": null,
-          "title": "Fenerbahçe anlaşmaya vardı! Arsenal'den geliyor",
-          "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-anlasmaya-vardi-arsenalden-geliyor-43419456",
-          "published_at": "2026-12-19T04:58:00+00:00",
+          "query": "Beşiktaş transfer",
+          "title": "Beşiktaş Emirhan İlkhan ın peşinde Transferdeki rakip - beinsports.com.tr",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmw2ZVNldW1lNWZKSHJDR04ybGxBRmY0TzFVaGFueG11TE41dE9nYUVPLUl3a0MzbUdxaWhaYlNuQzd2a0g0UzJOdHB4eFBSbWJOV0VxWmpMX0ZlaDhHN1hpMG94ZnBoQ2V1QU5nZC11a2RtekltNzNpTldlaktfZG13b1RNbHF0XzdkUNIBnAFBVV95cUxNaFJ0ZW90eVVMOWNpaER2RFM5aE1MMWRoT3c0aktfY3RzOFUzazY3cE4zUzBCYlVPSWNXcjdGRm9UTXBXb2JZMDBQSWxaUXJvLTJWVm1sV3RyREhRczdVdHVNMGVmN2ZBSlJ1N3hkX3dnaFFoMFZtWHpYbTMwUFAzMmZtb3c1MldpNTlEM1E2YXFSbk1GRGlORTkxRzU?oc=5",
+          "published_at": "2026-12-19T10:11:14+00:00",
           "first_observed_at": null
         }
       ],
@@ -1116,6 +1200,47 @@
           "title": "Italiano’dan transfer raporu! Beşiktaş'tan ayrılacak isimler... - Fotomaç",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDJ5SkowMHQxeXF3UWd1ZzV0clc0azRJOVFJNnBXV0owYUpOVUVETE53WmZReTBjaUg2VFktRDhDY2Y2em8yRXkxbFFRLWFWeXRPVHJPRmRqUEk3aTdpdUlZNXpiUVplRVlVeEJzRmtxVkVDdTJuTVJtNXlsRXRxQ1BqZDQzZ0RUaTE2TEJNVDVVQWZ2c0w3Q3JiRlBCWG1faWNaOUUzRdIBrAFBVV95cUxNTExmMThKNW9wNjdjdVNfNl83bFNMOFNRZ1RtZTdYWVphWXFhT09UbE5naGd5SURfaFpPV2ZmWjRpMG04cXdqT2NGZFppbzBBUkdNLUNHaWNHM3V0T2VUTWd4VXl6SE96SUo3eGphWllWeWVuT1U2MFNDX0RfNllTSjhDZFVhOC0ycmZTc0xPUmdYdWNxZWh6Z0stN3BjS2k4NldMWmhDY0FxMlpH?oc=5",
           "published_at": "2026-12-19T03:50:22+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Fenerbahçe",
+      "signal_type": "deal_close",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "8720eb85f75c",
+      "title": "Fenerbahçe ve Amedspor Resmen Anlaşmaya Vardı! - Van Bölge Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0w0alRiRHhRNFZlWkF2NzZKcWE3S25VWHBfTnctVjU2OXotTEJzWlIydzVaRGxnTWNHdE04S2dPUXlYY3d4Q0tsTzE4TG45d1dYNEgtOW5RS2R0clFmTlVHUG1TbVhCamlBQVA4aVdHV1VRWENXcnhUZUxrcFFVWEdaS2Y?oc=5",
+      "source": "Van Bölge Gazetesi",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Amedspor transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-18T15:02:00+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Van Bölge Gazetesi"
+      ],
+      "evidence": [
+        {
+          "source": "Van Bölge Gazetesi",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Amedspor transfer",
+          "title": "Fenerbahçe ve Amedspor Resmen Anlaşmaya Vardı! - Van Bölge Gazetesi",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0w0alRiRHhRNFZlWkF2NzZKcWE3S25VWHBfTnctVjU2OXotTEJzWlIydzVaRGxnTWNHdE04S2dPUXlYY3d4Q0tsTzE4TG45d1dYNEgtOW5RS2R0clFmTlVHUG1TbVhCamlBQVA4aVdHV1VRWENXcnhUZUxrcFFVWEdaS2Y?oc=5",
+          "published_at": "2026-12-18T15:02:00+00:00",
           "first_observed_at": null
         }
       ],
@@ -1352,7 +1477,7 @@
       "source": "Takvim",
       "source_type": "google_news",
       "account_type": null,
-      "query": "Beşiktaş transfer",
+      "query": "Göztepe transfer",
       "source_tier": "MEDIA",
       "published_at": "2026-12-17T07:23:47+00:00",
       "first_observed_at": null,
@@ -1370,7 +1495,7 @@
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
-          "query": "Beşiktaş transfer",
+          "query": "Göztepe transfer",
           "title": "Beşiktaş Göztepe’nin yıldızının peşinde! İşte temasın detayları - Takvim",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSTEtbmtqd2o1SDA4QkViV3pHUDhORDFyMVpjQVc5SWRITk9zWTVhS1kxR0FmN3BtbnJ5U3NQOG1zUjBpbzREMlNhUGp4c3pmZmxQdERRYlU3WXl2UnFRQlJLd3REb1lJT0dEMWFkMjNNMlh6ZFpicTJBeS1qR3lCeXhyWTF5V0s0ek1pRUZsR3NYQ1duQzZ6NHlDYVZ3U0RxUHVEWllxbw?oc=5",
           "published_at": "2026-12-17T07:23:47+00:00",

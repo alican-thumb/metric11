@@ -1,11 +1,12 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-20T08:03:30.141378+00:00
-Toplam ilgili haber: 15
+Üretim zamanı: 2026-12-20T10:00:14.092521+00:00
+Toplam ilgili haber: 16
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [TROSSARD RİZE MAÇINDA OYNAYACAK MI? Leandro Trossard Beşiktaş Çaykur Rizespor Maçında Kadroda Mı? Sağlık Durumu Nasıl? Gözler İtaliano'da!](https://www.cnnturk.com/spor/futbol/trossard-rize-macinda-oynayacak-mi-leandro-trossard-besiktas-caykur-rizespor-macinda-kadroda-mi-saglik-durumu-nasil-gozler-3509582) — CNN Türk Spor · 2026-12-20T12:07:43+00:00 · turnuva=EL · kulüp=Beşiktaş, Rizespor
 - [TRABZONSPOR'UN MUHTEMEL RAKİPLERİ: UEFA Konferans Ligi'nde Trabzonspor'un Muhtemel Rakipleri Kimler? Temsilcimiz Son 16'da!](https://www.cnnturk.com/spor/futbol/trabzonsporun-muhtemel-rakipleri-uefa-konferans-liginde-trabzonsporun-muhtemel-rakipleri-kimler-temsilcimiz-son-16da-3508845) — CNN Türk Spor · 2026-12-20T09:20:58+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Galatasaray'da transferi zorlaştıran Şampiyonlar Ligi detayı ortaya çıktı - Evrensel](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVZLY3ZzQV9wbFVaUWlIaUpmTXFlNVVpMWVIQjNTTlVBQTJQZXJBVjZrRzRWeWtDOGJ1SXZXRzJSZm9mOVBvazU4M0FvSi1PdTBvMFFyNUwxZFFMR1BXeGhya3M4R3Y3UHRqTDBYMUNDUnU3TGFwN21IX1k4cjJCd1ZUblBtTWxsanlEdVdvMjhTM1BrWVhOMF9HZ19nV3BlS1pWeEowWUpTbzFjRTJYT1JB?oc=5) — Evrensel · 2026-12-20T05:00:00+00:00 · turnuva=CL · kulüp=Galatasaray
 - [Trabzonspor'un Onuachu sonrasındaki forveti belli! Transfer için masaya oturulacak](https://www.takvim.com.tr/spor/trabzonspor/2026/12/19/trabzonsporun-yeni-golcusu-ingiltereden-onuachunun-yerine-gelecek) — Takvim Spor · 2026-12-19T20:42:59+03:00 · turnuva=ECL · kulüp=Trabzonspor
