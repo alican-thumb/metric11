@@ -1,7 +1,7 @@
 # Kadro Kur — Haftalık Puanlar
 
 - Puanlanan hafta sayısı: 16
-- Toplamda puan alan oyuncu: 527
+- Toplamda puan alan oyuncu: 528
 - En yüksek puanlı 5 oyuncu:
   - STEFAN SAVIC (TRABZONSPOR A.Ş.): 64 puan
   - MILAN SKRINIAR (FENERBAHÇE A.Ş.): 63 puan
