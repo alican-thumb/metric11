@@ -4,24 +4,24 @@ Oynanan her maçın sonucu, tahmin motorunun takım formu/Elo durumunu ilerletir
 
 ## Maç başlamadan kaydedilen tahminler
 
-- Maç sonucu: **13/30** (%43)
-- Tam skor: **1/30** (%3)
-- Olasılık hatası (Brier): **0.582**. Düşük değer daha iyi.
+- Maç sonucu: **14/32** (%44)
+- Tam skor: **1/32** (%3)
+- Olasılık hatası (Brier): **0.581**. Düşük değer daha iyi.
 
 Yalnızca başlama saatinden önce kaydedildiği doğrulanan tahminler sayılır. Aşağıdaki sezon arşivinde geriye dönük hesaplamalar da vardır.
 
 ## Genel Karne
 
-- Değerlendirilen maç: **140**
-- Maç sonucu (ev / beraberlik / deplasman): **65/140** (%46)
-- Tam skor: **8/140** (%6); karşılaştırılamayan maç: 0.
-- Beraberlik yakalama: **4/26** (%15)
-- Yüksek güvenli maç isabeti: **40/57** (%70)
-- Güçlü seçim tanı metriği: **31/44** (%70), kapsam %31
-- İleriye dönük kilitli güçlü seçim: **7/9** (%78), kapsam %30
-- Maç öncesinde kaydı doğrulanabilen: **30/140 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
-- Brier score: **0.590** (düşük daha iyi; 2025-26 referans 0.600)
-- Log loss: **0.988** (düşük daha iyi; 2025-26 referans 1.005)
+- Değerlendirilen maç: **142**
+- Maç sonucu (ev / beraberlik / deplasman): **66/142** (%46)
+- Tam skor: **8/142** (%6); karşılaştırılamayan maç: 0.
+- Beraberlik yakalama: **4/27** (%15)
+- Yüksek güvenli maç isabeti: **41/59** (%69)
+- Güçlü seçim tanı metriği: **32/46** (%70), kapsam %32
+- İleriye dönük kilitli güçlü seçim: **8/11** (%73), kapsam %34
+- Maç öncesinde kaydı doğrulanabilen: **32/142 maç**. Geri kalan maçlar ileriye dönük isabete dahil değildir.
+- Brier score: **0.589** (düşük daha iyi; 2025-26 referans 0.600)
+- Log loss: **0.987** (düşük daha iyi; 2025-26 referans 1.005)
 
 _Tanı metriği bugünkü yayın politikasını geçmiş maçlara uygular ve ürün iddiası değildir. İleriye dönük metrik, karar maçtan önce snapshot'a kilitlendikten sonra birikir._
 
@@ -31,7 +31,7 @@ _"Beyan edilen ort. olasılık" ile "İsabet" arasındaki fark büyükse (özell
 
 | Güven bandı | Maç | İsabet | Beyan edilen ort. olasılık | Brier | Log loss | Referans (2025-26: isabet / brier / logloss) |
 | --- | --- | --- | --- | --- | --- | --- |
-| HIGH | 57 | 40/57 (%70) | %63 | 0.466 | 0.811 | %64 / 0.516 / 0.885 |
+| HIGH | 59 | 41/59 (%69) | %63 | 0.469 | 0.814 | %64 / 0.516 / 0.885 |
 | MEDIUM | 43 | 11/43 (%26) | %44 | 0.698 | 1.140 | %54 / 0.619 / 1.032 |
 | LOW | 40 | 14/40 (%35) | %36 | 0.650 | 1.077 | %48 / 0.670 / 1.103 |
 
@@ -41,7 +41,7 @@ _Model hangi tarafı seçtiğinde ne oldu? Belirli bir seçimde (ör. deplasman 
 
 | Seçim | Maç | İsabet | Gerçekleşen (Ev / X / Dep) |
 | --- | --- | --- | --- |
-| Ev | 67 | 38/67 (%57) | 38 / 12 / 17 |
+| Ev | 69 | 39/69 (%57) | 39 / 13 / 17 |
 | Beraberlik | 26 | 4/26 (%15) | 13 / 4 / 9 |
 | Deplasman | 47 | 23/47 (%49) | 14 / 10 / 23 |
 
@@ -51,8 +51,8 @@ Ham seçim en yüksek olasılıklı sonuçtur; ekrandaki seçim karar kuralını
 
 | Örneklem | Maç | Ham isabet | Ekran isabeti | Ham beraberlik | Ekran beraberliği | Kuralın kazandırdığı / kaybettirdiği |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sezon arşivi | 140 | 72/140 | 65/140 | 0/26 | 4/26 | 4 / 11 (25 farklı seçim) |
-| Maç öncesi kilitli | 30 | 16/30 | 13/30 | 0/9 | 1/9 | 1 / 4 (10 farklı seçim) |
+| Sezon arşivi | 142 | 73/142 | 66/142 | 0/27 | 4/27 | 4 / 11 (25 farklı seçim) |
+| Maç öncesi kilitli | 32 | 17/32 | 14/32 | 0/10 | 1/10 | 1 / 4 (10 farklı seçim) |
 
 Eşleşmeyen veya eksik seçim: arşiv 0, kilitli 0.
 
@@ -62,7 +62,7 @@ Maçtan önce kilitlenen 9 maçta aday 5, mevcut kural 4 kez tuttu. 4 uyarının
 
 [Olasılık kovaları ve seçici yayın politikası →](prediction_calibration_audit_2026_2027.html)
 
-## Hafta 16 — 2/5 isabet (%40)
+## Hafta 16 — 3/7 isabet (%43)
 
 | Maç | Skor | Tahmin | Sonuç | Güven |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,8 @@ Maçtan önce kilitlenen 9 maçta aday 5, mevcut kural 4 kez tuttu. 4 uyarının
 | TÜMOSAN KONYASPOR - EYÜPSPOR | 1 - 0 | Ev | ✅ | HIGH |
 | İSTANBUL BAŞAKŞEHİR FK - ERZURUMSPOR FK | 1 - 1 | Ev | ❌ | MEDIUM |
 | GALATASARAY A.Ş. - CORENDON ALANYASPOR | 1 - 1 | Ev | ❌ | HIGH |
+| GENÇLERBİRLİĞİ - ARCA ÇORUM FK | 2 - 1 | Ev | ✅ | HIGH |
+| SAMSUNSPOR A.Ş. - GAZİANTEP FUTBOL KULÜBÜ A.Ş. | 1 - 1 | Ev | ❌ | HIGH |
 
 ## Hafta 15 — 5/9 isabet (%56)
 
