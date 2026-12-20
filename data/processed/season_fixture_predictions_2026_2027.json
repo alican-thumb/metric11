@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:44:51.677847",
+  "generated_at": "2026-12-20T17:16:13.617521",
   "season": "2026-2027",
   "source_note": "Tahminler 2025-26 sezonunun tamamı ve 2026-27'de şimdiye kadar oynanmış (142 maç) sonuçlardan türetilen güncel takım formu/Elo/transfer durumuna dayanır; sezon ilerledikçe bu sayfa her gün otomatik olarak yeniden hesaplanır, statik bir anlık görüntü değildir.",
   "total_weeks": 34,
@@ -33176,11 +33176,11 @@
           "data_confidence": "HIGH",
           "raw_predicted": "home",
           "predicted": "home",
-          "publication_is_prospective": false,
+          "publication_is_prospective": true,
           "draw_warning": false,
           "market": {
             "version": "market30-v1",
-            "observed": "2026-12-20T12:03:25.122009+00:00",
+            "observed": "2026-12-20T17:15:49.566981+00:00",
             "pick": "home",
             "probabilities": {
               "home": 0.5713694661356834,
@@ -33188,7 +33188,11 @@
               "away": 0.1727388403087701
             }
           },
-          "challenger": null,
+          "challenger": {
+            "version": "argmax-warning-v2",
+            "pick": "home",
+            "draw_warning": false
+          },
           "prediction_confidence": "HIGH",
           "publication_decision": "PUBLISH",
           "publication_label": "Yüksek güvenli tahmin",

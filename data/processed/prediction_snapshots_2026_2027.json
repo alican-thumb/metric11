@@ -31694,5 +31694,320 @@
       "pick": "home",
       "draw_warning": false
     }
+  },
+  "317919": {
+    "frozen_at": "2026-12-20T17:16:10.660738+00:00",
+    "kickoff_utc": "2026-12-21T17:00:00+00:00",
+    "teams": [
+      "TRABZONSPOR A.Ş.",
+      "KOCAELİSPOR"
+    ],
+    "model_version": "poisson-elo-argmax-2026-12-v2",
+    "prediction": {
+      "expected_home_goals": 1.39,
+      "expected_away_goals": 0.67,
+      "top_scorelines": [
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.178
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "probability": 0.128
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.123
+        },
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.119
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.086
+        }
+      ],
+      "recommended_scoreline": {
+        "score": "1-0",
+        "home_goals": 1,
+        "away_goals": 0,
+        "probability": 0.178
+      },
+      "home_win_probability": 0.543,
+      "draw_probability": 0.278,
+      "away_win_probability": 0.18,
+      "head_to_head": {
+        "available": false,
+        "matches": 0,
+        "draw_rate": null
+      },
+      "transfer_signal": {
+        "home": {
+          "available": true,
+          "edge": -0.15,
+          "news_signal": null,
+          "squad_signal": {
+            "available": true,
+            "edge": -0.15,
+            "net_value_eur": -80700000,
+            "arrivals_value_eur": 0,
+            "departures_value_eur": 80700000,
+            "top_arrivals": [
+              {
+                "player": "CENK OZKACAR",
+                "market_value_eur": 0
+              },
+              {
+                "player": "SAMET AKAYDIN",
+                "market_value_eur": 0
+              },
+              {
+                "player": "SIDNY LOPES CABRAL",
+                "market_value_eur": 0
+              },
+              {
+                "player": "MELIH KABASAKAL",
+                "market_value_eur": 0
+              },
+              {
+                "player": "RUSLAN MALINOVSKYI",
+                "market_value_eur": 0
+              }
+            ],
+            "top_departures": [
+              {
+                "player": "CHRIST INAO OULAI",
+                "market_value_eur": 23000000
+              },
+              {
+                "player": "UGURCAN CAKIR",
+                "market_value_eur": 15000000
+              },
+              {
+                "player": "FELIPE AUGUSTO",
+                "market_value_eur": 15000000
+              },
+              {
+                "player": "OLEKSANDR ZUBKOV",
+                "market_value_eur": 6000000
+              },
+              {
+                "player": "MATHIAS LOVIK",
+                "market_value_eur": 4000000
+              }
+            ],
+            "pending_arrivals": [
+              {
+                "player": "FABINHO",
+                "market_value_eur": 0
+              },
+              {
+                "player": "FRANCULINO",
+                "market_value_eur": 0
+              }
+            ]
+          }
+        },
+        "away": {
+          "available": true,
+          "edge": -0.15,
+          "news_signal": null,
+          "squad_signal": {
+            "available": true,
+            "edge": -0.15,
+            "net_value_eur": -18050000,
+            "arrivals_value_eur": 0,
+            "departures_value_eur": 18050000,
+            "top_arrivals": [
+              {
+                "player": "ONURCAN PIRI",
+                "market_value_eur": 0
+              },
+              {
+                "player": "TANGUY ZOUKROU",
+                "market_value_eur": 0
+              },
+              {
+                "player": "MATEJ MAGLICA",
+                "market_value_eur": 0
+              },
+              {
+                "player": "EMIR ORTAKAYA",
+                "market_value_eur": 0
+              },
+              {
+                "player": "UGUR KAAN YILDIZ",
+                "market_value_eur": 0
+              }
+            ],
+            "top_departures": [
+              {
+                "player": "BOTOND BALOGH",
+                "market_value_eur": 2500000
+              },
+              {
+                "player": "HABIB KEITA",
+                "market_value_eur": 2500000
+              },
+              {
+                "player": "HRVOJE SMOLCIC",
+                "market_value_eur": 2000000
+              },
+              {
+                "player": "JOSEPH NONGE",
+                "market_value_eur": 2000000
+              },
+              {
+                "player": "DARKO CHURLINOV",
+                "market_value_eur": 1500000
+              }
+            ],
+            "pending_arrivals": [
+              {
+                "player": "TALHA POLAT",
+                "market_value_eur": 0
+              },
+              {
+                "player": "HULUSI DESTICI",
+                "market_value_eur": 0
+              }
+            ]
+          }
+        }
+      },
+      "fixture_congestion": {
+        "home": {
+          "available": true,
+          "edge": -0.03,
+          "days_rest": 4,
+          "opponent": "Trabzonspor"
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "days_rest": null,
+          "opponent": null
+        }
+      },
+      "european_signal": {
+        "home": {
+          "available": true,
+          "edge": 0.0462,
+          "match_count": 6,
+          "record": {
+            "w": 4,
+            "d": 0,
+            "l": 2
+          },
+          "recent": [
+            {
+              "outcome": "loss",
+              "opponent": "Red Star Belgrade",
+              "opponent_strength": "mid",
+              "date": "2026-12-17T20:00Z",
+              "score": "1-2"
+            },
+            {
+              "outcome": "win",
+              "opponent": "Jablonec",
+              "opponent_strength": "mid",
+              "date": "2026-12-10T17:45Z",
+              "score": "2-0"
+            },
+            {
+              "outcome": "win",
+              "opponent": "CSKA Sofia",
+              "opponent_strength": "mid",
+              "date": "2026-11-26T20:00Z",
+              "score": "2-1"
+            },
+            {
+              "outcome": "loss",
+              "opponent": "SC Freiburg",
+              "opponent_strength": "mid",
+              "date": "2026-11-05T17:45Z",
+              "score": "0-1"
+            },
+            {
+              "outcome": "win",
+              "opponent": "Heart of Midlothian",
+              "opponent_strength": "mid",
+              "date": "2026-10-22T16:45Z",
+              "score": "2-0"
+            },
+            {
+              "outcome": "win",
+              "opponent": "KuPS Kuopio",
+              "opponent_strength": "mid",
+              "date": "2026-10-15T16:45Z",
+              "score": "4-2"
+            }
+          ]
+        },
+        "away": {
+          "available": false,
+          "edge": 0.0,
+          "match_count": 0
+        }
+      },
+      "suspension_signal": {
+        "home": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        },
+        "away": {
+          "available": true,
+          "edge": 0.0,
+          "suspended_players": []
+        }
+      },
+      "home_elo": 1669.7,
+      "away_elo": 1512.6,
+      "home_points_per_match": 2.5,
+      "away_points_per_match": 1.88,
+      "strength_edge": 0.306,
+      "home_xg_efficiency": null,
+      "away_xg_efficiency": null,
+      "referee_adj": 0.0,
+      "referee_cards_per_match": null,
+      "referee_goals_per_match": null
+    },
+    "raw_predicted": "home",
+    "predicted": "home",
+    "publication": {
+      "prediction_confidence": "HIGH",
+      "publication_decision": "PUBLISH",
+      "publication_label": "Yüksek güvenli tahmin",
+      "publication_reason": "Modelin yüksek güven eşiği karşılandı.",
+      "published_pick": "home"
+    },
+    "draw_warning": false,
+    "market": {
+      "version": "market30-v1",
+      "observed": "2026-12-20T17:15:49.566981+00:00",
+      "pick": "home",
+      "probabilities": {
+        "home": 0.5713694661356834,
+        "draw": 0.2558916935555465,
+        "away": 0.1727388403087701
+      }
+    },
+    "challenger": {
+      "version": "argmax-warning-v2",
+      "pick": "home",
+      "draw_warning": false
+    }
   }
 }
