@@ -1,11 +1,13 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-20T04:53:21.752598+00:00
-Toplam ilgili haber: 13
+Üretim zamanı: 2026-12-20T08:03:30.141378+00:00
+Toplam ilgili haber: 15
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
+- [TRABZONSPOR'UN MUHTEMEL RAKİPLERİ: UEFA Konferans Ligi'nde Trabzonspor'un Muhtemel Rakipleri Kimler? Temsilcimiz Son 16'da!](https://www.cnnturk.com/spor/futbol/trabzonsporun-muhtemel-rakipleri-uefa-konferans-liginde-trabzonsporun-muhtemel-rakipleri-kimler-temsilcimiz-son-16da-3508845) — CNN Türk Spor · 2026-12-20T09:20:58+00:00 · turnuva=ECL · kulüp=Trabzonspor
+- [Galatasaray'da transferi zorlaştıran Şampiyonlar Ligi detayı ortaya çıktı - Evrensel](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVZLY3ZzQV9wbFVaUWlIaUpmTXFlNVVpMWVIQjNTTlVBQTJQZXJBVjZrRzRWeWtDOGJ1SXZXRzJSZm9mOVBvazU4M0FvSi1PdTBvMFFyNUwxZFFMR1BXeGhya3M4R3Y3UHRqTDBYMUNDUnU3TGFwN21IX1k4cjJCd1ZUblBtTWxsanlEdVdvMjhTM1BrWVhOMF9HZ19nV3BlS1pWeEowWUpTbzFjRTJYT1JB?oc=5) — Evrensel · 2026-12-20T05:00:00+00:00 · turnuva=CL · kulüp=Galatasaray
 - [Trabzonspor'un Onuachu sonrasındaki forveti belli! Transfer için masaya oturulacak](https://www.takvim.com.tr/spor/trabzonspor/2026/12/19/trabzonsporun-yeni-golcusu-ingiltereden-onuachunun-yerine-gelecek) — Takvim Spor · 2026-12-19T20:42:59+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Şampiyonlar Ligi'nin en değerli 10 numaraları! Arda Güler kaçıncı sırada?](https://www.takvim.com.tr/galeri/spor/sampiyonlar-liginin-10-numaralarina-arda-guler-damgasi) — Takvim Spor · 2026-12-19T19:24:57+03:00 · turnuva=CL · kulüp=—
 - [UEFA'dan Marsilya'ya tarihi ceza! Avrupa'dan men kararı](https://www.cnnturk.com/spor/futbol/uefadan-marsilyaya-tarihi-ceza-avrupadan-men-karari-3509306) — CNN Türk Spor · 2026-12-19T16:00:32+00:00 · turnuva=EL · kulüp=—
