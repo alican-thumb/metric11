@@ -1,7 +1,7 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-19T21:15:46.748077+00:00
-Toplam ilgili haber: 14
+Üretim zamanı: 2026-12-20T00:56:49.327161+00:00
+Toplam ilgili haber: 13
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
@@ -17,6 +17,5 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Türkiye kaçıncı sırada? Trabzonspor yenildi ülke puanları güncellendi](https://www.takvim.com.tr/galeri/spor/ulke-puanlari-konferans-ligi-maclari-sonrasi-guncellendi) — Takvim Spor · 2026-12-18T02:45:19+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Trabzonspor Konferans Ligi'nde mart biletini kaptı! İşte puan durumu](https://www.takvim.com.tr/galeri/spor/konferans-ligi-puan-durumu-2026-2027-sezonu-6-hafta) — Takvim Spor · 2026-12-18T01:55:17+03:00 · turnuva=EL · kulüp=Trabzonspor
 - [Trabzonspor'un UEFA Konferans Ligi'ndeki muhtemel rakipleri kimler? İşte finale uzanan yol](https://www.takvim.com.tr/spor/trabzonspor/2026/12/17/trabzonsporun-uefa-konferans-ligindeki-muhtemel-rakipleri) — Takvim Spor · 2026-12-18T01:10:46+03:00 · turnuva=ECL · kulüp=Trabzonspor
-- [Libero TV'de Reis'e sert sözler: Bu oyunu ne yapacağız?](https://www.takvim.com.tr/spor/2026/12/17/kizilyildiz-trabzonspor-maci-yorumlari-libero-tvde) — Takvim Spor · 2026-12-18T00:58:41+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Fırtına mart ayını garantiledi! Trabzonspor Kızılyıldız'a yenilmesine rağmen ilk 8'de](https://www.takvim.com.tr/spor/trabzonspor/2026/12/17/canli-kizilyildiz-trabzonspor-uefa-konferans-ligi-maci) — Takvim Spor · 2026-12-17T07:52:12+03:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
