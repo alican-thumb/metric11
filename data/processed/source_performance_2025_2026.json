@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T21:33:54.134041+00:00",
+  "generated_at": "2026-12-21T01:16:13.628546+00:00",
   "season": "2025_2026",
   "maturity_days": 14,
   "summary": {
-    "transfer_signals": 24,
+    "transfer_signals": 27,
     "official_events": 16,
     "official_events_with_timestamp": 5,
     "official_events_with_first_observed_timestamp": 16,
@@ -12,13 +12,13 @@
     "measured_lead_times": 0,
     "first_seen_lead_times": 11,
     "tracked_x_sources_waiting": 20,
-    "retained_claim_observations": 5402
+    "retained_claim_observations": 5404
   },
   "provider_coverage": {
     "google_news": {
-      "articles": 238,
+      "articles": 259,
       "queries": 30,
-      "successful_queries": 26
+      "successful_queries": 30
     },
     "telegram": {
       "messages": 6,
@@ -36,8 +36,8 @@
       "source": "Google News / medya",
       "source_tier": "CHANNEL",
       "source_type": "media",
-      "observations": 5399,
-      "scoreable_claims": 1570,
+      "observations": 5401,
+      "scoreable_claims": 1571,
       "official_conversions": 13,
       "lead_hours": [],
       "first_seen_lead_hours": [
@@ -55,8 +55,8 @@
       ],
       "lead_time_unavailable": 2,
       "matured_unconfirmed": 1508,
-      "pending_claims": 49,
-      "unresolved_claims": 3829,
+      "pending_claims": 50,
+      "unresolved_claims": 3830,
       "status": "FIRST_SEEN_BOUND",
       "score": 0.7,
       "average_lead_hours": null,
@@ -284,20 +284,20 @@
       "source": "Transfermarkt",
       "source_tier": "MEDIA",
       "source_type": "google_news",
-      "observations": 68,
-      "scoreable_claims": 28,
+      "observations": 69,
+      "scoreable_claims": 29,
       "official_conversions": 1,
       "lead_hours": [],
       "first_seen_lead_hours": [],
       "lead_time_unavailable": 1,
       "matured_unconfirmed": 27,
-      "pending_claims": 0,
+      "pending_claims": 1,
       "unresolved_claims": 40,
       "status": "PARTIAL_MEASUREMENT",
       "score": 2.9,
       "average_lead_hours": null,
       "average_first_seen_lead_hours": null,
-      "official_conversion_rate_pct": 3.6,
+      "official_conversion_rate_pct": 3.4,
       "false_alarm_proxy_pct": 96.4
     },
     {
@@ -1089,6 +1089,26 @@
       "false_alarm_proxy_pct": 100.0
     },
     {
+      "source": "SuperHaber",
+      "source_tier": "MEDIA",
+      "source_type": "google_news",
+      "observations": 18,
+      "scoreable_claims": 2,
+      "official_conversions": 0,
+      "lead_hours": [],
+      "first_seen_lead_hours": [],
+      "lead_time_unavailable": 0,
+      "matured_unconfirmed": 1,
+      "pending_claims": 1,
+      "unresolved_claims": 16,
+      "status": "PARTIAL_MEASUREMENT",
+      "score": 0.0,
+      "average_lead_hours": null,
+      "average_first_seen_lead_hours": null,
+      "official_conversion_rate_pct": 0.0,
+      "false_alarm_proxy_pct": 100.0
+    },
+    {
       "source": "61SAAT",
       "source_tier": "MEDIA",
       "source_type": "google_news",
@@ -1121,26 +1141,6 @@
       "matured_unconfirmed": 4,
       "pending_claims": 1,
       "unresolved_claims": 12,
-      "status": "PARTIAL_MEASUREMENT",
-      "score": 0.0,
-      "average_lead_hours": null,
-      "average_first_seen_lead_hours": null,
-      "official_conversion_rate_pct": 0.0,
-      "false_alarm_proxy_pct": 100.0
-    },
-    {
-      "source": "SuperHaber",
-      "source_tier": "MEDIA",
-      "source_type": "google_news",
-      "observations": 17,
-      "scoreable_claims": 2,
-      "official_conversions": 0,
-      "lead_hours": [],
-      "first_seen_lead_hours": [],
-      "lead_time_unavailable": 0,
-      "matured_unconfirmed": 1,
-      "pending_claims": 1,
-      "unresolved_claims": 15,
       "status": "PARTIAL_MEASUREMENT",
       "score": 0.0,
       "average_lead_hours": null,
@@ -7933,7 +7933,7 @@
     {
       "name": "Yağız Sabuncuoğlu",
       "google_query": "Yağız Sabuncuoğlu transfer",
-      "indexed_results": 2,
+      "indexed_results": 1,
       "query_error": null,
       "attributed_observations": 1,
       "scoreable_claims": 1,
@@ -7951,8 +7951,8 @@
     {
       "name": "Sports Digitale",
       "google_query": "Sports Digitale transfer",
-      "indexed_results": 0,
-      "query_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sports%20Digitale%20transfer&hl=tr&gl=TR&ceid=TR:tr",
+      "indexed_results": 1,
+      "query_error": null,
       "attributed_observations": 0,
       "scoreable_claims": 0,
       "performance_status": "ATTRIBUTION_PENDING"
@@ -7961,7 +7961,7 @@
       "name": "Yusuf Günaydın",
       "google_query": "Yusuf Günaydın transfer",
       "indexed_results": 0,
-      "query_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Yusuf%20G%C3%BCnayd%C4%B1n%20transfer&hl=tr&gl=TR&ceid=TR:tr",
+      "query_error": null,
       "attributed_observations": 0,
       "scoreable_claims": 0,
       "performance_status": "ATTRIBUTION_PENDING"
