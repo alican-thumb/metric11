@@ -1,18 +1,19 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-21T08:51:06.909381+00:00
-Toplam ilgili haber: 17
+Üretim zamanı: 2026-12-21T11:35:46.620031+00:00
+Toplam ilgili haber: 18
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
-- [Türkiye Kupası'nda 5. eleme turu başlıyor](https://www.aksam.com.tr/spor/turkiye-kupasinda-5-eleme-turu-basliyor/haber-1724183) — Aksam Spor · 2026-12-21T10:56:00+03:00 · turnuva=— · kulüp=—
-- [Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın başlıyor](https://www.sabah.com.tr/spor/futbol/2026/12/21/ziraat-turkiye-kupasinda-5-eleme-turu-heyecani-yarin-basliyor) — Sabah Spor · 2026-12-21T10:29:09+03:00 · turnuva=— · kulüp=—
+- [Kupa maçlarında düdük çalacak hakemler belli oldu](https://www.cnnturk.com/spor/futbol/kupa-maclarinda-duduk-calacak-hakemler-belli-oldu-3510096) — CNN Türk Spor · 2026-12-21T14:20:06+00:00 · turnuva=— · kulüp=—
+- [Dursun Özbek'ten İsrail açıklaması: UEFA’da dile getirmişler! Demek ki mesajlar yerine ulaşıyor...](https://www.cnnturk.com/spor/futbol/dursun-ozbekten-israil-aciklamasi-uefada-dile-getirmisler-demek-ki-mesajlar-yerine-ulasiyor-3510091) — CNN Türk Spor · 2026-12-21T14:13:06+00:00 · turnuva=— · kulüp=Galatasaray
 - [MOHAMED SALAH KOCAELİSPOR MAÇINDA OYNAYACAK MI? Salah'ın Sakatlığı Geçti Mi? Kocaelispor Maçı Öncesi Son Dakika](https://www.cnnturk.com/spor/futbol/mohamed-salah-kocaelispor-macinda-oynayacak-mi-salahin-sakatligi-gecti-mi-kocaelispor-maci-oncesi-son-dakika-3509934) — CNN Türk Spor · 2026-12-21T10:14:11+00:00 · turnuva=ECL · kulüp=Trabzonspor, Kocaelispor
 - [Ziraat Türkiye Kupası'nda heyecan başlıyor! Devler sahneye çıkacak...](https://www.cnnturk.com/spor/futbol/ziraat-turkiye-kupasinda-heyecan-basliyor-devler-sahneye-cikacak-3509932) — CNN Türk Spor · 2026-12-21T10:05:44+00:00 · turnuva=— · kulüp=Fenerbahçe, Başakşehir, Konyaspor
 - [Basketbol Avrupa Ligi'nde yarın Türk derbisi oynanacak](https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-turk-derbisi-oynanacak/4165554) — Anadolu Ajansı Spor · 2026-12-21T10:00:40+03:00 · turnuva=EL · kulüp=Fenerbahçe, Beşiktaş
 - [Fenerbahçe, kupada yarın Erzincan Futbol Yatırımları'nı konuk edecek](https://www.aa.com.tr/tr/spor/fenerbahce-kupada-yarin-erzincan-futbol-yatirimlarini-konuk-edecek/4165549) — Anadolu Ajansı Spor · 2026-12-21T09:56:20+03:00 · turnuva=— · kulüp=Fenerbahçe
 - [Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın başlıyor](https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-5-eleme-turu-heyecani-yarin-basliyor/4165543) — Anadolu Ajansı Spor · 2026-12-21T09:46:51+03:00 · turnuva=— · kulüp=—
+- [Türkiye Kupası maçlarının hakemleri açıklandı!](https://www.haberturk.com/spor/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-3936625) — Haberturk Spor · 2026-12-21T09:33:19+00:00 · turnuva=— · kulüp=—
 - [TRABZONSPOR'UN MUHTEMEL RAKİPLERİ: UEFA Konferans Ligi'nde Trabzonspor'un Muhtemel Rakipleri Kimler? Temsilcimiz Son 16'da!](https://www.cnnturk.com/spor/futbol/trabzonsporun-muhtemel-rakipleri-uefa-konferans-liginde-trabzonsporun-muhtemel-rakipleri-kimler-temsilcimiz-son-16da-3508845) — CNN Türk Spor · 2026-12-21T09:08:07+00:00 · turnuva=ECL · kulüp=Trabzonspor
 - [Fenerbahçe, kupada Erzincanspor'u konuk edecek](https://www.hurriyet.com.tr/sporarena/fenerbahce-kupada-erzincansporu-konuk-edecek-43421471) — Hürriyet Spor · 2026-12-21T08:15:29+00:00 · turnuva=— · kulüp=Fenerbahçe
 - [Türkiye Kupası'nda 5. eleme turu heyecanı!](https://www.haberturk.com/spor/ziraat-turkiye-kupasi-nda-5-eleme-turu-heyecani-3936554) — Haberturk Spor · 2026-12-21T06:47:19+00:00 · turnuva=— · kulüp=—
