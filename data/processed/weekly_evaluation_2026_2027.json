@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-21T15:01:17.019379",
+  "generated_at": "2026-12-21T19:50:54.613147",
   "season": "2026-2027",
   "summary": {
-    "evaluated_matches": 143,
+    "evaluated_matches": 144,
     "exact_score": {
-      "evaluated": 143,
+      "evaluated": 144,
       "correct": 8,
       "missing": 0,
-      "accuracy": 0.0559
+      "accuracy": 0.0556
     },
     "correct": 67,
-    "accuracy": 0.4685,
+    "accuracy": 0.4653,
     "actual_draws": 27,
     "draws_caught": 4,
     "draw_recall": 0.1481,
-    "high_conf_matches": 59,
+    "high_conf_matches": 60,
     "high_conf_correct": 41,
-    "high_conf_accuracy": 0.6949,
-    "brier_score": 0.5885,
-    "log_loss": 0.9858,
+    "high_conf_accuracy": 0.6833,
+    "brier_score": 0.5917,
+    "log_loss": 0.9909,
     "confidence_breakdown": {
       "HIGH": {
-        "matches": 59,
+        "matches": 60,
         "correct": 41,
-        "accuracy": 0.6949,
-        "avg_stated_probability": 0.6264,
-        "calibration_gap": 0.0685,
-        "brier_score": 0.469,
-        "log_loss": 0.8144
+        "accuracy": 0.6833,
+        "avg_stated_probability": 0.625,
+        "calibration_gap": 0.0583,
+        "brier_score": 0.4786,
+        "log_loss": 0.8294
       },
       "MEDIUM": {
         "matches": 44,
@@ -50,13 +50,13 @@
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 70,
+        "matches": 71,
         "correct": 40,
-        "accuracy": 0.5714,
+        "accuracy": 0.5634,
         "actual": {
           "home": 40,
           "draw": 13,
-          "away": 17
+          "away": 18
         }
       },
       "draw": {
@@ -82,7 +82,7 @@
     },
     "pick_comparison": {
       "archive": {
-        "matches": 143,
+        "matches": 144,
         "excluded": 0,
         "actual_draws": 27,
         "changed": 25,
@@ -90,19 +90,19 @@
         "rule_hurt": 11,
         "raw": {
           "correct": 74,
-          "accuracy": 0.5175,
+          "accuracy": 0.5139,
           "draw_picks": 1,
           "draws_caught": 0
         },
         "display": {
           "correct": 67,
-          "accuracy": 0.4685,
+          "accuracy": 0.4653,
           "draw_picks": 26,
           "draws_caught": 4
         }
       },
       "locked": {
-        "matches": 33,
+        "matches": 34,
         "excluded": 0,
         "actual_draws": 10,
         "changed": 10,
@@ -110,13 +110,13 @@
         "rule_hurt": 4,
         "raw": {
           "correct": 18,
-          "accuracy": 0.5455,
+          "accuracy": 0.5294,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
           "correct": 15,
-          "accuracy": 0.4545,
+          "accuracy": 0.4412,
           "draw_picks": 10,
           "draws_caught": 1
         }
@@ -131,49 +131,49 @@
       "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
-      "population_matches": 143,
-      "published_matches": 46,
+      "population_matches": 144,
+      "published_matches": 47,
       "correct": 32,
-      "accuracy": 0.6957,
-      "coverage": 0.3217,
+      "accuracy": 0.6809,
+      "coverage": 0.3264,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 33,
-      "published_matches": 11,
+      "population_matches": 34,
+      "published_matches": 12,
       "correct": 8,
-      "accuracy": 0.7273,
-      "coverage": 0.3333,
+      "accuracy": 0.6667,
+      "coverage": 0.3529,
       "prospective_only": true
     }
   },
   "prematch": {
-    "evaluated_matches": 33,
+    "evaluated_matches": 34,
     "exact_score": {
-      "evaluated": 33,
+      "evaluated": 34,
       "correct": 1,
       "missing": 0,
-      "accuracy": 0.0303
+      "accuracy": 0.0294
     },
     "correct": 15,
-    "accuracy": 0.4545,
+    "accuracy": 0.4412,
     "actual_draws": 10,
     "draws_caught": 1,
     "draw_recall": 0.1,
-    "high_conf_matches": 15,
+    "high_conf_matches": 16,
     "high_conf_correct": 11,
-    "high_conf_accuracy": 0.7333,
-    "brier_score": 0.5772,
-    "log_loss": 0.9597,
+    "high_conf_accuracy": 0.6875,
+    "brier_score": 0.591,
+    "log_loss": 0.9819,
     "confidence_breakdown": {
       "HIGH": {
-        "matches": 15,
+        "matches": 16,
         "correct": 11,
-        "accuracy": 0.7333,
-        "avg_stated_probability": 0.6559,
-        "calibration_gap": 0.0774,
-        "brier_score": 0.4716,
-        "log_loss": 0.7898
+        "accuracy": 0.6875,
+        "avg_stated_probability": 0.6488,
+        "calibration_gap": 0.0387,
+        "brier_score": 0.5074,
+        "log_loss": 0.8476
       },
       "MEDIUM": {
         "matches": 11,
@@ -196,13 +196,13 @@
     },
     "pick_side_breakdown": {
       "home": {
-        "matches": 14,
+        "matches": 15,
         "correct": 8,
-        "accuracy": 0.5714,
+        "accuracy": 0.5333,
         "actual": {
           "home": 8,
           "draw": 6,
-          "away": 0
+          "away": 1
         }
       },
       "draw": {
@@ -228,7 +228,7 @@
     },
     "pick_comparison": {
       "archive": {
-        "matches": 33,
+        "matches": 34,
         "excluded": 0,
         "actual_draws": 10,
         "changed": 10,
@@ -236,19 +236,19 @@
         "rule_hurt": 4,
         "raw": {
           "correct": 18,
-          "accuracy": 0.5455,
+          "accuracy": 0.5294,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
           "correct": 15,
-          "accuracy": 0.4545,
+          "accuracy": 0.4412,
           "draw_picks": 10,
           "draws_caught": 1
         }
       },
       "locked": {
-        "matches": 33,
+        "matches": 34,
         "excluded": 0,
         "actual_draws": 10,
         "changed": 10,
@@ -256,13 +256,13 @@
         "rule_hurt": 4,
         "raw": {
           "correct": 18,
-          "accuracy": 0.5455,
+          "accuracy": 0.5294,
           "draw_picks": 0,
           "draws_caught": 0
         },
         "display": {
           "correct": 15,
-          "accuracy": 0.4545,
+          "accuracy": 0.4412,
           "draw_picks": 10,
           "draws_caught": 1
         }
@@ -277,19 +277,19 @@
       "correct_warnings": 0
     },
     "selective_publication_diagnostic": {
-      "population_matches": 33,
-      "published_matches": 11,
+      "population_matches": 34,
+      "published_matches": 12,
       "correct": 8,
-      "accuracy": 0.7273,
-      "coverage": 0.3333,
+      "accuracy": 0.6667,
+      "coverage": 0.3529,
       "prospective_only": false
     },
     "selective_publication_prospective": {
-      "population_matches": 33,
-      "published_matches": 11,
+      "population_matches": 34,
+      "published_matches": 12,
       "correct": 8,
-      "accuracy": 0.7273,
-      "coverage": 0.3333,
+      "accuracy": 0.6667,
+      "coverage": 0.3529,
       "prospective_only": true
     }
   },
@@ -297,32 +297,32 @@
   "last_week": {
     "week": 16,
     "summary": {
-      "evaluated_matches": 8,
+      "evaluated_matches": 9,
       "exact_score": {
-        "evaluated": 8,
+        "evaluated": 9,
         "correct": 1,
         "missing": 0,
-        "accuracy": 0.125
+        "accuracy": 0.1111
       },
       "correct": 4,
-      "accuracy": 0.5,
+      "accuracy": 0.4444,
       "actual_draws": 4,
       "draws_caught": 0,
       "draw_recall": 0.0,
-      "high_conf_matches": 4,
+      "high_conf_matches": 5,
       "high_conf_correct": 2,
-      "high_conf_accuracy": 0.5,
-      "brier_score": 0.6359,
-      "log_loss": 1.0371,
+      "high_conf_accuracy": 0.4,
+      "brier_score": 0.6813,
+      "log_loss": 1.1124,
       "confidence_breakdown": {
         "HIGH": {
-          "matches": 4,
+          "matches": 5,
           "correct": 2,
-          "accuracy": 0.5,
-          "avg_stated_probability": 0.6505,
-          "calibration_gap": -0.1505,
-          "brier_score": 0.6516,
-          "log_loss": 1.0339
+          "accuracy": 0.4,
+          "avg_stated_probability": 0.629,
+          "calibration_gap": -0.229,
+          "brier_score": 0.7302,
+          "log_loss": 1.1701
         },
         "MEDIUM": {
           "matches": 4,
@@ -345,13 +345,13 @@
       },
       "pick_side_breakdown": {
         "home": {
-          "matches": 7,
+          "matches": 8,
           "correct": 4,
-          "accuracy": 0.5714,
+          "accuracy": 0.5,
           "actual": {
             "home": 4,
             "draw": 3,
-            "away": 0
+            "away": 1
           }
         },
         "draw": {
@@ -377,7 +377,7 @@
       },
       "pick_comparison": {
         "archive": {
-          "matches": 8,
+          "matches": 9,
           "excluded": 0,
           "actual_draws": 4,
           "changed": 0,
@@ -385,19 +385,19 @@
           "rule_hurt": 0,
           "raw": {
             "correct": 4,
-            "accuracy": 0.5,
+            "accuracy": 0.4444,
             "draw_picks": 0,
             "draws_caught": 0
           },
           "display": {
             "correct": 4,
-            "accuracy": 0.5,
+            "accuracy": 0.4444,
             "draw_picks": 0,
             "draws_caught": 0
           }
         },
         "locked": {
-          "matches": 8,
+          "matches": 9,
           "excluded": 0,
           "actual_draws": 4,
           "changed": 0,
@@ -405,13 +405,13 @@
           "rule_hurt": 0,
           "raw": {
             "correct": 4,
-            "accuracy": 0.5,
+            "accuracy": 0.4444,
             "draw_picks": 0,
             "draws_caught": 0
           },
           "display": {
             "correct": 4,
-            "accuracy": 0.5,
+            "accuracy": 0.4444,
             "draw_picks": 0,
             "draws_caught": 0
           }
@@ -426,19 +426,19 @@
         "correct_warnings": 0
       },
       "selective_publication_diagnostic": {
-        "population_matches": 8,
-        "published_matches": 4,
+        "population_matches": 9,
+        "published_matches": 5,
         "correct": 2,
-        "accuracy": 0.5,
-        "coverage": 0.5,
+        "accuracy": 0.4,
+        "coverage": 0.5556,
         "prospective_only": false
       },
       "selective_publication_prospective": {
-        "population_matches": 8,
-        "published_matches": 4,
+        "population_matches": 9,
+        "published_matches": 5,
         "correct": 2,
-        "accuracy": 0.5,
-        "coverage": 0.5,
+        "accuracy": 0.4,
+        "coverage": 0.5556,
         "prospective_only": true
       }
     },
@@ -642,6 +642,31 @@
         "home_win_probability": 0.44,
         "draw_probability": 0.268,
         "away_win_probability": 0.292
+      },
+      {
+        "match_id": "317919",
+        "date_time": "21.12.2026 20:00",
+        "home_team": "TRABZONSPOR A.Ş.",
+        "away_team": "KOCAELİSPOR",
+        "actual_score": "0 - 1",
+        "actual": "away",
+        "predicted": "home",
+        "raw_predicted": "home",
+        "correct": false,
+        "exact_score_correct": false,
+        "data_confidence": "PLAYED",
+        "prediction_confidence": "HIGH",
+        "publication_decision": "PUBLISH",
+        "published_pick": "home",
+        "publication_is_prospective": true,
+        "challenger": {
+          "version": "argmax-warning-v2",
+          "pick": "home",
+          "draw_warning": false
+        },
+        "home_win_probability": 0.543,
+        "draw_probability": 0.278,
+        "away_win_probability": 0.18
       }
     ]
   },
@@ -5789,32 +5814,32 @@
     {
       "week": 16,
       "summary": {
-        "evaluated_matches": 8,
+        "evaluated_matches": 9,
         "exact_score": {
-          "evaluated": 8,
+          "evaluated": 9,
           "correct": 1,
           "missing": 0,
-          "accuracy": 0.125
+          "accuracy": 0.1111
         },
         "correct": 4,
-        "accuracy": 0.5,
+        "accuracy": 0.4444,
         "actual_draws": 4,
         "draws_caught": 0,
         "draw_recall": 0.0,
-        "high_conf_matches": 4,
+        "high_conf_matches": 5,
         "high_conf_correct": 2,
-        "high_conf_accuracy": 0.5,
-        "brier_score": 0.6359,
-        "log_loss": 1.0371,
+        "high_conf_accuracy": 0.4,
+        "brier_score": 0.6813,
+        "log_loss": 1.1124,
         "confidence_breakdown": {
           "HIGH": {
-            "matches": 4,
+            "matches": 5,
             "correct": 2,
-            "accuracy": 0.5,
-            "avg_stated_probability": 0.6505,
-            "calibration_gap": -0.1505,
-            "brier_score": 0.6516,
-            "log_loss": 1.0339
+            "accuracy": 0.4,
+            "avg_stated_probability": 0.629,
+            "calibration_gap": -0.229,
+            "brier_score": 0.7302,
+            "log_loss": 1.1701
           },
           "MEDIUM": {
             "matches": 4,
@@ -5837,13 +5862,13 @@
         },
         "pick_side_breakdown": {
           "home": {
-            "matches": 7,
+            "matches": 8,
             "correct": 4,
-            "accuracy": 0.5714,
+            "accuracy": 0.5,
             "actual": {
               "home": 4,
               "draw": 3,
-              "away": 0
+              "away": 1
             }
           },
           "draw": {
@@ -5869,7 +5894,7 @@
         },
         "pick_comparison": {
           "archive": {
-            "matches": 8,
+            "matches": 9,
             "excluded": 0,
             "actual_draws": 4,
             "changed": 0,
@@ -5877,19 +5902,19 @@
             "rule_hurt": 0,
             "raw": {
               "correct": 4,
-              "accuracy": 0.5,
+              "accuracy": 0.4444,
               "draw_picks": 0,
               "draws_caught": 0
             },
             "display": {
               "correct": 4,
-              "accuracy": 0.5,
+              "accuracy": 0.4444,
               "draw_picks": 0,
               "draws_caught": 0
             }
           },
           "locked": {
-            "matches": 8,
+            "matches": 9,
             "excluded": 0,
             "actual_draws": 4,
             "changed": 0,
@@ -5897,13 +5922,13 @@
             "rule_hurt": 0,
             "raw": {
               "correct": 4,
-              "accuracy": 0.5,
+              "accuracy": 0.4444,
               "draw_picks": 0,
               "draws_caught": 0
             },
             "display": {
               "correct": 4,
-              "accuracy": 0.5,
+              "accuracy": 0.4444,
               "draw_picks": 0,
               "draws_caught": 0
             }
@@ -5918,19 +5943,19 @@
           "correct_warnings": 0
         },
         "selective_publication_diagnostic": {
-          "population_matches": 8,
-          "published_matches": 4,
+          "population_matches": 9,
+          "published_matches": 5,
           "correct": 2,
-          "accuracy": 0.5,
-          "coverage": 0.5,
+          "accuracy": 0.4,
+          "coverage": 0.5556,
           "prospective_only": false
         },
         "selective_publication_prospective": {
-          "population_matches": 8,
-          "published_matches": 4,
+          "population_matches": 9,
+          "published_matches": 5,
           "correct": 2,
-          "accuracy": 0.5,
-          "coverage": 0.5,
+          "accuracy": 0.4,
+          "coverage": 0.5556,
           "prospective_only": true
         }
       },
@@ -6134,6 +6159,31 @@
           "home_win_probability": 0.44,
           "draw_probability": 0.268,
           "away_win_probability": 0.292
+        },
+        {
+          "match_id": "317919",
+          "date_time": "21.12.2026 20:00",
+          "home_team": "TRABZONSPOR A.Ş.",
+          "away_team": "KOCAELİSPOR",
+          "actual_score": "0 - 1",
+          "actual": "away",
+          "predicted": "home",
+          "raw_predicted": "home",
+          "correct": false,
+          "exact_score_correct": false,
+          "data_confidence": "PLAYED",
+          "prediction_confidence": "HIGH",
+          "publication_decision": "PUBLISH",
+          "published_pick": "home",
+          "publication_is_prospective": true,
+          "challenger": {
+            "version": "argmax-warning-v2",
+            "pick": "home",
+            "draw_warning": false
+          },
+          "home_win_probability": 0.543,
+          "draw_probability": 0.278,
+          "away_win_probability": 0.18
         }
       ]
     }
