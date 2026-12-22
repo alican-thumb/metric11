@@ -1,16 +1,14 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-22T00:28:59.781283+00:00
-Toplam ilgili haber: 25
+Üretim zamanı: 2026-12-22T03:21:41.764449+00:00
+Toplam ilgili haber: 22
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
 - [Beşiktaş Basın Sözcüsü Mete Düren'den Hapoel Beer-Sheva maçına ilişkin açıklama](https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464) — Anadolu Ajansı Spor · 2026-12-21T21:47:38+03:00 · turnuva=— · kulüp=Beşiktaş
 - [Beşiktaş'tan UEFA süreci açıklaması!](https://www.sabah.com.tr/spor/futbol/2026/12/21/besiktastan-uefa-sureci-aciklamasi) — Sabah Spor · 2026-12-21T21:44:30+03:00 · turnuva=— · kulüp=Beşiktaş
-- [Beşiktaş'tan ceza açıklaması! Kritik tarih duyuruldu](https://www.takvim.com.tr/spor/besiktas/2026/12/21/besiktastan-ceza-aciklamasi-kritik-tarih-aciklandi) — Takvim Spor · 2026-12-21T21:36:27+03:00 · turnuva=— · kulüp=Beşiktaş
-- [Beşiktaş'tan UEFA açıklaması: Henüz bir karar yok!](https://www.aksam.com.tr/spor/besiktastan-uefa-aciklamasi-henuz-bir-karar-yok/haber-1724318) — Aksam Spor · 2026-12-21T21:31:00+03:00 · turnuva=— · kulüp=Beşiktaş
-- [Fenerbahçe, Erzincanspor maçına hazır!](https://www.sabah.com.tr/spor/futbol/2026/12/21/fenerbahce-erzincanspor-macina-hazir) — Sabah Spor · 2026-12-21T20:44:21+03:00 · turnuva=— · kulüp=Fenerbahçe
+- [Beşiktaş'tan kritik UEFA açıklaması! Gözler 11 Ocak'a çevrildi](https://www.takvim.com.tr/spor/besiktas/2026/12/21/besiktastan-ceza-aciklamasi-kritik-tarih-aciklandi) — Takvim Spor · 2026-12-21T21:36:27+03:00 · turnuva=— · kulüp=Beşiktaş
 - [Beşiktaş'tan Hapoel Beer-Sheva maçına ilişkin açıklama!](https://www.hurriyet.com.tr/sporarena/besiktastan-hapoel-beer-sheva-macina-iliskin-aciklama-43422191) — Hürriyet Spor · 2026-12-21T19:10:32+00:00 · turnuva=— · kulüp=Beşiktaş
 - [Batum'da yaşanan olaylar için açıklama](https://www.haberturk.com/spor/besiktas-tan-batum-daki-hapoel-beer-sheva-macinda-yasanan-olaylar-icin-aciklama-uefa-dan-henuz-ceza-tebligati-soz-konusu-degil-3936769) — Haberturk Spor · 2026-12-21T19:03:52+00:00 · turnuva=EL · kulüp=Beşiktaş
 - [Fenerbahçe, Erzincan maçına hazır!](https://www.haberturk.com/spor/fenerbahce-erzincan-futbol-yatirimlari-macinin-hazirliklarini-tamamladi-3936754) — Haberturk Spor · 2026-12-21T17:46:36+00:00 · turnuva=— · kulüp=Fenerbahçe
@@ -25,7 +23,6 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın başlıyor](https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-5-eleme-turu-heyecani-yarin-basliyor/4165543) — Anadolu Ajansı Spor · 2026-12-21T09:46:51+03:00 · turnuva=— · kulüp=—
 - [Türkiye Kupası maçlarının hakemleri açıklandı!](https://www.haberturk.com/spor/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-3936625) — Haberturk Spor · 2026-12-21T09:33:19+00:00 · turnuva=— · kulüp=—
 - [Fenerbahçe, kupada Erzincanspor'u konuk edecek](https://www.hurriyet.com.tr/sporarena/fenerbahce-kupada-erzincansporu-konuk-edecek-43421471) — Hürriyet Spor · 2026-12-21T08:15:29+00:00 · turnuva=— · kulüp=Fenerbahçe
-- [Türkiye Kupası'nda 5. eleme turu heyecanı!](https://www.haberturk.com/spor/ziraat-turkiye-kupasi-nda-5-eleme-turu-heyecani-3936554) — Haberturk Spor · 2026-12-21T06:47:19+00:00 · turnuva=— · kulüp=—
 - [Şampiyonlar Ligi'nin ilk kadın hakemi Stephanie Frappart, koşu yarışında şampiyon oldu](https://www.aa.com.tr/tr/spor/sampiyonlar-liginin-ilk-kadin-hakemi-stephanie-frappart-kosu-yarisinda-sampiyon-oldu/4165295) — Anadolu Ajansı Spor · 2026-12-20T19:23:03+03:00 · turnuva=CL · kulüp=—
 - [Kovacic taraftarları kızdırdı: UEFA bize transfer yasağı getirsin! - Fotospor](https://news.google.com/rss/articles/CBMirwFBVV95cUxOME9WeHQ1Y0steGVsdUw2VTVuaWFkUDQ4ajc3NzNjX09MTzBPSWdfMkFIbk1Pc3Fjb3J1bGpuS0g3M3B6a3F5UkJ1QUE5dE5lZFRiN3loYlZBaFlkcmIxVDlkN2NGN050WFltdzFzOXJoRTk4UEJ2ZTFlY05kY1dXdzF5cGJFUzRUVXFtSzNYV3pIdTB0blBwbjdKYmlxYjM0d0JwS09ZaGVRLWhkd3dv?oc=5) — Fotospor · 2026-12-20T15:22:00+00:00 · turnuva=— · kulüp=—
 - [Trabzonspor'un Onuachu sonrasındaki forveti belli! Transfer için masaya oturulacak](https://www.takvim.com.tr/spor/trabzonspor/2026/12/19/trabzonsporun-yeni-golcusu-ingiltereden-onuachunun-yerine-gelecek) — Takvim Spor · 2026-12-19T20:42:59+03:00 · turnuva=ECL · kulüp=Trabzonspor
