@@ -23,13 +23,13 @@
 | 9 | ÇAYKUR RİZESPOR A.Ş. | YÜKSEK | 48.4 | 1.438 | 1.375 | 1.5 | Kaleci / istikrar |
 | 10 | KASIMPAŞA A.Ş. | YÜKSEK | 48.2 | 1.75 | 1.438 | 1.0 | Kaleci / istikrar |
 | 11 | GÖZTEPE A.Ş. | YÜKSEK | 42.5 | 1.375 | 1.688 | 1.562 | 6 numara / savunma emniyeti |
-| 12 | KOCAELİSPOR | YÜKSEK | 37.7 | 1.8 | 1.333 | 0.933 | Santrfor / skor yükü |
+| 12 | KOCAELİSPOR | YÜKSEK | 36.1 | 1.875 | 1.312 | 0.875 | Santrfor / skor yükü |
 | 13 | RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ | NORMAL | 32.7 | 1.562 | 1.938 | 1.562 | Sol açık / çizgi kırıcı |
 | 14 | FENERBAHÇE A.Ş. | STABİL | 19.6 | 1.75 | 2.438 | 0.938 | Sol açık / çizgi kırıcı |
 | 15 | AMED SFK | STABİL | 18.0 | 2.062 | 2.375 | 1.188 | Kaleci / istikrar |
-| 16 | BEŞİKTAŞ A.Ş. | STABİL | 14.4 | 2.188 | 2.5 | 1.125 | Sol açık / çizgi kırıcı |
-| 17 | GALATASARAY A.Ş. | STABİL | 12.9 | 2.438 | 2.375 | 1.25 | Sol açık / çizgi kırıcı |
-| 18 | TRABZONSPOR A.Ş. | STABİL | 12.3 | 2.267 | 2.133 | 0.733 | Sol açık / çizgi kırıcı |
+| 16 | TRABZONSPOR A.Ş. | STABİL | 15.6 | 2.125 | 2.0 | 0.75 | Sol açık / çizgi kırıcı |
+| 17 | BEŞİKTAŞ A.Ş. | STABİL | 14.4 | 2.188 | 2.5 | 1.125 | Sol açık / çizgi kırıcı |
+| 18 | GALATASARAY A.Ş. | STABİL | 12.9 | 2.438 | 2.375 | 1.25 | Sol açık / çizgi kırıcı |
 
 ## Market Alarmları
 
@@ -373,11 +373,11 @@ Zayıf nokta: kart baskısı, düşük şut baskısı
      → Kart baskısı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
 
 ### KOCAELİSPOR  [YÜKSEK]
-*1.8 puan/maç | maç başına 1.333 attı | maç başına 0.933 yedi*
+*1.875 puan/maç | maç başına 1.312 attı | maç başına 0.875 yedi*
 
 Zayıf nokta: skor üretim sorunu, deplasman zayıf, hücum verimsizliği
 
-**Santrfor / skor yükü** — Skor üretim problemi için bitirici profil; mevcut gol ortalaması 1.333.
+**Santrfor / skor yükü** — Skor üretim problemi için bitirici profil; mevcut gol ortalaması 1.312.
   1. FELIPE AUGUSTO DA SILVA (TRABZONSPOR A.Ş.) | 22y | 13 gol | PREMİUM TRANSFER | HIGH | skor 27.2
      → Skor üretim sorunu sorunu var; Santrfor / skor yükü bu açığı kapatacak. Silva: 13 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı. 22 yaş, uzun vadeli yatırım profili.
   2. ELDOR SHOMURODOV (RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ) | 31y | 22 gol | PREMİUM TRANSFER | MEDIUM | skor 25.2
@@ -472,6 +472,27 @@ Zayıf nokta: yeni lig takımı
   3. VICTOR JAMES OSIMHEN (GALATASARAY A.Ş.) | 27y | 15 gol | PREMİUM TRANSFER | MEDIUM | skor 24.7
      → Yeni lig takımı sorunu var; Santrfor / skor yükü bu açığı kapatacak. Osimhen: 15 gol, 19 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı.
 
+### TRABZONSPOR A.Ş.  [STABİL]
+*2.125 puan/maç | maç başına 2.0 attı | maç başına 0.75 yedi*
+
+Zayıf nokta: kadro derinliği sınırlı
+
+**Sol açık / çizgi kırıcı** — Büyük maç rotasyonunu besleyecek ve kanat derinliğini artıracak yaratıcı profil.
+  1. DORGELES NENE (FENERBAHÇE A.Ş.) | 23y | 10 gol | PREMİUM TRANSFER | HIGH | skor 24.2
+     → Kadro derinliği sınırlı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Nene: 10 gol, 16 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
+  2. BARIŞ ALPER YILMAZ (GALATASARAY A.Ş.) | 26y | 8 gol | PREMİUM TRANSFER | MEDIUM | skor 22.3
+     → Kadro derinliği sınırlı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+  3. KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 23y | 6 gol | PREMİUM TRANSFER | HIGH | skor 21.0
+     → Kadro derinliği sınırlı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Kozlowski: 6 gol, 30 maç. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
+
+**Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
+  1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
+     → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+     → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+  3. ROLAND SALLAI (GALATASARAY A.Ş.) | 29y | 1 gol | PREMİUM TRANSFER | MEDIUM | skor 14.9
+     → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Sallai: 1 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı.
+
 ### BEŞİKTAŞ A.Ş.  [STABİL]
 *2.188 puan/maç | maç başına 2.5 attı | maç başına 1.125 yedi*
 
@@ -513,24 +534,3 @@ Zayıf nokta: kadro derinliği sınırlı
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ARDA OKAN KURTULAN (GÖZTEPE A.Ş.) | 24y | 4 gol | PREMİUM TRANSFER | MEDIUM | skor 15.6
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Kurtulan: 4 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
-
-### TRABZONSPOR A.Ş.  [STABİL]
-*2.267 puan/maç | maç başına 2.133 attı | maç başına 0.733 yedi*
-
-Zayıf nokta: kadro derinliği sınırlı
-
-**Sol açık / çizgi kırıcı** — Büyük maç rotasyonunu besleyecek ve kanat derinliğini artıracak yaratıcı profil.
-  1. DORGELES NENE (FENERBAHÇE A.Ş.) | 23y | 10 gol | PREMİUM TRANSFER | HIGH | skor 24.2
-     → Kadro derinliği sınırlı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Nene: 10 gol, 16 maçta sahada. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
-  2. BARIŞ ALPER YILMAZ (GALATASARAY A.Ş.) | 26y | 8 gol | PREMİUM TRANSFER | MEDIUM | skor 22.3
-     → Kadro derinliği sınırlı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Yilmaz: 8 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
-  3. KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) | 23y | 6 gol | PREMİUM TRANSFER | HIGH | skor 21.0
-     → Kadro derinliği sınırlı sorunu var; Sol açık / çizgi kırıcı bu açığı kapatacak. Kozlowski: 6 gol, 30 maç. Uzun sözleşme — yüksek bonusu göze almalı. 23 yaş, uzun vadeli yatırım profili.
-
-**Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
-  1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
-     → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
-     → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
-  3. ROLAND SALLAI (GALATASARAY A.Ş.) | 29y | 1 gol | PREMİUM TRANSFER | MEDIUM | skor 14.9
-     → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Sallai: 1 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı.
