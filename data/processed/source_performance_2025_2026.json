@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T23:00:14.366090+00:00",
+  "generated_at": "2026-12-23T02:17:53.445608+00:00",
   "season": "2025_2026",
   "maturity_days": 14,
   "summary": {
-    "transfer_signals": 36,
+    "transfer_signals": 35,
     "official_events": 16,
     "official_events_with_timestamp": 5,
     "official_events_with_first_observed_timestamp": 16,
@@ -12,11 +12,11 @@
     "measured_lead_times": 0,
     "first_seen_lead_times": 11,
     "tracked_x_sources_waiting": 20,
-    "retained_claim_observations": 5460
+    "retained_claim_observations": 5461
   },
   "provider_coverage": {
     "google_news": {
-      "articles": 276,
+      "articles": 267,
       "queries": 30,
       "successful_queries": 29
     },
@@ -36,7 +36,7 @@
       "source": "Google News / medya",
       "source_tier": "CHANNEL",
       "source_type": "media",
-      "observations": 5457,
+      "observations": 5458,
       "scoreable_claims": 1589,
       "official_conversions": 13,
       "lead_hours": [],
@@ -56,7 +56,7 @@
       "lead_time_unavailable": 2,
       "matured_unconfirmed": 1516,
       "pending_claims": 60,
-      "unresolved_claims": 3868,
+      "unresolved_claims": 3869,
       "status": "FIRST_SEEN_BOUND",
       "score": 0.7,
       "average_lead_hours": null,
@@ -5409,6 +5409,26 @@
       "false_alarm_proxy_pct": null
     },
     {
+      "source": "Milli Gazete",
+      "source_tier": "MEDIA",
+      "source_type": "google_news",
+      "observations": 2,
+      "scoreable_claims": 0,
+      "official_conversions": 0,
+      "lead_hours": [],
+      "first_seen_lead_hours": [],
+      "lead_time_unavailable": 0,
+      "matured_unconfirmed": 0,
+      "pending_claims": 0,
+      "unresolved_claims": 2,
+      "status": "OBSERVING",
+      "score": null,
+      "average_lead_hours": null,
+      "average_first_seen_lead_hours": null,
+      "official_conversion_rate_pct": null,
+      "false_alarm_proxy_pct": null
+    },
+    {
       "source": "Mücadele Gazetesi",
       "source_tier": "MEDIA",
       "source_type": "google_news",
@@ -6350,26 +6370,6 @@
     },
     {
       "source": "Medyaradar",
-      "source_tier": "MEDIA",
-      "source_type": "google_news",
-      "observations": 1,
-      "scoreable_claims": 0,
-      "official_conversions": 0,
-      "lead_hours": [],
-      "first_seen_lead_hours": [],
-      "lead_time_unavailable": 0,
-      "matured_unconfirmed": 0,
-      "pending_claims": 0,
-      "unresolved_claims": 1,
-      "status": "OBSERVING",
-      "score": null,
-      "average_lead_hours": null,
-      "average_first_seen_lead_hours": null,
-      "official_conversion_rate_pct": null,
-      "false_alarm_proxy_pct": null
-    },
-    {
-      "source": "Milli Gazete",
       "source_tier": "MEDIA",
       "source_type": "google_news",
       "observations": 1,
@@ -7993,8 +7993,8 @@
     {
       "name": "Yağız Sabuncuoğlu",
       "google_query": "Yağız Sabuncuoğlu transfer",
-      "indexed_results": 0,
-      "query_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ya%C4%9F%C4%B1z%20Sabuncuo%C4%9Flu%20transfer&hl=tr&gl=TR&ceid=TR:tr",
+      "indexed_results": 3,
+      "query_error": null,
       "attributed_observations": 1,
       "scoreable_claims": 1,
       "performance_status": "PARTIAL_MEASUREMENT"
@@ -8029,7 +8029,7 @@
     {
       "name": "Ekrem Konur",
       "google_query": "Ekrem Konur Süper Lig transfer",
-      "indexed_results": 2,
+      "indexed_results": 3,
       "query_error": null,
       "attributed_observations": 0,
       "scoreable_claims": 0,

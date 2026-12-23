@@ -1,6 +1,6 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-22T23:00:26.805233+00:00
+Üretim zamanı: 2026-12-23T02:17:53.735708+00:00
 Toplam ilgili haber: 26
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
@@ -8,12 +8,13 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 
 - [Fenerbahçe kupada farka gitti](https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800) — Anadolu Ajansı Spor · 2026-12-22T22:47:37+03:00 · turnuva=— · kulüp=Fenerbahçe
 - [Fenerbahçe 6-1 Erzincanspor Maç Özeti | Kanarya, Kupa’da rahat turladı](https://www.cnnturk.com/spor/futbol/live-fenerbahce-6-1-erzincanspor-mac-ozeti-kanarya-kupada-rahat-turladi-3510590) — CNN Türk Spor · 2026-12-22T22:29:29+00:00 · turnuva=— · kulüp=Fenerbahçe
-- [Kadıköy'de gol şov! Nene hat-trick'le yıldızlaştı](https://www.aksam.com.tr/spor/kadikoyde-gol-sov-nene-hat-trickle-yildizlasti/haber-1724579) — Aksam Spor · 2026-12-22T21:50:00+03:00 · turnuva=— · kulüp=Fenerbahçe
+- [Fenerbahçe'de Oppong hastaneye götürüldü!](https://www.haberturk.com/spor/fenerbahce-de-sakatlik-kojo-oppong-tedbir-amacli-hastaneye-goturuldu-3937052) — Haberturk Spor · 2026-12-22T21:54:49+00:00 · turnuva=— · kulüp=Fenerbahçe
+- [Ümit Özat: 'Ciddi bir siklet farkı var!'](https://www.hurriyet.com.tr/sporarena/umit-ozat-ciddi-bir-siklet-farki-var-43423583) — Hürriyet Spor · 2026-12-22T21:21:00+00:00 · turnuva=— · kulüp=Fenerbahçe
+- [Emre Belözoğlu'ndan Asensio açıklaması!](https://www.haberturk.com/spor/emre-belozoglu-ndan-asensio-aciklamasi-3937083) — Haberturk Spor · 2026-12-22T20:39:18+00:00 · turnuva=— · kulüp=Fenerbahçe
 - ["Çok ciddi bir siklet farkı var"](https://www.haberturk.com/spor/umit-ozat-cok-ciddi-bir-siklet-farki-var-3937078) — Haberturk Spor · 2026-12-22T20:12:32+00:00 · turnuva=— · kulüp=Fenerbahçe
 - [FENERBAHÇE ERZİNCANSPOR ATV CANLI İZLE! Türkiye Kupası Fenerbahçe 24 Erzincanspor Maçı Canlı Şifresiz İzle!](https://www.cnnturk.com/spor/futbol/fenerbahce-erzincanspor-maci-atv-canli-izle-turkiye-kupasi-fenerbahce-24-erzincanspor-maci-canli-sifresiz-izle-iste-fb-erz-mac-3510639) — CNN Türk Spor · 2026-12-22T19:28:54+00:00 · turnuva=— · kulüp=Fenerbahçe
 - [FENERBAHÇE - ERZİNCANSPOR MAÇI HANGİ KANALDA, ŞİFRESİZ Mİ? Fenerbahçe - Erzincanspor Maçı Saat Kaçta? FB-Erzincanspor Maçı ATV Canlı İzleme Bilgileri](https://www.cnnturk.com/spor/futbol/fenerbahce-erzincanspor-maci-hangi-kanalda-sifresiz-mi-fenerbahce-erzincanspor-maci-ne-zaman-saat-kacta-fb-erzincanspor-mac-3510759) — CNN Türk Spor · 2026-12-22T19:27:56+00:00 · turnuva=— · kulüp=Fenerbahçe
 - [Golcülerden yeni yıl için tur hediyesi! Yüzler 2 golle güldü](https://www.takvim.com.tr/turkiye-kupa/2026/12/22/basaksehir-bursaspor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-22T18:28:39+03:00 · turnuva=— · kulüp=Başakşehir
-- [Fenerbahçe'de Oppong hastaneye götürüldü!](https://www.haberturk.com/spor/fenerbahce-de-sakatlik-kojo-oppong-tedbir-amacli-hastaneye-goturuldu-3937052) — Haberturk Spor · 2026-12-22T18:27:35+00:00 · turnuva=— · kulüp=Fenerbahçe
 - [Adana'da turu yıldızlar getirdi! 3 golle son 16'ya](https://www.takvim.com.tr/turkiye-kupa/2026/12/22/adana-01-futbol-kulubu-amed-sk-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-22T17:59:33+03:00 · turnuva=— · kulüp=—
 - [GÜNÜN MAÇLARI 22 ARALIK 2026: Bugünkü Maçlar Neler? Ziraat Türkiye Kupası Maçları Hangi Kanalda, Saat Kaçta? 22 Aralık Salı Günün Maçları](https://www.cnnturk.com/spor/gunun-maclari-22-aralik-2026-bugunku-maclar-neler-ziraat-turkiye-kupasi-maclari-hangi-kanalda-saat-kacta-22-aralik-sali-gunun-maclari-3510642) — CNN Türk Spor · 2026-12-22T17:49:50+00:00 · turnuva=— · kulüp=—
 - [8 gollü düello! ZTK'da nefes kesen maç sonu](https://www.takvim.com.tr/turkiye-kupasi/2026/12/22/kasimpasa-malatya-yesilyurtspor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-22T16:31:42+03:00 · turnuva=— · kulüp=Kasımpaşa
@@ -30,5 +31,4 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Fenerbahçe, Türkiye Kupası'nda Erzincanspor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de](https://www.hurriyet.com.tr/sporarena/fenerbahce-turkiye-kupasinda-erzincansporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43422472) — Hürriyet Spor · 2026-12-22T07:02:00+00:00 · turnuva=— · kulüp=Fenerbahçe
 - [Beşiktaş Basın Sözcüsü Mete Düren'den Hapoel Beer-Sheva maçına ilişkin açıklama](https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464) — Anadolu Ajansı Spor · 2026-12-21T21:47:38+03:00 · turnuva=— · kulüp=Beşiktaş
 - [Beşiktaş'tan kritik UEFA açıklaması! Gözler 11 Ocak'a çevrildi](https://www.takvim.com.tr/spor/besiktas/2026/12/21/besiktastan-ceza-aciklamasi-kritik-tarih-aciklandi) — Takvim Spor · 2026-12-21T21:36:27+03:00 · turnuva=— · kulüp=Beşiktaş
-- [Beşiktaş'tan Hapoel Beer-Sheva maçına ilişkin açıklama!](https://www.hurriyet.com.tr/sporarena/besiktastan-hapoel-beer-sheva-macina-iliskin-aciklama-43422191) — Hürriyet Spor · 2026-12-21T19:10:32+00:00 · turnuva=— · kulüp=Beşiktaş
 - [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
