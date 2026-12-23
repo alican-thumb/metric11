@@ -1,6 +1,6 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-23T17:16:52.177690+00:00
+Üretim zamanı: 2026-12-23T22:53:08.154402+00:00
 Toplam ilgili haber: 37
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
