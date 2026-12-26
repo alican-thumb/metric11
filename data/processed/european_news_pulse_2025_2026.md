@@ -1,6 +1,6 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-26T12:55:14.784569+00:00
+Üretim zamanı: 2026-12-26T16:21:40.685898+00:00
 Toplam ilgili haber: 16
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
@@ -14,7 +14,6 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [TRABZONSPOR-SEBATSPOR MAÇI CANLI İZLE ŞİFRESİZ | ZTK Trabzonspor Sebatspor Maçı Hangi Kanalda, Saat Kaçta? TS-Sebatspor Maç Kadrosu-İlk 11’ler!](https://www.cnnturk.com/spor/futbol/trabzonspor-sebatspor-maci-canli-izle-sifresiz-ztk-trabzonspor-sebatspor-maci-hangi-kanalda-saat-kacta-ts-sebatspor-mac-3511705) — CNN Türk Spor · 2026-12-24T16:11:03+00:00 · turnuva=— · kulüp=Trabzonspor
 - [Kocaelispor ZTK hata yapmadı! Ankara'da turu aldı](https://www.takvim.com.tr/turkiye-kupasi/2026/12/24/keciorengucu-kocaelispor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-24T14:52:11+03:00 · turnuva=— · kulüp=Kocaelispor
 - [Kartal'ın Rashica'sı yetti! Beşiktaş Eskişehirspor'u ZTK'da 5 golle eledi](https://www.takvim.com.tr/turkiye-kupasi/2026/12/24/besiktas-eskisehirspor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-24T09:47:56+03:00 · turnuva=— · kulüp=Beşiktaş
-- [ZTK SON 16 TURU KURA ÇEKİMİ NE ZAMAN, SAAT KAÇTA? Ziraat Türkiye Kupası son 16 turu kura çekimi canlı izle: Son 16 turuna kalan takımlar...](https://www.cnnturk.com/spor/futbol/ztk-son-16-turu-kura-cekimi-ne-zaman-saat-kacta-ziraat-turkiye-kupasi-son-16-turu-kura-cekimi-canli-izle-son-16-turuna-kalan-3511552) — CNN Türk Spor · 2026-12-24T09:19:07+00:00 · turnuva=— · kulüp=Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor
 - [Trabzonspor 4 golle işi bitirdi! Fırtına ZTK'da Sebat Spor'u eleyip son 16'ya kaldı](https://www.takvim.com.tr/turkiye-kupasi/2026/12/24/trabzonspor-sebat-spor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-24T08:35:22+03:00 · turnuva=— · kulüp=Trabzonspor
 - [Spor yazarlarından Galatasaraylı yıldıza sert eleştiri: "Gecenin kaybedeni"](https://www.takvim.com.tr/galeri/spor/spor-yazarlari-galatasaray-musspor-macini-degerlendirdi) — Takvim Spor · 2026-12-24T07:49:34+03:00 · turnuva=— · kulüp=Galatasaray
 - [Okan Buruk zemin için konuştu: Önemli bir bedel ödeniyor](https://www.takvim.com.tr/spor/galatasaray/2026/12/23/galatasarayda-7-0-sonrasi-okan-buruktan-taraftarlara-mujdeli-haber) — Takvim Spor · 2026-12-23T23:17:31+03:00 · turnuva=— · kulüp=Galatasaray
@@ -22,3 +21,4 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Dadaşlar 6 golle şov yaptı! Erzurumspor FK ZTK'da son 16 turuna yükseldi](https://www.takvim.com.tr/turkiye-kupasi/2026/12/23/erzurumspor-fk-antalyaspor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-23T15:54:58+03:00 · turnuva=— · kulüp=Antalyaspor
 - [Samsunspor son 16'da! Ziraat Türkiye Kupası'nda 2 gollü galibiyet](https://www.takvim.com.tr/turkiye-kupasi/2026/12/23/sivasspor-samsunspor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-23T15:01:14+03:00 · turnuva=— · kulüp=Samsunspor
 - [Cimbom aslanlar gibi turladı! Galatasaray ZTK'da Muş Spor'u 7-0 yendi](https://www.takvim.com.tr/turkiye-kupa/2026/12/23/galatasaray-mus-spor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-23T07:50:29+03:00 · turnuva=— · kulüp=Galatasaray
+- [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
