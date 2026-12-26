@@ -1,7 +1,7 @@
 # Zenginleştirilmiş Lig Scout Havuzu
 
 - Profilli oyuncu: 691
-- U24 oyuncu: 283
+- U24 oyuncu: 282
 - Sözleşme riski/fırsatı: 368
 - Attribute kaynağı: metric11 türetilmiş FM attribute verisi (TFF 2025/26)
 - Attribute eşleşen oyuncu: 691
@@ -39,7 +39,7 @@
 - KACPER SZYMON KOZLOWSKI (GAZİANTEP FUTBOL KULÜBÜ A.Ş.): yaş=23, fırsat=62.78, ilk 11=30, gol=6, sözleşme=2027-06-30
 - FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ): yaş=24, fırsat=58.49, ilk 11=27, gol=6, sözleşme=2027-06-30
 - ANTHONY JUNIOR DENNIS (GÖZTEPE A.Ş.): yaş=22, fırsat=52.41, ilk 11=29, gol=3, sözleşme=2027-06-30
-- METEHAN ALTUNBAŞ (İKAS EYÜPSPOR): yaş=23, fırsat=50.68, ilk 11=12, gol=7, sözleşme=2029-06-30
+- METEHAN ALTUNBAŞ (İKAS EYÜPSPOR): yaş=23, fırsat=50.5, ilk 11=12, gol=7, sözleşme=2029-06-30
 - ANIL YİĞİT ÇINAR (MISIRLI.COM.TR FATİH KARAGÜMRÜK): yaş=23, fırsat=49.9, ilk 11=11, gol=4, sözleşme=2027-06-30
 - ISHOLA JUNIOR  OLAITAN (GÖZTEPE A.Ş.): yaş=24, fırsat=49.39, ilk 11=23, gol=4, sözleşme=2029-06-30
 - MUHAMMED İYYAD KADIOĞLU (MISIRLI.COM.TR FATİH KARAGÜMRÜK): yaş=19, fırsat=48.59, ilk 11=6, gol=1, sözleşme=2027-06-30
@@ -52,11 +52,11 @@
 - ERSİN DESTANOĞLU (BEŞİKTAŞ A.Ş.): risk=HIGH, kalan ay=-7, fırsat=25.46, scout=10.9
 - LEONARDO CAMPOS DUARTE DA SILVA (RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ): risk=HIGH, kalan ay=-7, fırsat=16.11, scout=9.0
 - YUSUF  DEMİR (GALATASARAY A.Ş.): risk=HIGH, kalan ay=-7, fırsat=12.69, scout=-3.2
+- YAW ACKAH (ZECORNER KAYSERİSPOR): risk=HIGH, kalan ay=-7, fırsat=0.88, scout=-3.85
 - MAURO EMANUEL ICARDI (GALATASARAY A.Ş.): risk=HIGH, kalan ay=-6, fırsat=65.8, scout=77.1
 - SERGIO ANTONIO DA LUZ JUNIOR (MISIRLI.COM.TR FATİH KARAGÜMRÜK): risk=HIGH, kalan ay=-6, fırsat=49.33, scout=52.15
+- LASZLO BENES (ZECORNER KAYSERİSPOR): risk=HIGH, kalan ay=-6, fırsat=45.87, scout=45.15
 - DATRO DAVID FOFANA (MISIRLI.COM.TR FATİH KARAGÜMRÜK): risk=HIGH, kalan ay=-6, fırsat=41.41, scout=35.45
 - EL BILAL TOURE (BEŞİKTAŞ A.Ş.): risk=HIGH, kalan ay=-6, fırsat=36.43, scout=31.45
 - JOAO PEDRO FERREIRA DA SILVA (BEŞİKTAŞ A.Ş.): risk=HIGH, kalan ay=-6, fırsat=33.12, scout=28.6
 - SAM ANDREAS LARSSON (MISIRLI.COM.TR FATİH KARAGÜMRÜK): risk=HIGH, kalan ay=-6, fırsat=23.98, scout=24.75
-- LUBOMİR SATKA (SAMSUNSPOR A.Ş.): risk=HIGH, kalan ay=-6, fırsat=25.63, scout=22.25
-- AMINE HARIT (RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ): risk=HIGH, kalan ay=-6, fırsat=24.22, scout=18.8

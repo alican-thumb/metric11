@@ -1,6 +1,6 @@
 # Kafa Kafaya (Head-to-Head) Beraberlik Geçmişi
 
-Üretim zamanı: 2026-12-05T09:53:04.392463+00:00
+Üretim zamanı: 2026-12-26T08:12:00.620548+00:00
 Toplanan takım çifti: 153
 Veri bulunan çift: 127
 

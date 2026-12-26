@@ -36,9 +36,9 @@ _Pres, geçiş ve ikinci top sürekliliğini taşıyacak merkez orta saha._
 - GÖKTAN GÜRPÜZ (GENÇLERBİRLİĞİ) — fit=101.84, yaş=23, gol=0, ilk11=25
 - FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) — fit=97.5, yaş=24, gol=6, ilk11=27
 - ORKUN KÖKÇÜ (BEŞİKTAŞ A.Ş.) — fit=93.9, yaş=25, gol=8, ilk11=29
+- MELİH İBRAHİMOĞLU (TÜMOSAN KONYASPOR) — fit=86.76, yaş=26, gol=1, ilk11=27
 - ANDRI FANNAR BALDURSSON (KASIMPAŞA A.Ş.) — fit=86.34, yaş=24, gol=0, ilk11=31
 - GAİUS ABRAHAM JERED MAKOUTA (CORENDON ALANYASPOR) — fit=85.78, yaş=29, gol=1, ilk11=32
-- CHRIST RAVYNEL INAO OULAI (TRABZONSPOR A.Ş.) — fit=84.19, yaş=20, gol=2, ilk11=24
 
 ## 6 numara / savunma emniyeti
 _Savunma önü denge ve kart/tempo yönetimi için güvenli profil._
@@ -46,10 +46,10 @@ _Savunma önü denge ve kart/tempo yönetimi için güvenli profil._
 - ANTHONY JUNIOR DENNIS (GÖZTEPE A.Ş.) — fit=105.66, yaş=22, gol=3, ilk11=29
 - FRANCO DARYL TONGYA HEUBANG (GENÇLERBİRLİĞİ) — fit=91.25, yaş=24, gol=6, ilk11=27
 - ORKUN KÖKÇÜ (BEŞİKTAŞ A.Ş.) — fit=86.15, yaş=25, gol=8, ilk11=29
+- MELİH İBRAHİMOĞLU (TÜMOSAN KONYASPOR) — fit=82.11, yaş=26, gol=1, ilk11=27
 - GAİUS ABRAHAM JERED MAKOUTA (CORENDON ALANYASPOR) — fit=81.48, yaş=29, gol=1, ilk11=32
 - ANDRI FANNAR BALDURSSON (KASIMPAŞA A.Ş.) — fit=80.64, yaş=24, gol=0, ilk11=31
 - BERKAY ÖZCAN (MISIRLI.COM.TR FATİH KARAGÜMRÜK) — fit=77.82, yaş=28, gol=0, ilk11=26
-- MELİH İBRAHİMOĞLU (TÜMOSAN KONYASPOR) — fit=77.32, yaş=26, gol=1, ilk11=27
 - AYOTOMIWA SHERIF DELE BASHIRU (GENÇLERBİRLİĞİ) — fit=77.05, yaş=27, gol=0, ilk11=26
 
 ## Bek / çift yönlü koridor
@@ -58,8 +58,8 @@ _Kanat savunması ve bindirme sürekliliği için ekonomik bek profili._
 - MOHAMMED AMIN CHERNI (GÖZTEPE A.Ş.) — fit=79.8, yaş=25, gol=0, ilk11=34
 - ARDA OKAN KURTULAN (GÖZTEPE A.Ş.) — fit=76.71, yaş=24, gol=4, ilk11=27
 - WAGNER FABRICIO CARDOSO DE PINA (TRABZONSPOR A.Ş.) — fit=73.99, yaş=24, gol=0, ilk11=28
+- MİTHAT PALA (ÇAYKUR RİZESPOR A.Ş.) — fit=73.62, yaş=26, gol=2, ilk11=21
 - GODFRİED AYESU OWUSU FRİMPONG (KASIMPAŞA A.Ş.) — fit=73.16, yaş=27, gol=0, ilk11=25
-- MİTHAT PALA (ÇAYKUR RİZESPOR A.Ş.) — fit=68.83, yaş=26, gol=2, ilk11=21
 - PEDRO MIGUEL DE ALMEIDA LOPES PEREIRA (GENÇLERBİRLİĞİ) — fit=68.18, yaş=28, gol=0, ilk11=29
 - FLORENT HADERGJONAJ (CORENDON ALANYASPOR) — fit=67.28, yaş=32, gol=6, ilk11=25
 - RIDVAN YILMAZ (BEŞİKTAŞ A.Ş.) — fit=66.08, yaş=25, gol=0, ilk11=23
@@ -82,8 +82,8 @@ _Rotasyon ve güvenli kadro planı için kaleci profili._
 - MATEUSZ LIS (GÖZTEPE A.Ş.) — fit=70.54, yaş=29, gol=0, ilk11=34
 - ERSİN DESTANOĞLU (BEŞİKTAŞ A.Ş.) — fit=68.62, yaş=25, gol=0, ilk11=25
 - MARIO RICARDO DA SILVA VELHO (GENÇLERBİRLİĞİ) — fit=63.29, yaş=28, gol=0, ilk11=23
+- JANKAT YILMAZ (İKAS EYÜPSPOR) — fit=62.03, yaş=22, gol=0, ilk11=14
+- DENİZ ERTAŞ (TÜMOSAN KONYASPOR) — fit=59.47, yaş=21, gol=0, ilk11=12
 - MUHAMMED ŞENGEZER (RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ) — fit=59.3, yaş=29, gol=0, ilk11=33
 - ZAFER GÖRGEN (GAZİANTEP FUTBOL KULÜBÜ A.Ş.) — fit=58.14, yaş=26, gol=0, ilk11=20
-- JANKAT YILMAZ (İKAS EYÜPSPOR) — fit=57.24, yaş=22, gol=0, ilk11=14
-- YAHIA FOFANA (ÇAYKUR RİZESPOR A.Ş.) — fit=56.86, yaş=26, gol=0, ilk11=27
-- ANDRE ONANA ONANA (TRABZONSPOR A.Ş.) — fit=56.73, yaş=30, gol=0, ilk11=29
+- YAHIA FOFANA (ÇAYKUR RİZESPOR A.Ş.) — fit=56.85, yaş=26, gol=0, ilk11=27

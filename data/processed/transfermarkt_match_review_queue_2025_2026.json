@@ -1,24 +1,24 @@
 {
   "summary": {
-    "tff_profiles": 894,
+    "tff_profiles": 904,
     "tm_clubs": 18,
     "tm_players": 817,
-    "snapshot_in_scope_tff_profiles": 598,
-    "matched_profiles": 619,
-    "verified_matched_profiles": 619,
-    "in_scope_verified_matched_profiles": 546,
+    "snapshot_in_scope_tff_profiles": 606,
+    "matched_profiles": 622,
+    "verified_matched_profiles": 622,
+    "in_scope_verified_matched_profiles": 547,
     "manual_alias_mapped_profiles": 4,
     "manual_alias_pending_network_verification": 4,
-    "operationally_mapped_profiles": 623,
-    "operational_in_scope_mapped_profiles": 550,
-    "unmatched_profiles": 271,
-    "overall_match_rate": 0.692,
-    "in_scope_match_rate": 0.913,
-    "operational_mapping_rate": 0.697,
-    "operational_in_scope_mapping_rate": 0.92,
+    "operationally_mapped_profiles": 626,
+    "operational_in_scope_mapped_profiles": 551,
+    "unmatched_profiles": 278,
+    "overall_match_rate": 0.688,
+    "in_scope_match_rate": 0.903,
+    "operational_mapping_rate": 0.692,
+    "operational_in_scope_mapping_rate": 0.909,
     "scout_blocking_unmatched": 0,
     "category_counts": {
-      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 46,
+      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 53,
       "SAME_CLUB_NAME_REVIEW": 1,
       "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 1,
       "OUT_OF_SNAPSHOT_CLUB": 223
@@ -27,7 +27,7 @@
       "HIGH_USAGE_UNRESOLVED": 17,
       "ROTATION_USAGE_UNRESOLVED": 9,
       "OUT_OF_SNAPSHOT": 223,
-      "NO_MATCH_ACTIVITY": 22
+      "NO_MATCH_ACTIVITY": 29
     },
     "rule": "Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz."
   },
@@ -113,15 +113,15 @@
     },
     {
       "team": "GÖZTEPE A.Ş.",
-      "tff_profiles": 36,
+      "tff_profiles": 39,
       "tm_players": 36,
       "matched_profiles": 30,
       "manual_alias_mapped_profiles": 1,
-      "unmatched_profiles": 5,
-      "match_rate": 0.833,
-      "operational_mapping_rate": 0.861,
+      "unmatched_profiles": 8,
+      "match_rate": 0.769,
+      "operational_mapping_rate": 0.795,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 5
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 8
       }
     },
     {
@@ -137,15 +137,15 @@
     },
     {
       "team": "KASIMPAŞA A.Ş.",
-      "tff_profiles": 39,
+      "tff_profiles": 40,
       "tm_players": 60,
       "matched_profiles": 36,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 3,
-      "match_rate": 0.923,
-      "operational_mapping_rate": 0.923,
+      "unmatched_profiles": 4,
+      "match_rate": 0.9,
+      "operational_mapping_rate": 0.9,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 3
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 4
       }
     },
     {
@@ -174,15 +174,15 @@
     },
     {
       "team": "RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ",
-      "tff_profiles": 32,
+      "tff_profiles": 33,
       "tm_players": 32,
       "matched_profiles": 29,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 3,
-      "match_rate": 0.906,
-      "operational_mapping_rate": 0.906,
+      "unmatched_profiles": 4,
+      "match_rate": 0.879,
+      "operational_mapping_rate": 0.879,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 3
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 4
       }
     },
     {
@@ -214,15 +214,15 @@
     },
     {
       "team": "TÜMOSAN KONYASPOR",
-      "tff_profiles": 41,
+      "tff_profiles": 42,
       "tm_players": 48,
       "matched_profiles": 40,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 1,
-      "match_rate": 0.976,
-      "operational_mapping_rate": 0.976,
+      "unmatched_profiles": 2,
+      "match_rate": 0.952,
+      "operational_mapping_rate": 0.952,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 1
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 2
       }
     },
     {
@@ -238,14 +238,16 @@
     },
     {
       "team": "ÇAYKUR RİZESPOR A.Ş.",
-      "tff_profiles": 35,
+      "tff_profiles": 37,
       "tm_players": 35,
-      "matched_profiles": 35,
+      "matched_profiles": 36,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 0,
-      "match_rate": 1.0,
-      "operational_mapping_rate": 1.0,
-      "categories": {}
+      "unmatched_profiles": 1,
+      "match_rate": 0.973,
+      "operational_mapping_rate": 0.973,
+      "categories": {
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 1
+      }
     },
     {
       "team": "İKAS EYÜPSPOR",
@@ -3348,22 +3350,6 @@
       "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
     },
     {
-      "player_id": "1832318",
-      "tff_name": "ARDA KAYA",
-      "tff_club": "FATSA BELEDİYESPOR",
-      "category": "OUT_OF_SNAPSHOT_CLUB",
-      "priority_rank": 5,
-      "blocks_scout_review": false,
-      "review_tier": "OUT_OF_SNAPSHOT",
-      "season_activity": {
-        "starts": 0,
-        "squad_inclusions": 4,
-        "goals": 0
-      },
-      "candidate": null,
-      "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
-    },
-    {
       "player_id": "1933579",
       "tff_name": "ENES İLYAS SEVEN",
       "tff_club": "KARAMAN FUTBOL KULÜBÜ",
@@ -3454,6 +3440,22 @@
       "season_activity": {
         "starts": 0,
         "squad_inclusions": 2,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
+    },
+    {
+      "player_id": "1832318",
+      "tff_name": "ARDA KAYA",
+      "tff_club": "METRO HOLDİNG KAYSERİSPOR",
+      "category": "OUT_OF_SNAPSHOT_CLUB",
+      "priority_rank": 5,
+      "blocks_scout_review": false,
+      "review_tier": "OUT_OF_SNAPSHOT",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 4,
         "goals": 0
       },
       "candidate": null,
@@ -4484,9 +4486,81 @@
       "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
     },
     {
+      "player_id": "1936911",
+      "tff_name": "BERKE SARIGÜL",
+      "tff_club": "GÖZTEPE A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2030371",
+      "tff_name": "BORAN ELİGÜZEL",
+      "tff_club": "GÖZTEPE A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
       "player_id": "2938659",
       "tff_name": "FAUSTINO ADEBOLA RASHEED ANJORIN",
       "tff_club": "GÖZTEPE A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2050935",
+      "tff_name": "KAAN ATALAY",
+      "tff_club": "GÖZTEPE A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": {
+        "tm_name": "Furkan Malak",
+        "tm_team_name": null,
+        "tm_id": "1011214",
+        "tm_position": "Central Midfield",
+        "tm_market_value_eur": null,
+        "score": 0.609,
+        "common_tokens": []
+      },
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2154673",
+      "tff_name": "HÜSNÜ BURAK ALBAYRAK",
+      "tff_club": "KASIMPAŞA A.Ş.",
       "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
       "priority_rank": 4,
       "blocks_scout_review": false,
@@ -4535,6 +4609,22 @@
       "player_id": "2182761",
       "tff_name": "HULİSİ DESTİCİ",
       "tff_club": "KOCAELİSPOR",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2169991",
+      "tff_name": "GÜVEN ATALAY",
+      "tff_club": "RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ",
       "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
       "priority_rank": 4,
       "blocks_scout_review": false,
@@ -4683,6 +4773,38 @@
       "player_id": "2935125",
       "tff_name": "RENE MITONGO MUTEBA",
       "tff_club": "TRABZONSPOR A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2935325",
+      "tff_name": "ALPHA KABINET  FOFANA",
+      "tff_club": "TÜMOSAN KONYASPOR",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "1943739",
+      "tff_name": "MUSTAFA ARAT",
+      "tff_club": "ÇAYKUR RİZESPOR A.Ş.",
       "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
       "priority_rank": 4,
       "blocks_scout_review": false,

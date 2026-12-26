@@ -164,7 +164,7 @@ Zayıf nokta: deplasman zayıf, düşük şut baskısı
 **Bek / çift yönlü koridor** — Kanat savunması ve geçiş gücünü aynı anda destekleyecek çift yönlü bek profili gerekir.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
      → Savunma kırılgan (maç başına 1.625 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 30y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.1
      → Savunma kırılgan (maç başına 1.625 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ROLAND SALLAI (GALATASARAY A.Ş.) | 29y | 1 gol | PREMİUM TRANSFER | MEDIUM | skor 14.9
      → Savunma kırılgan (maç başına 1.625 gol yedi) - Bek / çift yönlü koridor ihtiyacı net. Sallai: 1 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı.
@@ -417,7 +417,7 @@ Zayıf nokta: kadro derinliği sınırlı
 **Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 30y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.1
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ROLAND SALLAI (GALATASARAY A.Ş.) | 29y | 1 gol | PREMİUM TRANSFER | MEDIUM | skor 14.9
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Sallai: 1 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı.
@@ -438,7 +438,7 @@ Zayıf nokta: kadro derinliği sınırlı
 **Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 30y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.1
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ROLAND SALLAI (GALATASARAY A.Ş.) | 29y | 1 gol | PREMİUM TRANSFER | MEDIUM | skor 14.9
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Sallai: 1 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı.
@@ -488,7 +488,7 @@ Zayıf nokta: kadro derinliği sınırlı
 **Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 30y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.1
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ROLAND SALLAI (GALATASARAY A.Ş.) | 29y | 1 gol | PREMİUM TRANSFER | MEDIUM | skor 14.9
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Sallai: 1 gol, 26 maç. Uzun sözleşme — yüksek bonusu göze almalı.
@@ -509,7 +509,7 @@ Zayıf nokta: kadro derinliği sınırlı
 **Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 30y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.1
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ARDA OKAN KURTULAN (GÖZTEPE A.Ş.) | 24y | 4 gol | PREMİUM TRANSFER | MEDIUM | skor 15.6
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Kurtulan: 4 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
@@ -530,7 +530,7 @@ Zayıf nokta: kadro derinliği sınırlı
 **Bek / çift yönlü koridor** — Koridor derinliğini artıracak, büyük maç baskısında rotasyon sağlayacak çift yönlü bek.
   1. CHRİSTOPHER TEA DOMORAUD OPERI (İSTANBUL BAŞAKŞEHİR FK) | 29y | 0 gol | SERBEST TRANSFER FIRSATI | FREE | skor 23.8
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Operi: 22 maç. Bu yaz serbest kalıyor (~6ay) — bonussuz transfer fırsatı.
-  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 29y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.7
+  2. YHOAN MANY ANDZOUANA (TÜMOSAN KONYASPOR) | 30y | 2 gol | PREMİUM TRANSFER | MEDIUM | skor 16.1
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Andzouana: 2 gol, 29 maç. Uzun sözleşme — yüksek bonusu göze almalı.
   3. ARDA OKAN KURTULAN (GÖZTEPE A.Ş.) | 24y | 4 gol | PREMİUM TRANSFER | MEDIUM | skor 15.6
      → Kadro derinliği sınırlı sorunu var; Bek / çift yönlü koridor bu açığı kapatacak. Kurtulan: 4 gol, 27 maç. Uzun sözleşme — yüksek bonusu göze almalı.
