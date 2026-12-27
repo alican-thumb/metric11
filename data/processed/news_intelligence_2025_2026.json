@@ -1,23 +1,76 @@
 {
-  "generated_at": "2026-12-27T08:47:24.330641+00:00",
+  "generated_at": "2026-12-27T11:02:39.235252+00:00",
   "season": "2025_2026",
-  "total_articles": 405,
-  "analyzed_articles": 405,
+  "total_articles": 410,
+  "analyzed_articles": 410,
   "transfer_signals": 38,
-  "raw_transfer_mentions": 50,
+  "raw_transfer_mentions": 51,
   "archived_transfer_signals": 46,
   "stale_transfer_mentions_excluded": 8,
   "transfer_status_counts": {
     "OFFICIAL": 0,
-    "CORROBORATED": 2,
-    "RUMOR": 9,
+    "CORROBORATED": 3,
+    "RUMOR": 8,
     "REVIEW_REQUIRED": 27
   },
   "injury_signals": 4,
   "suspension_signals": 0,
   "promotion_signals": 0,
-  "player_mentions": 784,
+  "player_mentions": 814,
   "transfers": [
+    {
+      "player_name": "Phil Foden",
+      "from_club": null,
+      "to_club": "Beşiktaş",
+      "signal_type": "transfer_fee",
+      "window": "summer_2026",
+      "confidence": "MEDIUM",
+      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
+      "article_id": "2b3a2bca2380",
+      "title": "Beşiktaş için çılgın iddia: Phil Foden!",
+      "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
+      "source": "Takvim Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-26T14:29:12+03:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "MEDIUM",
+      "verification_status": "CORROBORATED",
+      "interpretation": "Birden fazla kaynak aynı yönlü iddiayı taşıyor; resmi açıklama beklenir.",
+      "source_count": 2,
+      "sources": [
+        "Takvim Spor",
+        "Sporx.com"
+      ],
+      "evidence": [
+        {
+          "source": "Takvim Spor",
+          "source_tier": "MEDIA",
+          "source_type": "rss",
+          "account_type": null,
+          "query": null,
+          "title": "Beşiktaş için çılgın iddia: Phil Foden!",
+          "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
+          "published_at": "2026-12-26T14:29:12+03:00",
+          "first_observed_at": null
+        },
+        {
+          "source": "Sporx.com",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Beşiktaş transfer",
+          "title": "Beşiktaş'tan dünya çapında transfer hedefi: Phil Foden - Sporx.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHBMeDI2TTROMlRyNzFVQm5jVGVWMFR2T0Q2V1I1d3EzTm9OUklZQW1aX1pQdWRFcWRsLS13dlhGeG1tQURBTEFMQVkyQlhZRWY2WXphMGg0UHVNejBuYzVEQ0xodTlrYi1id2pxVWY3TFBQSThpR0FJeU1ZU1BsMUQ3OVRuajhUeC0taEJqQ3E4Y2psSEHSAZgBQVVfeXFMTlBub00yTkVGdDZBNm1PbVJYeFhLWHR3aUVsd2lFRl9uNjJhOFo5QkllNkhxbW8xZ1ZQaDRfa252T3JLdzh6ZDNQbHBuUndiWEx3TFBOQ1dueU4xd25sNXBIdVpXWmdtTWJTdkQ3ME5OSVh5bDdnLTJzdk9odjJBOC1fQXFkVjd3UTZmZVEzamJfUm9FdUl3UE0?oc=5",
+          "published_at": "2026-12-26T06:38:00+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
     {
       "player_name": "Jonathan Costa",
       "from_club": null,
@@ -139,6 +192,47 @@
       "model_use": false
     },
     {
+      "player_name": "Orta Saha",
+      "from_club": null,
+      "to_club": "Galatasaray",
+      "signal_type": "interest",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
+      "article_id": "680f27976f22",
+      "title": "Kislyak Galatasaray İçin Gerekli Bir Oyuncu Mu? | Galatasaray’da Orta Saha Transferi Ne Durumda? - A Spor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ2FQalF2amVKLUxfN0tnSC1vb2U0TElQUjZTcTlSS0p2bGNCcHR6NzVWcENUclVoODd4OGlsSmx3NHBDXzNIT1RqMVBCdk5VandRb25KNXctZUsyYS15SnppTW0yUFI0Y2VMa3FLVUtxTnZja0YzTXljTzB2UXdXRUxQRGJ1cGsxZ0VQQnJSRjBDVWdhaGl4bW9yTS1mSC1QVV9RSmV6Rkx6aGQwY0o2MkhFTnYwU2FVaVhyU1R2QlFzQVdqQ3FMWC1KVzk4Tjdma1hQZkhfdzluQdIB3wFBVV95cUxOZFowdGxhYnpyVzE5TlJqOUc3T2ZHT1pxUUxlVktKVDF2Y2hDalZIbE5BTXRNR1QzVnNNMFl3VWhqOTlXQ2xsNm9uUnZqbllXbnN3dzdJYjE2TkdYQTJJUVhKUC11aFY0aE9zX2Nrc3ppOFNjRHhMUDloaEpJYVRuM1J3enU4SEZsTkZYSUpnN3ozSkQwNHYzYUxxZmxMdVpVQ3JmcF9YTXFGdmhlSUhHVFVRdk5Kc2tVMmh3Y19OTGp2TWZSUkR5SFNOOXptUTJnZXJPNnlpeUtZODZUSV9N?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Galatasaray transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T09:58:11+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "MEDIUM",
+      "verification_status": "RUMOR",
+      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
+      "source_count": 1,
+      "sources": [
+        "A Spor"
+      ],
+      "evidence": [
+        {
+          "source": "A Spor",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Galatasaray transfer",
+          "title": "Kislyak Galatasaray İçin Gerekli Bir Oyuncu Mu? | Galatasaray’da Orta Saha Transferi Ne Durumda? - A Spor - A Spor",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ2FQalF2amVKLUxfN0tnSC1vb2U0TElQUjZTcTlSS0p2bGNCcHR6NzVWcENUclVoODd4OGlsSmx3NHBDXzNIT1RqMVBCdk5VandRb25KNXctZUsyYS15SnppTW0yUFI0Y2VMa3FLVUtxTnZja0YzTXljTzB2UXdXRUxQRGJ1cGsxZ0VQQnJSRjBDVWdhaGl4bW9yTS1mSC1QVV9RSmV6Rkx6aGQwY0o2MkhFTnYwU2FVaVhyU1R2QlFzQVdqQ3FMWC1KVzk4Tjdma1hQZkhfdzluQdIB3wFBVV95cUxOZFowdGxhYnpyVzE5TlJqOUc3T2ZHT1pxUUxlVktKVDF2Y2hDalZIbE5BTXRNR1QzVnNNMFl3VWhqOTlXQ2xsNm9uUnZqbllXbnN3dzdJYjE2TkdYQTJJUVhKUC11aFY0aE9zX2Nrc3ppOFNjRHhMUDloaEpJYVRuM1J3enU4SEZsTkZYSUpnN3ozSkQwNHYzYUxxZmxMdVpVQ3JmcF9YTXFGdmhlSUhHVFVRdk5Kc2tVMmh3Y19OTGp2TWZSUkR5SFNOOXptUTJnZXJPNnlpeUtZODZUSV9N?oc=5",
+          "published_at": "2026-12-27T09:58:11+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
       "player_name": "Uğur Kaan Yıldız",
       "from_club": null,
       "to_club": "Fenerbahçe",
@@ -180,47 +274,6 @@
       "model_use": false
     },
     {
-      "player_name": "Phil Foden",
-      "from_club": null,
-      "to_club": "Beşiktaş",
-      "signal_type": "transfer_fee",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
-      "article_id": "2b3a2bca2380",
-      "title": "Beşiktaş için çılgın iddia: Phil Foden!",
-      "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T14:29:12+03:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "MEDIUM",
-      "verification_status": "RUMOR",
-      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
-      "source_count": 1,
-      "sources": [
-        "Takvim Spor"
-      ],
-      "evidence": [
-        {
-          "source": "Takvim Spor",
-          "source_tier": "MEDIA",
-          "source_type": "rss",
-          "account_type": null,
-          "query": null,
-          "title": "Beşiktaş için çılgın iddia: Phil Foden!",
-          "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
-          "published_at": "2026-12-26T14:29:12+03:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
       "player_name": "Can Uzun",
       "from_club": null,
       "to_club": "Fenerbahçe",
@@ -256,90 +309,6 @@
           "title": "Fenerbahçe'den Can Uzun bombası! Frankfurt fiyatı 25 milyon Euro düşürdü",
           "link": "https://www.cnnturk.com/spor/futbol/fenerbahceden-can-uzun-bombasi-frankfurt-fiyati-25-milyon-euro-dusurdu-3513904",
           "published_at": "2026-12-26T10:34:40+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": "JHON JADER DURAN PALACIOS",
-      "from_club": "FENERBAHÇE A.Ş.",
-      "to_club": "Galatasaray",
-      "transfer_type": "permanent",
-      "window": "summer_2026",
-      "signal_type": "transfer_fee",
-      "confidence": "LOW",
-      "tm_market_value_eur": 15000000,
-      "direction_quality": "TARGET_IDENTIFIED",
-      "article_id": "286a071dd507",
-      "title": "Galatasaray Başakşehir'le anlaştı: 500 bin euro bonservis 3,5 yıllık sözleşme, Jhon Duran kariyerini mahvetti! - SuperHaber",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWE1PWDQxaFhnTThnYkhXV1pldmk5LXNSMkRCX0N4amRiWFJRMVlIcWYyd2dPbGpXZ1Fpdk5WQ2NkU0ZFTndxOWtEOEFhcDdDUlpIakUyRDBGZnFHaFVDeGd0RFg5NUNuSVRURGw1MEZ3Wjh6OEQ5clNYX3NBenl2czcwUDZoSmN2UUhfMVIwS1VQLTNkUmVFTHZBSEFpdkdZYkdteVBnWEx2NE03a24wWVdsQ1BkUG4tNVpF0gHAAUFVX3lxTE5XVUtoODNkclRRQTh3WXZ1VFhyUU9TT3ZwTldrMldUUEtzcFZlc1hjMTY1QmhQM2lBSXNKVDJyZ0E0ekN0Vm1ja2JVTDJ5RG9CM280UmRYSDF5WlpQTG0zdzU4NHRFYmtwNE5GUlRjRUtRYm1RRFhTTWNDZFd4NmU4TUhwblRJM0pJc19CWXYxRGpCZ3JVb283cHpRTG1LUzZod2dpajdlLWRyTWhFdktsYndBT3ZsaVFLSUlfS0MxTw?oc=5",
-      "source": "SuperHaber",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Başakşehir transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-25T12:31:32+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "HIGH",
-      "verification_status": "RUMOR",
-      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
-      "source_count": 1,
-      "sources": [
-        "SuperHaber"
-      ],
-      "evidence": [
-        {
-          "source": "SuperHaber",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Başakşehir transfer",
-          "title": "Galatasaray Başakşehir'le anlaştı: 500 bin euro bonservis 3,5 yıllık sözleşme, Jhon Duran kariyerini mahvetti! - SuperHaber",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWE1PWDQxaFhnTThnYkhXV1pldmk5LXNSMkRCX0N4amRiWFJRMVlIcWYyd2dPbGpXZ1Fpdk5WQ2NkU0ZFTndxOWtEOEFhcDdDUlpIakUyRDBGZnFHaFVDeGd0RFg5NUNuSVRURGw1MEZ3Wjh6OEQ5clNYX3NBenl2czcwUDZoSmN2UUhfMVIwS1VQLTNkUmVFTHZBSEFpdkdZYkdteVBnWEx2NE03a24wWVdsQ1BkUG4tNVpF0gHAAUFVX3lxTE5XVUtoODNkclRRQTh3WXZ1VFhyUU9TT3ZwTldrMldUUEtzcFZlc1hjMTY1QmhQM2lBSXNKVDJyZ0E0ekN0Vm1ja2JVTDJ5RG9CM280UmRYSDF5WlpQTG0zdzU4NHRFYmtwNE5GUlRjRUtRYm1RRFhTTWNDZFd4NmU4TUhwblRJM0pJc19CWXYxRGpCZ3JVb283cHpRTG1LUzZod2dpajdlLWRyTWhFdktsYndBT3ZsaVFLSUlfS0MxTw?oc=5",
-          "published_at": "2026-12-25T12:31:32+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": "Arda Kızıldağ",
-      "from_club": null,
-      "to_club": "Samsunspor",
-      "signal_type": "interest",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "HEADLINE_EXPLICIT_DIRECTION",
-      "article_id": "033ef0220d70",
-      "title": "Samsunspor'da Arda Kızıldağ transferi bitti! İşte oyuncunun maliyeti - Gazete Gerçek",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUZmN29VdzJqc2pfR19kbE9IdjIyS281RUNLcTFJcE9qQS1SWDRBQkVxcU03QU5SSWoyQWljTjVlRnBOWWJRdVJ1WGVPWUNLZFRjRkNlVXYxNzZDbndwWXd0UV9yQzlMSms0X2xvYzNiakJsWWVOanNZd29wYUxGUWtKbXMzUGstbFowZlZuYWZXajJxeGRhYzBPbGVudEpaVURDUFNPeG8?oc=5",
-      "source": "Gazete Gerçek",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Samsunspor transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-24T17:34:11+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "MEDIUM",
-      "verification_status": "RUMOR",
-      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
-      "source_count": 1,
-      "sources": [
-        "Gazete Gerçek"
-      ],
-      "evidence": [
-        {
-          "source": "Gazete Gerçek",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Samsunspor transfer",
-          "title": "Samsunspor'da Arda Kızıldağ transferi bitti! İşte oyuncunun maliyeti - Gazete Gerçek",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUZmN29VdzJqc2pfR19kbE9IdjIyS281RUNLcTFJcE9qQS1SWDRBQkVxcU03QU5SSWoyQWljTjVlRnBOWWJRdVJ1WGVPWUNLZFRjRkNlVXYxNzZDbndwWXd0UV9yQzlMSms0X2xvYzNiakJsWWVOanNZd29wYUxGUWtKbXMzUGstbFowZlZuYWZXajJxeGRhYzBPbGVudEpaVURDUFNPeG8?oc=5",
-          "published_at": "2026-12-24T17:34:11+00:00",
           "first_observed_at": null
         }
       ],
@@ -424,6 +393,49 @@
           "title": "Samsunspor'da Yüksel Yıldırım transferi açıkladı: 'Tamam' diyebiliriz - Gazete Vatan",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDUzNm15UDdaZlhyRGlCNkxtWXR1Y0YzbVF5N0V0b0t4SFhuUDhrMDdfc1d4QnY0ZFZmWDZHZVhLUWtBUDM4T3VlRExaVzRlX3BBV2dCUlYwMldRQ1o5eDFEVDYyUVZpLTV4QWhuNFlJWmhJYjd1TG1jM1llZjFZMHA5M2RFbFdiTFpoZmNKbDAyOUFFQ0RnMGpWTkxYNHdDbUJEYzlPV3pveU93?oc=5",
           "published_at": "2026-12-24T12:13:12+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": "MEHMET UMUT NAYİR",
+      "from_club": "TRABZONSPOR A.Ş.",
+      "to_club": "Gençlerbirliği",
+      "transfer_type": "permanent",
+      "window": "summer_2026",
+      "signal_type": "official_transfer",
+      "confidence": "LOW",
+      "tm_market_value_eur": null,
+      "direction_quality": "TARGET_IDENTIFIED",
+      "article_id": "b2faae22d308",
+      "title": "Umut Nayır Gençlerbirliği'ne transfer oldu - KARAR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2JlQWNST2pSOFRWRlRwWS1pS2lCWHd1TjZvX1RZNTAyOUxSMmdDbFRDY3NEX2dQVlRTUURtX0tTd3dYVVp6YVFXS0dHWWlRMEJLUmFtU0F0bnFtUVBIRlFQanNzalZybS0yd1dZdjZENjVXSjRzYldDb3p3TTJBTUQtcFMyTmxqdWFtVDBxZw?oc=5",
+      "source": "KARAR",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Gençlerbirliği transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-24T10:06:28+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "HIGH",
+      "verification_status": "RUMOR",
+      "interpretation": "Tek kaynaklı transfer iddiası; yalnız transfer radarında izlenir.",
+      "source_count": 1,
+      "sources": [
+        "KARAR"
+      ],
+      "evidence": [
+        {
+          "source": "KARAR",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Gençlerbirliği transfer",
+          "title": "Umut Nayır Gençlerbirliği'ne transfer oldu - KARAR",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2JlQWNST2pSOFRWRlRwWS1pS2lCWHd1TjZvX1RZNTAyOUxSMmdDbFRDY3NEX2dQVlRTUURtX0tTd3dYVVp6YVFXS0dHWWlRMEJLUmFtU0F0bnFtUVBIRlFQanNzalZybS0yd1dZdjZENjVXSjRzYldDb3p3TTJBTUQtcFMyTmxqdWFtVDBxZw?oc=5",
+          "published_at": "2026-12-24T10:06:28+00:00",
           "first_observed_at": null
         }
       ],
@@ -557,43 +569,41 @@
       "model_use": false
     },
     {
-      "player_name": "RAFAEL ALEXANDRE DA CONCEIÇÃO LEÃO",
-      "from_club": "GALATASARAY A.Ş.",
+      "player_name": null,
+      "from_club": "Samsunspor",
       "to_club": null,
-      "transfer_type": "permanent",
+      "signal_type": "official_transfer",
       "window": "summer_2026",
-      "signal_type": "departure",
       "confidence": "LOW",
-      "tm_market_value_eur": null,
-      "direction_quality": "TARGET_UNRESOLVED",
-      "article_id": "bcd2a0b10948",
-      "title": "İtalyanlardan flaş Leao iddiası! Galatasaray’dan ayrılıyor mu? - Fotomaç",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRk1ucWRzb1dTQkM5NjBDTGQ3alNkcVpyNVFLekxnYzA0a2RDYW5YV2loQUxNOFZEMHBSTkZGX1dZVHBCczlkcGtpWWpQWXBwYmwtcHJtWWdHTF8tYjhkU0xHX190RlRpQUZVRDVoUDFEaFpTZHZGZEJvbnpQOWdtYzJyRGZTbm91b3hVMTVtTHV6UTRNMXpVbkpvNkdkMlREYm1sSklMQTRIa2o4aXc?oc=5",
-      "source": "Fotomaç",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "57bcb926d0cb",
+      "title": "Samsunspor’dan rekor bonservisle transfer oldu! Yeni takımında işler istediği gibi gitmiyor - Gazete Gerçek",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOW8wSUtfRTFxai1mU2ZNVzB4YUhOTXZyTTNMaVViT2dLRFJpMjBZME9XNDZsZlVPNTJpRzV0bXlhbDdPR01sRWkzNmhnR3RRdE80bWVXWENPZ3pxSHVKUzF2c0N3RjNsZkpsVDQ3eDJ3NW9LLW16RXRhRWl6RHZ6Mm5zdGY0SERVZWFKWS1uNHplUWl4TWdDWldmSXRSdXY3SF9yRTNTbDNZVzNiZ1lWNmJYQjYwcDlYdW5ETWVJN3hYQjd5MFhF?oc=5",
+      "source": "Gazete Gerçek",
       "source_type": "google_news",
       "account_type": null,
-      "query": "Galatasaray transfer",
+      "query": "Samsunspor transfer",
       "source_tier": "MEDIA",
-      "published_at": "2026-12-27T07:33:21+00:00",
+      "published_at": "2026-12-27T07:23:28+00:00",
       "first_observed_at": null,
       "summary_tr": "",
-      "entity_confidence": "MEDIUM",
+      "entity_confidence": "LOW",
       "verification_status": "REVIEW_REQUIRED",
       "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
       "source_count": 1,
       "sources": [
-        "Fotomaç"
+        "Gazete Gerçek"
       ],
       "evidence": [
         {
-          "source": "Fotomaç",
+          "source": "Gazete Gerçek",
           "source_tier": "MEDIA",
           "source_type": "google_news",
           "account_type": null,
-          "query": "Galatasaray transfer",
-          "title": "İtalyanlardan flaş Leao iddiası! Galatasaray’dan ayrılıyor mu? - Fotomaç",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRk1ucWRzb1dTQkM5NjBDTGQ3alNkcVpyNVFLekxnYzA0a2RDYW5YV2loQUxNOFZEMHBSTkZGX1dZVHBCczlkcGtpWWpQWXBwYmwtcHJtWWdHTF8tYjhkU0xHX190RlRpQUZVRDVoUDFEaFpTZHZGZEJvbnpQOWdtYzJyRGZTbm91b3hVMTVtTHV6UTRNMXpVbkpvNkdkMlREYm1sSklMQTRIa2o4aXc?oc=5",
-          "published_at": "2026-12-27T07:33:21+00:00",
+          "query": "Samsunspor transfer",
+          "title": "Samsunspor’dan rekor bonservisle transfer oldu! Yeni takımında işler istediği gibi gitmiyor - Gazete Gerçek",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOW8wSUtfRTFxai1mU2ZNVzB4YUhOTXZyTTNMaVViT2dLRFJpMjBZME9XNDZsZlVPNTJpRzV0bXlhbDdPR01sRWkzNmhnR3RRdE80bWVXWENPZ3pxSHVKUzF2c0N3RjNsZkpsVDQ3eDJ3NW9LLW16RXRhRWl6RHZ6Mm5zdGY0SERVZWFKWS1uNHplUWl4TWdDWldmSXRSdXY3SF9yRTNTbDNZVzNiZ1lWNmJYQjYwcDlYdW5ETWVJN3hYQjd5MFhF?oc=5",
+          "published_at": "2026-12-27T07:23:28+00:00",
           "first_observed_at": null
         }
       ],
@@ -635,6 +645,47 @@
           "title": "Fenerbahçe'nin hedefi Kaio Jorge'nin bonservisi el yakıyor: Dev rakipler devrede - Mynet",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRFZDeVhYWXN0NzEtNnFvZnB6UnZjMEtadS1pcDJJaGdWdUlTTEJvV3NSWDNXd3QwS1c3cHNhdkFza2xFaTdOOWdPWF9TUlRwV1NMVlg3eXdNdEg4NFZQMXlVY0wxUlU0ZUFFVzY4alZYcUYwTHBFWkRCbmdCTmZRX3dYYzJybVY3R0NHaWJDU1k2UElmeFRNMjdZSWFsNzZhTXVxVVNYUVdoWVdralNHNkJ6N050aUFFNjRR0gHAAUFVX3lxTE5xMlhFblA2RGQtU1g5QlB0WFcyRW85NmRHR29teWZ3SG50eEZueFNyRFNzOGF6WVhtU1BubmItV2d3RG5CcmExTTAtbEQyemx1NTVOdFg5N3cwSG43cERNR2hqb1plLVBLZ2prQ2x3MVdjQXFuMjNoZTluTmxnNnpYUnJBc0JCSHFwVGIxdktvYkJWT05Nc25hOXhWN1JPY25TWnUwR3JlVnpfMUJlbXc2bDNRa3lGM3lWNWZCR3BwVA?oc=5",
           "published_at": "2026-12-27T07:22:05+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Fenerbahçe",
+      "signal_type": "departure",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "f34a416c6d9c",
+      "title": "TRANSFER HABERİ: Ve Fenerbahçe'de ayrılacaklar listesi belli oldu! Tam 8 futbolcu gidiyor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWpRSmNrZ0ZseUJLLXpFODZfOUNQQnNUMF90MlFSNUZxdTdWSll0UTN0TDJvUXFFQ3doSEN5ODhKUFVWcTFKUzdPcTg2TkRheWYyMVNiOGFGVkZnYXBsMm5VdDExNFFPNHNWcFFYUFI3akg2Wk9NU0dxNV95MzNiX2FrUzRDTkRqQzRMUW11UWtwdWF1NlRnTEM4S0ZOZk9uNDNBWDVhUzVwZExYRzg0MzFCVVlLbzlPbHBtbGJhLUpUQnpnSHV5ZGVnc2ZWZ9IB0wFBVV95cUxQUFFWeXRDcG9ZVVhDZElPajMzbF9DYlMtNFNTd3lGdm5VSFZnby1nQVV5Mk9jeVQ3eER4TXhNM0NLaDhua2VVeksydGdSQ3doamxDZ1dvNVdDY29qUkxrdU5oR3laTHVXaTJoal9QcElmLW53V0hiYjV2TzNWNEgtQm9JV3BJbVg1LTYzOXA1Vjk0T2c1M05BblFNX0dEdmFqMTJyQlBjMWJvTlZRajdtVEN5YTNlZThacXBRbVl0dmlvTjMwdTVic01Ma2ptSF9jUEd3?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Fenerbahçe transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T06:56:36+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "A Spor"
+      ],
+      "evidence": [
+        {
+          "source": "A Spor",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Fenerbahçe transfer",
+          "title": "TRANSFER HABERİ: Ve Fenerbahçe'de ayrılacaklar listesi belli oldu! Tam 8 futbolcu gidiyor - A Spor",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWpRSmNrZ0ZseUJLLXpFODZfOUNQQnNUMF90MlFSNUZxdTdWSll0UTN0TDJvUXFFQ3doSEN5ODhKUFVWcTFKUzdPcTg2TkRheWYyMVNiOGFGVkZnYXBsMm5VdDExNFFPNHNWcFFYUFI3akg2Wk9NU0dxNV95MzNiX2FrUzRDTkRqQzRMUW11UWtwdWF1NlRnTEM4S0ZOZk9uNDNBWDVhUzVwZExYRzg0MzFCVVlLbzlPbHBtbGJhLUpUQnpnSHV5ZGVnc2ZWZ9IB0wFBVV95cUxQUFFWeXRDcG9ZVVhDZElPajMzbF9DYlMtNFNTd3lGdm5VSFZnby1nQVV5Mk9jeVQ3eER4TXhNM0NLaDhua2VVeksydGdSQ3doamxDZ1dvNVdDY29qUkxrdU5oR3laTHVXaTJoal9QcElmLW53V0hiYjV2TzNWNEgtQm9JV3BJbVg1LTYzOXA1Vjk0T2c1M05BblFNX0dEdmFqMTJyQlBjMWJvTlZRajdtVEN5YTNlZThacXBRbVl0dmlvTjMwdTVic01Ma2ptSF9jUEd3?oc=5",
+          "published_at": "2026-12-27T06:56:36+00:00",
           "first_observed_at": null
         }
       ],
@@ -690,88 +741,6 @@
           "title": "Galatasaray'a, Yunus Akgün için 30 milyonluk teklif! Karar çıktı",
           "link": "https://www.hurriyet.com.tr/sporarena/galatasaraya-yunus-akgun-icin-30-milyonluk-teklif-karar-cikti-43428376",
           "published_at": "2026-12-27T05:37:14+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": null,
-      "to_club": "Beşiktaş",
-      "signal_type": "transfer_fee",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "8136158c2a78",
-      "title": "Beşiktaş'ta Milenkovic için bonservis engeli! - Beşiktaş - Spor Haberleri - Milliyet",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmVNS2h2VjNuRl9NMFBTVVljRjM0TU1ld2luZXFhUFFpLW5BLUhqT1JDTGR4bVQ5QVc5bUx0RmJmZWdqSTUwVmJkNllleUJBV0lQUHdJRkRwMDFkLXJlYnpzc1dIa0hyVE4xT0l1ZDExSFRJTlQ0QlJvMkxhV05UOEFob2swSVRGamtuV2FhVQ?oc=5",
-      "source": "Milliyet",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Beşiktaş transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-27T04:00:00+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "Milliyet"
-      ],
-      "evidence": [
-        {
-          "source": "Milliyet",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Beşiktaş transfer",
-          "title": "Beşiktaş'ta Milenkovic için bonservis engeli! - Beşiktaş - Spor Haberleri - Milliyet",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmVNS2h2VjNuRl9NMFBTVVljRjM0TU1ld2luZXFhUFFpLW5BLUhqT1JDTGR4bVQ5QVc5bUx0RmJmZWdqSTUwVmJkNllleUJBV0lQUHdJRkRwMDFkLXJlYnpzc1dIa0hyVE4xT0l1ZDExSFRJTlQ0QlJvMkxhV05UOEFob2swSVRGamtuV2FhVQ?oc=5",
-          "published_at": "2026-12-27T04:00:00+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": null,
-      "to_club": "Fenerbahçe",
-      "signal_type": "transfer_fee",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "64d6de6ae180",
-      "title": "Fenerbahçe yeni golcüsünü Norveç'te buldu! Bonservisi dudak uçuklattı - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa25wLXVNWC02OWE5LWEtOXVudE9sNWxUQTdWc05WNHJpaTFTdGJYMTJxLWdnLWF5QzFXcE1weTdjNEJXYmsyby13NUZRcXl5LUlLNG1vSmtMbUhIR0dTZlRLVVlfemNteHljTWRqOUptWGJaREVyQmpnNTBaSU0wZVFLSEpHR3A2NW85WnFMem4zWU1tSE01STRTaGxjRnAzZDVMbzVNc0I1akg0TGZHZkt6NE7SAboBQVVfeXFMTndDMGpOalA1d3U5OGUyRFpFdnJIWHliN3JEVnRndVBCaXJMQm9OaXJvb2doLWZRekJmSW8wOWE0MXN1T2JobTlaQ0cxUGYtYm54bTg0UlQ2eUVFd3BEcVNlLTBaMDRQN0RnNjM0U0ZNaFlUbnctdmJldGhrWkl0WjdRRzdDT2FoVjZjQWx3cmVmOHNuSlJjbWRJQnozc080WTBJLUN4LUVUeUF1cFZ3VjdiU3RYSGowSnJB?oc=5",
-      "source": "A Spor",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Fenerbahçe transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-27T03:40:52+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "A Spor"
-      ],
-      "evidence": [
-        {
-          "source": "A Spor",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Fenerbahçe transfer",
-          "title": "Fenerbahçe yeni golcüsünü Norveç'te buldu! Bonservisi dudak uçuklattı - A Spor",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa25wLXVNWC02OWE5LWEtOXVudE9sNWxUQTdWc05WNHJpaTFTdGJYMTJxLWdnLWF5QzFXcE1weTdjNEJXYmsyby13NUZRcXl5LUlLNG1vSmtMbUhIR0dTZlRLVVlfemNteHljTWRqOUptWGJaREVyQmpnNTBaSU0wZVFLSEpHR3A2NW85WnFMem4zWU1tSE01STRTaGxjRnAzZDVMbzVNc0I1akg0TGZHZkt6NE7SAboBQVVfeXFMTndDMGpOalA1d3U5OGUyRFpFdnJIWHliN3JEVnRndVBCaXJMQm9OaXJvb2doLWZRekJmSW8wOWE0MXN1T2JobTlaQ0cxUGYtYm54bTg0UlQ2eUVFd3BEcVNlLTBaMDRQN0RnNjM0U0ZNaFlUbnctdmJldGhrWkl0WjdRRzdDT2FoVjZjQWx3cmVmOHNuSlJjbWRJQnozc080WTBJLUN4LUVUeUF1cFZ3VjdiU3RYSGowSnJB?oc=5",
-          "published_at": "2026-12-27T03:40:52+00:00",
           "first_observed_at": null
         }
       ],
@@ -860,47 +829,6 @@
       "model_use": false
     },
     {
-      "player_name": null,
-      "from_club": null,
-      "to_club": "Beşiktaş",
-      "signal_type": "transfer_fee",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "892326a5f9e5",
-      "title": "Beşiktaş Foden’ın peşinde! Dev bonservis engeli - Takvim",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHhuWlpuYTA0YlhMTXhoM0loV01RSklCTm5FTUJCMEs1d2lsM3R4NG5pU05zVjc3cFZnWlMyUkt2bE9vdG1rLTJqS2xzLUc3YU1mUVZmMjJJVDhiRGZmWDNnaDB2QnhETnpxeHZDVkY4UkRHamhobzI2Y0tMZE9LYXAxa1NXeGlS?oc=5",
-      "source": "Takvim",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Beşiktaş transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T11:29:12+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "Takvim"
-      ],
-      "evidence": [
-        {
-          "source": "Takvim",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Beşiktaş transfer",
-          "title": "Beşiktaş Foden’ın peşinde! Dev bonservis engeli - Takvim",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHhuWlpuYTA0YlhMTXhoM0loV01RSklCTm5FTUJCMEs1d2lsM3R4NG5pU05zVjc3cFZnWlMyUkt2bE9vdG1rLTJqS2xzLUc3YU1mUVZmMjJJVDhiRGZmWDNnaDB2QnhETnpxeHZDVkY4UkRHamhobzI2Y0tMZE9LYXAxa1NXeGlS?oc=5",
-          "published_at": "2026-12-26T11:29:12+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
       "player_name": "ARDA ÜNYAY",
       "from_club": "GALATASARAY A.Ş.",
       "to_club": null,
@@ -979,6 +907,47 @@
           "title": "TRANSFER HABERİ: Galatasaray'da 3 yıllık imza! Anlaşma sağlandı - A Spor",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFpDTjFldmxQSGJ2TkhSZjdzUzdJQmt1YWYyVDdIUkpVeXhRbENITHNENXZMeHRjc2dCQkd2T09ESmtzbnA2Q1l3S0hlVmphMFBVYnRzNmM0WEg0elY4OFh1WjdWX3BMamg3UnFPS0NTdUVwdFY4MTMxVEItNjhtZDFRX1dyQVYyX0dzaGJSZW9VV0pjYVlKWi14VmhSY3QtUHJKQ2hGeDQtMlZa0gGyAUFVX3lxTE1KWG9SOFNMSjVOZmZYaDlPcy1KSlkxV0ZaSG1vWER6RkgxWXNyTkJFeHNZd1BSbnJrNElnc1lIMGFWVi1pWmpRZkxyeTJScy0xaUFqM0xiVTQ5M2g0RnNGdWhxRTRlQ1F6YmotOVNCSmRJbmd4Um1wU3FfOG5VU2ExblNTWlFUdVVjT3lMVTlVeHRyYTJBanUzcXVYekhpcnV1b2lTaS1oclBfVDRtcnd1V1E?oc=5",
           "published_at": "2026-12-26T09:40:39+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Galatasaray",
+      "signal_type": "departure",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "3ce43068e693",
+      "title": "Galatasaray'da iki oyuncuyla yollar ayrılıyor! Sözleşme feshini kabul etti - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaG5HcTJpT3lsRGlYZzRiWmtVNk9YSXhpa09DYUhLMmtZaUxLclc1TzgxU3JRcHZIOVBrczYwZ2MyZGthZlB1Y3dOamlkWE5XMTF5NWZoYkp0UFFhMGlJbzlJQ1BPb0dzYzBiUnRReF90UzJNV2xRcEtfeExmaW9JQmtEdklMUmRPMWNSY0RBZDU0cE1aeFFlSWlWZmw0YTA5bTNPYzRscF9RaHd4Mm1kYm1RMGk?oc=5",
+      "source": "Haber 7",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Galatasaray transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-26T07:38:32+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Haber 7"
+      ],
+      "evidence": [
+        {
+          "source": "Haber 7",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Galatasaray transfer",
+          "title": "Galatasaray'da iki oyuncuyla yollar ayrılıyor! Sözleşme feshini kabul etti - Haber 7",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaG5HcTJpT3lsRGlYZzRiWmtVNk9YSXhpa09DYUhLMmtZaUxLclc1TzgxU3JRcHZIOVBrczYwZ2MyZGthZlB1Y3dOamlkWE5XMTF5NWZoYkp0UFFhMGlJbzlJQ1BPb0dzYzBiUnRReF90UzJNV2xRcEtfeExmaW9JQmtEdklMUmRPMWNSY0RBZDU0cE1aeFFlSWlWZmw0YTA5bTNPYzRscF9RaHd4Mm1kYm1RMGk?oc=5",
+          "published_at": "2026-12-26T07:38:32+00:00",
           "first_observed_at": null
         }
       ],
@@ -1102,6 +1071,47 @@
           "title": "Fenerbahçe'den transferde sürpriz hamle: Emre Belözoğlu, A Milli Takım'ın yıldızı ile bizzat görüşecek!",
           "link": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-transferde-surpriz-hamle-emre-belozoglu-a-milli-takimin-yildizi-ile-bizzat-gorusecek-43427478",
           "published_at": "2026-12-26T05:11:00+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": "Galatasaray",
+      "to_club": "Başakşehir",
+      "signal_type": "transfer_fee",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "b3818f2027f2",
+      "title": "Galatasaray'dan Başakşehir'e transfer: Bonservisiyle gidiyor - Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVVwSTNGTEZoNkVIeFo1SmFsSFk5S1AwbDNYT2pXMGdWTWhIZFpHUGtvZVZnbHZyaF9uQUtsOE5IaE1faURrcFN5NGZucEdYdlZobnE0VmxoSjU0ck1UQnNWcV9sdlIwd1BpZDBOYm52dGxKVjdfNXpkWTliYU1TdXJ0TmZBLVB6T1Y5a0VnUkZZYmc1VXJrUHU2dF8?oc=5",
+      "source": "Yeni Şafak",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Başakşehir transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-25T11:55:15+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "Yeni Şafak"
+      ],
+      "evidence": [
+        {
+          "source": "Yeni Şafak",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Başakşehir transfer",
+          "title": "Galatasaray'dan Başakşehir'e transfer: Bonservisiyle gidiyor - Yeni Şafak",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVVwSTNGTEZoNkVIeFo1SmFsSFk5S1AwbDNYT2pXMGdWTWhIZFpHUGtvZVZnbHZyaF9uQUtsOE5IaE1faURrcFN5NGZucEdYdlZobnE0VmxoSjU0ck1UQnNWcV9sdlIwd1BpZDBOYm52dGxKVjdfNXpkWTliYU1TdXJ0TmZBLVB6T1Y5a0VnUkZZYmc1VXJrUHU2dF8?oc=5",
+          "published_at": "2026-12-25T11:55:15+00:00",
           "first_observed_at": null
         }
       ],
@@ -1266,6 +1276,47 @@
           "title": "Kayserispor’da Atila Gerin, istifa etti",
           "link": "https://www.cnnturk.com/spor/futbol/kayserisporda-atila-gerin-istifa-etti-3511937",
           "published_at": "2026-12-24T18:23:51+00:00",
+          "first_observed_at": null
+        }
+      ],
+      "model_use": false
+    },
+    {
+      "player_name": null,
+      "from_club": null,
+      "to_club": "Trabzonspor",
+      "signal_type": "official_transfer",
+      "window": "summer_2026",
+      "confidence": "LOW",
+      "direction_quality": "PLAYER_UNRESOLVED",
+      "article_id": "386bfc59b436",
+      "title": "Trabzonspor'da yaprak dökümü başladı! İki yıldız Süper Lig ekiplerine transfer oldu - tv100 Haber",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWxBYzFLS3ZmM2VMNG1BNWdSRHVjODhGSDBZczliOE5aNWxvLWlBRWptLTBMRlJZZ21NVzVEbFNhdXBqTjdTZDA1aFNlWExBT05TMER0dFcyUjRjRFhLZnpnYkRndndjTF8tNGdUSnMzNkVkZ2JmZndWVzNJSTFSVTJYWDlSWVRzVUpPanFMQVZhZXdQdUJlY0p4V2JXQUw4N0ZHY01ES0RqaVRPVjRxS2czS2tHTF9haFFMemZUUW9mcElLRGxzR2t5dm9XdG8wSXF5VGt0YnU?oc=5",
+      "source": "tv100 Haber",
+      "source_type": "google_news",
+      "account_type": null,
+      "query": "Gençlerbirliği transfer",
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-24T17:22:00+00:00",
+      "first_observed_at": null,
+      "summary_tr": "",
+      "entity_confidence": "LOW",
+      "verification_status": "REVIEW_REQUIRED",
+      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
+      "source_count": 1,
+      "sources": [
+        "tv100 Haber"
+      ],
+      "evidence": [
+        {
+          "source": "tv100 Haber",
+          "source_tier": "MEDIA",
+          "source_type": "google_news",
+          "account_type": null,
+          "query": "Gençlerbirliği transfer",
+          "title": "Trabzonspor'da yaprak dökümü başladı! İki yıldız Süper Lig ekiplerine transfer oldu - tv100 Haber",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWxBYzFLS3ZmM2VMNG1BNWdSRHVjODhGSDBZczliOE5aNWxvLWlBRWptLTBMRlJZZ21NVzVEbFNhdXBqTjdTZDA1aFNlWExBT05TMER0dFcyUjRjRFhLZnpnYkRndndjTF8tNGdUSnMzNkVkZ2JmZndWVzNJSTFSVTJYWDlSWVRzVUpPanFMQVZhZXdQdUJlY0p4V2JXQUw4N0ZHY01ES0RqaVRPVjRxS2czS2tHTF9haFFMemZUUW9mcElLRGxzR2t5dm9XdG8wSXF5VGt0YnU?oc=5",
+          "published_at": "2026-12-24T17:22:00+00:00",
           "first_observed_at": null
         }
       ],
@@ -1553,47 +1604,6 @@
           "title": "Ulaş Özdemir’den Sert Sözler! Richarlison’u Transfer Ettiğin Gün Kocaelispor’a Mağlup Oluyorsun! - A Spor - A Spor",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTk9qY3YwMzI3UnRPQmd6YlMyNnRRbmhJOU5YclBiQlAzZEJleW9QbU00blA3Z3B0QUFya1U3QWZrbWRsVlBVV3UxbnlkLUVTVUxHdWhOY2hzVEpidVRULXEyOEd6dkZPX2Rkc09ra3BCVENmcllEWnpmcTRGM2Fsa0V6RGY1d2tjX2RTTEZidjhPbnZOZkY5RThVUU81WTd4VUFQZGtXbUVsbHNDdWxwOGhHZmwzLWlJa0VDcm9Od1Ywam9PSlkxT2RjMWt4cjdvOXdZRlE2ZGctd9IB3wFBVV95cUxOYTNPdlVfVUl1dW8yNElfUzc2Z0JMZHA5b3dtTFNwNU5IbGg2em9seWYwN19JTnhZXzk5ZlUzalJuNUVDbXBkd0Y4YnVfSi1ubW5DRUVmVXBaR19MLURMR1lCUzdVX05oT3dudlV0MWJ5MVZJOVBlMl9hb29FQ3U2a1lCdV9PUF9pQzJSc2FCOHpMc3ljdVp5aXJ5cGlEYXF1cmptWExFSkhZV1lYaFBmbzVVSndKQlYtNm02N0xGS3Z0SC1fcVNQMDI3dldOSzNrSk52TThiY1JHMTZEQ0hB?oc=5",
           "published_at": "2026-12-21T20:58:33+00:00",
-          "first_observed_at": null
-        }
-      ],
-      "model_use": false
-    },
-    {
-      "player_name": null,
-      "from_club": null,
-      "to_club": "Göztepe",
-      "signal_type": "transfer_fee",
-      "window": "summer_2026",
-      "confidence": "LOW",
-      "direction_quality": "PLAYER_UNRESOLVED",
-      "article_id": "7046d50394e4",
-      "title": "Süper Lig devleri o yıldız için devrede! İşte Göztepe'nin bonservis talebi - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallyQnkzZlV0VjlJNDZQUTEya2steVFhTFVPbmpDZTFSS1hiRE00bVRLZE9YN3NTY0JsTDFacUZxZUtqWmtLdzNZdWM0NjNOMlRMR3V2SVEyVkVMUWlkUXE2Z0dPaW1CaUNERGkyaXhVVmVsclljcHhSYXROVllwMzdFU2pFaXNRWm9udlFqYi1XdlBsMmktVG5CYlFuZDVQRTc2VGlzWm81dHRPVkVldEtyV1V3WVHSAbwBQVVfeXFMTlctTzRmTVVxaTVUVERLaFlnU29SU0Q4SjFMSXVBREk0dlZZeTJMaWFaSmdfZnpjQmM3M0FORjlLWGJpQmdVYTdKWk1UbGtTXy1UV3FYMExDOEFnNk5UNXFNTGlGZGF2azIwMlEzMktnVnRrNXk1am81TzFKRmJpazlfeVBrd2lsQUJnMjRBbVpUMGs1NWVwa3cwbGdNc3hieVMyT3NEWGNzWFdUY08tUkc5Q3J4YUlHRjYyRjY?oc=5",
-      "source": "A Spor",
-      "source_type": "google_news",
-      "account_type": null,
-      "query": "Göztepe transfer",
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-21T13:38:45+00:00",
-      "first_observed_at": null,
-      "summary_tr": "",
-      "entity_confidence": "LOW",
-      "verification_status": "REVIEW_REQUIRED",
-      "interpretation": "Oyuncu veya hedef kulüp net doğrulanamadı; transfer önerisine giremez.",
-      "source_count": 1,
-      "sources": [
-        "A Spor"
-      ],
-      "evidence": [
-        {
-          "source": "A Spor",
-          "source_tier": "MEDIA",
-          "source_type": "google_news",
-          "account_type": null,
-          "query": "Göztepe transfer",
-          "title": "Süper Lig devleri o yıldız için devrede! İşte Göztepe'nin bonservis talebi - A Spor",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallyQnkzZlV0VjlJNDZQUTEya2steVFhTFVPbmpDZTFSS1hiRE00bVRLZE9YN3NTY0JsTDFacUZxZUtqWmtLdzNZdWM0NjNOMlRMR3V2SVEyVkVMUWlkUXE2Z0dPaW1CaUNERGkyaXhVVmVsclljcHhSYXROVllwMzdFU2pFaXNRWm9udlFqYi1XdlBsMmktVG5CYlFuZDVQRTc2VGlzWm81dHRPVkVldEtyV1V3WVHSAbwBQVVfeXFMTlctTzRmTVVxaTVUVERLaFlnU29SU0Q4SjFMSXVBREk0dlZZeTJMaWFaSmdfZnpjQmM3M0FORjlLWGJpQmdVYTdKWk1UbGtTXy1UV3FYMExDOEFnNk5UNXFNTGlGZGF2azIwMlEzMktnVnRrNXk1am81TzFKRmJpazlfeVBrd2lsQUJnMjRBbVpUMGs1NWVwa3cwbGdNc3hieVMyT3NEWGNzWFdUY08tUkc5Q3J4YUlHRjYyRjY?oc=5",
-          "published_at": "2026-12-21T13:38:45+00:00",
           "first_observed_at": null
         }
       ],
@@ -2071,78 +2081,141 @@
       "tff_external_id": "2217597",
       "confidence": "HIGH",
       "matched_in_title": true,
-      "article_id": "1030d288e7e1",
-      "title": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
-      "link": "https://www.aa.com.tr/tr/spor/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu/4172244",
-      "source": "Anadolu Ajansı Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "AGENCY",
-      "published_at": "2026-12-27T11:06:09+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "AHMED ILDIZ",
-      "normalized": "AHMED ILDIZ",
-      "current_club": "ARCA ÇORUM FK",
-      "age": 30,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1928323",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "6646f2169c72",
-      "title": "Yeniden Ademola Lookman! Süper Lig devi harekete geçti: İspanyollar duyurdu",
-      "link": "https://www.aksam.com.tr/spor/yeniden-ademola-lookman-super-lig-devi-harekete-gecti-ispanyollar-duyurdu/haber-1725710",
+      "article_id": "a624d1696b40",
+      "title": "Beşiktaş'ın en hırçını Orkun Kökçü",
+      "link": "https://www.aksam.com.tr/spor/besiktasin-en-hircini-orkun-kokcu/haber-1725742",
       "source": "Aksam Spor",
       "source_type": "rss",
       "account_type": null,
       "query": null,
       "source_tier": "MEDIA",
-      "published_at": "2026-12-27T11:06:00+03:00",
+      "published_at": "2026-12-27T13:16:00+03:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
     {
-      "name": "CELİL YÜKSEL",
-      "normalized": "CELIL YUKSEL",
-      "current_club": "SAMSUNSPOR A.Ş.",
-      "age": 28,
+      "name": "CHIBUIKE GODFREY NWAIWU",
+      "normalized": "CHIBUIKE GODFREY NWAIWU",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 23,
       "tm_market_value_eur": null,
-      "tff_external_id": "1040716",
-      "confidence": "MEDIUM",
+      "tff_external_id": "2878392",
+      "confidence": "HIGH",
       "matched_in_title": false,
-      "article_id": "6646f2169c72",
-      "title": "Yeniden Ademola Lookman! Süper Lig devi harekete geçti: İspanyollar duyurdu",
-      "link": "https://www.aksam.com.tr/spor/yeniden-ademola-lookman-super-lig-devi-harekete-gecti-ispanyollar-duyurdu/haber-1725710",
-      "source": "Aksam Spor",
+      "article_id": "aa706c9e1fbd",
+      "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+      "source": "Sabah Spor",
       "source_type": "rss",
       "account_type": null,
       "query": null,
       "source_tier": "MEDIA",
-      "published_at": "2026-12-27T11:06:00+03:00",
+      "published_at": "2026-12-27T12:36:10+03:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
     {
-      "name": "UĞUR KAAN YILDIZ",
-      "normalized": "UGUR KAAN YILDIZ",
-      "current_club": "KOCAELİSPOR",
+      "name": "WAGNER FABRICIO CARDOSO DE PINA",
+      "normalized": "WAGNER FABRICIO CARDOSO DE PINA",
+      "current_club": "TRABZONSPOR A.Ş.",
       "age": 24,
       "tm_market_value_eur": null,
-      "tff_external_id": "1555402",
+      "tff_external_id": "2820461",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "aa706c9e1fbd",
+      "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:36:10+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ERNEST MUÇİ",
+      "normalized": "ERNEST MUCI",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 25,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2630419",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "aa706c9e1fbd",
+      "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:36:10+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "MOHAMED SALAH HAMED MAHROUS GHALY",
+      "normalized": "MOHAMED SALAH HAMED MAHROUS GHALY",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 34,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2935154",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "aa706c9e1fbd",
+      "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:36:10+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "MOSTAFA MOHAMED AHMED ABDALLA",
+      "normalized": "MOSTAFA MOHAMED AHMED ABDALLA",
+      "current_club": "TÜMOSAN KONYASPOR",
+      "age": 28,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2293395",
       "confidence": "MEDIUM",
       "matched_in_title": false,
-      "article_id": "6646f2169c72",
-      "title": "Yeniden Ademola Lookman! Süper Lig devi harekete geçti: İspanyollar duyurdu",
-      "link": "https://www.aksam.com.tr/spor/yeniden-ademola-lookman-super-lig-devi-harekete-gecti-ispanyollar-duyurdu/haber-1725710",
+      "article_id": "aa706c9e1fbd",
+      "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:36:10+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "GABRIEL DAVI GOMES SARA",
+      "normalized": "GABRIEL DAVI GOMES SARA",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 27,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2685640",
+      "confidence": "HIGH",
+      "matched_in_title": true,
+      "article_id": "35e15dd69023",
+      "title": "Galatasaray'a piyango vurdu! Gabriel Sara için dev teklifi duyurdular",
+      "link": "https://www.aksam.com.tr/spor/galatasaraya-piyango-vurdu-gabriel-sara-icin-dev-teklifi-duyurdular/haber-1725731",
       "source": "Aksam Spor",
       "source_type": "rss",
       "account_type": null,
       "query": null,
       "source_tier": "MEDIA",
-      "published_at": "2026-12-27T11:06:00+03:00",
+      "published_at": "2026-12-27T12:33:00+03:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
@@ -2155,36 +2228,288 @@
       "tff_external_id": "2464102",
       "confidence": "MEDIUM",
       "matched_in_title": false,
-      "article_id": "6646f2169c72",
-      "title": "Yeniden Ademola Lookman! Süper Lig devi harekete geçti: İspanyollar duyurdu",
-      "link": "https://www.aksam.com.tr/spor/yeniden-ademola-lookman-super-lig-devi-harekete-gecti-ispanyollar-duyurdu/haber-1725710",
+      "article_id": "35e15dd69023",
+      "title": "Galatasaray'a piyango vurdu! Gabriel Sara için dev teklifi duyurdular",
+      "link": "https://www.aksam.com.tr/spor/galatasaraya-piyango-vurdu-gabriel-sara-icin-dev-teklifi-duyurdular/haber-1725731",
       "source": "Aksam Spor",
       "source_type": "rss",
       "account_type": null,
       "query": null,
       "source_tier": "MEDIA",
-      "published_at": "2026-12-27T11:06:00+03:00",
+      "published_at": "2026-12-27T12:33:00+03:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
     {
-      "name": "BEDİRHAN YILDIZ",
-      "normalized": "BEDIRHAN YILDIZ",
-      "current_club": "KOCAELİSPOR",
-      "age": 21,
+      "name": "DAVINSON SANCHEZ MINA",
+      "normalized": "DAVINSON SANCHEZ MINA",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 30,
       "tm_market_value_eur": null,
-      "tff_external_id": "1833760",
-      "confidence": "MEDIUM",
+      "tff_external_id": "2556114",
+      "confidence": "HIGH",
       "matched_in_title": false,
-      "article_id": "6646f2169c72",
-      "title": "Yeniden Ademola Lookman! Süper Lig devi harekete geçti: İspanyollar duyurdu",
-      "link": "https://www.aksam.com.tr/spor/yeniden-ademola-lookman-super-lig-devi-harekete-gecti-ispanyollar-duyurdu/haber-1725710",
-      "source": "Aksam Spor",
+      "article_id": "fcafae1f4d94",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+      "source": "Sabah Spor",
       "source_type": "rss",
       "account_type": null,
       "query": null,
       "source_tier": "MEDIA",
-      "published_at": "2026-12-27T11:06:00+03:00",
+      "published_at": "2026-12-27T12:09:17+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "GABRIEL DAVI GOMES SARA",
+      "normalized": "GABRIEL DAVI GOMES SARA",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 27,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2685640",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "fcafae1f4d94",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:09:17+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ROLAND SALLAI",
+      "normalized": "ROLAND SALLAI",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 29,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2698504",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "fcafae1f4d94",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:09:17+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "EMİRHAN ACAR",
+      "normalized": "EMIRHAN ACAR",
+      "current_club": "ERZURUMSPOR FK",
+      "age": 21,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2294209",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "fcafae1f4d94",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:09:17+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ARCHIBALD NORMAN BROWN",
+      "normalized": "ARCHIBALD NORMAN BROWN",
+      "current_club": "FENERBAHÇE A.Ş.",
+      "age": 24,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2820744",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "c0e1c490bde0",
+      "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T12:07:22+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ORKUN KÖKÇÜ",
+      "normalized": "ORKUN KOKCU",
+      "current_club": "BEŞİKTAŞ A.Ş.",
+      "age": 25,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2217597",
+      "confidence": "HIGH",
+      "matched_in_title": true,
+      "article_id": "ee1576eababe",
+      "title": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T11:59:24+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "EFE SEÇİL",
+      "normalized": "EFE SECIL",
+      "current_club": "TÜMOSAN KONYASPOR",
+      "age": 17,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2125095",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "7159e5512374",
+      "title": "Melissa Vargas yılın kadın voleybolcusu seçildi",
+      "link": "https://www.aa.com.tr/tr/spor/melissa-vargas-yilin-kadin-voleybolcusu-secildi/4172297",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:54:24+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ARCHIBALD NORMAN BROWN",
+      "normalized": "ARCHIBALD NORMAN BROWN",
+      "current_club": "FENERBAHÇE A.Ş.",
+      "age": 24,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2820744",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "8cedcf79c72f",
+      "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+      "link": "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:50:05+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "DAVINSON SANCHEZ MINA",
+      "normalized": "DAVINSON SANCHEZ MINA",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 30,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2556114",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "c45f161d18b3",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
+      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:45:42+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "GABRIEL DAVI GOMES SARA",
+      "normalized": "GABRIEL DAVI GOMES SARA",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 27,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2685640",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "c45f161d18b3",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
+      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:45:42+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ROLAND SALLAI",
+      "normalized": "ROLAND SALLAI",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 29,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2698504",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "c45f161d18b3",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
+      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:45:42+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "EMİRHAN ACAR",
+      "normalized": "EMIRHAN ACAR",
+      "current_club": "ERZURUMSPOR FK",
+      "age": 21,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2294209",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "c45f161d18b3",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
+      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:45:42+03:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ORKUN KÖKÇÜ",
+      "normalized": "ORKUN KOKCU",
+      "current_club": "BEŞİKTAŞ A.Ş.",
+      "age": 25,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2217597",
+      "confidence": "HIGH",
+      "matched_in_title": true,
+      "article_id": "1030d288e7e1",
+      "title": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
+      "link": "https://www.aa.com.tr/tr/spor/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu/4172244",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "AGENCY",
+      "published_at": "2026-12-27T11:06:09+03:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
@@ -2290,6 +2615,237 @@
       "query": null,
       "source_tier": "MEDIA",
       "published_at": "2026-12-27T10:48:56+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "CHIBUIKE GODFREY NWAIWU",
+      "normalized": "CHIBUIKE GODFREY NWAIWU",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 23,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2878392",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "b731bd8a422c",
+      "title": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+      "link": "https://www.haberturk.com/spor/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-3938166",
+      "source": "Haberturk Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:42:33+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "WAGNER FABRICIO CARDOSO DE PINA",
+      "normalized": "WAGNER FABRICIO CARDOSO DE PINA",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 24,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2820461",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "b731bd8a422c",
+      "title": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+      "link": "https://www.haberturk.com/spor/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-3938166",
+      "source": "Haberturk Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:42:33+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "GYRANO EMELIO KERK",
+      "normalized": "GYRANO EMELIO KERK",
+      "current_club": "ERZURUMSPOR FK",
+      "age": 30,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2935227",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "b731bd8a422c",
+      "title": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+      "link": "https://www.haberturk.com/spor/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-3938166",
+      "source": "Haberturk Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:42:33+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "ERNEST MUÇİ",
+      "normalized": "ERNEST MUCI",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 25,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2630419",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "b731bd8a422c",
+      "title": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+      "link": "https://www.haberturk.com/spor/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-3938166",
+      "source": "Haberturk Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:42:33+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "MOHAMED SALAH HAMED MAHROUS GHALY",
+      "normalized": "MOHAMED SALAH HAMED MAHROUS GHALY",
+      "current_club": "TRABZONSPOR A.Ş.",
+      "age": 34,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2935154",
+      "confidence": "HIGH",
+      "matched_in_title": false,
+      "article_id": "b731bd8a422c",
+      "title": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+      "link": "https://www.haberturk.com/spor/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-3938166",
+      "source": "Haberturk Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:42:33+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "DİLHAN DEMİR",
+      "normalized": "DILHAN DEMIR",
+      "current_club": "AMED SPORTİF FAALİYETLER",
+      "age": 23,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2820916",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "e6766fa16787",
+      "title": "Göztepe'de Ahmet Kandemir dönemi başladı",
+      "link": "https://www.hurriyet.com.tr/sporarena/goztepede-ahmet-kandemir-donemi-basladi-43428650",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "KAAN ARDA DEMİR",
+      "normalized": "KAAN ARDA DEMIR",
+      "current_club": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+      "age": 19,
+      "tm_market_value_eur": null,
+      "tff_external_id": "1984886",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "e6766fa16787",
+      "title": "Göztepe'de Ahmet Kandemir dönemi başladı",
+      "link": "https://www.hurriyet.com.tr/sporarena/goztepede-ahmet-kandemir-donemi-basladi-43428650",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "METE KAAN DEMİR",
+      "normalized": "METE KAAN DEMIR",
+      "current_club": "EYÜPSPOR",
+      "age": 28,
+      "tm_market_value_eur": null,
+      "tff_external_id": "1936972",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "e6766fa16787",
+      "title": "Göztepe'de Ahmet Kandemir dönemi başladı",
+      "link": "https://www.hurriyet.com.tr/sporarena/goztepede-ahmet-kandemir-donemi-basladi-43428650",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "YAKUP AYAN",
+      "normalized": "YAKUP AYAN",
+      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
+      "age": 18,
+      "tm_market_value_eur": null,
+      "tff_external_id": "2286089",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "e6766fa16787",
+      "title": "Göztepe'de Ahmet Kandemir dönemi başladı",
+      "link": "https://www.hurriyet.com.tr/sporarena/goztepede-ahmet-kandemir-donemi-basladi-43428650",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "YUSUF DEMİR",
+      "normalized": "YUSUF DEMIR",
+      "current_club": "GALATASARAY A.Ş.",
+      "age": 23,
+      "tm_market_value_eur": 1000000,
+      "tff_external_id": "2426493",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "e6766fa16787",
+      "title": "Göztepe'de Ahmet Kandemir dönemi başladı",
+      "link": "https://www.hurriyet.com.tr/sporarena/goztepede-ahmet-kandemir-donemi-basladi-43428650",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "MİTHAT PALA",
+      "normalized": "MITHAT PALA",
+      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
+      "age": 26,
+      "tm_market_value_eur": null,
+      "tff_external_id": "1530486",
+      "confidence": "HIGH",
+      "matched_in_title": true,
+      "article_id": "44d8c2b94c8a",
+      "title": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!'",
+      "link": "https://www.hurriyet.com.tr/sporarena/mithat-paladan-transfer-aciklamasi-gorusme-gerceklesecek-43428635",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T10:27:00+00:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
@@ -2500,6 +3056,48 @@
       "query": null,
       "source_tier": "MEDIA",
       "published_at": "2026-12-27T09:31:30+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "BORAN BAŞKAN",
+      "normalized": "BORAN BASKAN",
+      "current_club": "BODRUM FK",
+      "age": 20,
+      "tm_market_value_eur": null,
+      "tff_external_id": "1911098",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "4a729b52f550",
+      "title": "Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım",
+      "link": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-fenerbahce-itirafi-elimden-ne-geliyorsa-yaparim-43428543",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T09:06:00+00:00",
+      "first_observed_at": null,
+      "summary_tr": ""
+    },
+    {
+      "name": "TAŞKIN İLTER",
+      "normalized": "TASKIN ILTER",
+      "current_club": "EYÜPSPOR",
+      "age": 32,
+      "tm_market_value_eur": null,
+      "tff_external_id": "1928722",
+      "confidence": "MEDIUM",
+      "matched_in_title": false,
+      "article_id": "4a729b52f550",
+      "title": "Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım",
+      "link": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-fenerbahce-itirafi-elimden-ne-geliyorsa-yaparim-43428543",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "account_type": null,
+      "query": null,
+      "source_tier": "MEDIA",
+      "published_at": "2026-12-27T09:06:00+00:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
@@ -3025,300 +3623,6 @@
       "query": null,
       "source_tier": "MEDIA",
       "published_at": "2026-12-27T04:00:00+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "GABRIEL DAVI GOMES SARA",
-      "normalized": "GABRIEL DAVI GOMES SARA",
-      "current_club": "GALATASARAY A.Ş.",
-      "age": 27,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2685640",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "5b85ccc85496",
-      "title": "Galatasaray Madeş Mobilya, Spor Toto'ya takılmadı!",
-      "link": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/galatasaray-mades-mobilya-spor-totoya-takilmadi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T22:29:18+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "DİLHAN DEMİR",
-      "normalized": "DILHAN DEMIR",
-      "current_club": "AMED SPORTİF FAALİYETLER",
-      "age": 23,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2820916",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "f3389c3c90e5",
-      "title": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:42:07+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "KAAN ARDA DEMİR",
-      "normalized": "KAAN ARDA DEMIR",
-      "current_club": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
-      "age": 19,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1984886",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "f3389c3c90e5",
-      "title": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:42:07+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "METE KAAN DEMİR",
-      "normalized": "METE KAAN DEMIR",
-      "current_club": "EYÜPSPOR",
-      "age": 28,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1936972",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "f3389c3c90e5",
-      "title": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:42:07+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "YUSUF DEMİR",
-      "normalized": "YUSUF DEMIR",
-      "current_club": "GALATASARAY A.Ş.",
-      "age": 23,
-      "tm_market_value_eur": 1000000,
-      "tff_external_id": "2426493",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "f3389c3c90e5",
-      "title": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:42:07+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "YİĞİT EFE DEMİR",
-      "normalized": "YIGIT EFE DEMIR",
-      "current_club": "FENERBAHÇE A.Ş.",
-      "age": 22,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1638398",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "f3389c3c90e5",
-      "title": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:42:07+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "EFE DOĞAN",
-      "normalized": "EFE DOGAN",
-      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
-      "age": 22,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1764300",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "024addbdf06d",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:01:52+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "EREN DOĞAN",
-      "normalized": "EREN DOGAN",
-      "current_club": "TÜMOSAN KONYASPOR",
-      "age": 18,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2142359",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "024addbdf06d",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:01:52+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "MUZAFFER UTKU ERİŞ",
-      "normalized": "MUZAFFER UTKU ERIS",
-      "current_club": "KIRKLARELİSPOR",
-      "age": 20,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1839351",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "024addbdf06d",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:01:52+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "HASAN YAĞIZ DÖNE",
-      "normalized": "HASAN YAGIZ DONE",
-      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
-      "age": 16,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2345877",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "024addbdf06d",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:01:52+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "ÖMER DOĞAN",
-      "normalized": "OMER DOGAN",
-      "current_club": "İSTANBUL BAŞAKŞEHİR FK",
-      "age": 18,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2084513",
-      "confidence": "HIGH",
-      "matched_in_title": false,
-      "article_id": "024addbdf06d",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T21:01:52+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "YAKUP AYAN",
-      "normalized": "YAKUP AYAN",
-      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
-      "age": 18,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2286089",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "5dd9c164142f",
-      "title": "Beşiktaş'tan Politano hamlesi!",
-      "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T20:47:51+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "ÖMER FARUK BEYAZ",
-      "normalized": "OMER FARUK BEYAZ",
-      "current_club": "ANTALYASPOR A.Ş.",
-      "age": 23,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1613064",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "5dd9c164142f",
-      "title": "Beşiktaş'tan Politano hamlesi!",
-      "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T20:47:51+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "HASAN YAĞIZ DÖNE",
-      "normalized": "HASAN YAGIZ DONE",
-      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
-      "age": 16,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2345877",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "5dd9c164142f",
-      "title": "Beşiktaş'tan Politano hamlesi!",
-      "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T20:47:51+00:00",
       "first_observed_at": null,
       "summary_tr": ""
     },
@@ -3867,300 +4171,6 @@
       "published_at": "2026-12-26T14:29:12+03:00",
       "first_observed_at": null,
       "summary_tr": ""
-    },
-    {
-      "name": "UĞUR KAAN YILDIZ",
-      "normalized": "UGUR KAAN YILDIZ",
-      "current_club": "KOCAELİSPOR",
-      "age": 24,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1555402",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "2b3a2bca2380",
-      "title": "Beşiktaş için çılgın iddia: Phil Foden!",
-      "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T14:29:12+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "ÖMER FARUK BEYAZ",
-      "normalized": "OMER FARUK BEYAZ",
-      "current_club": "ANTALYASPOR A.Ş.",
-      "age": 23,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1613064",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "2b3a2bca2380",
-      "title": "Beşiktaş için çılgın iddia: Phil Foden!",
-      "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T14:29:12+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "İSMAİL YÜKSEK",
-      "normalized": "ISMAIL YUKSEK",
-      "current_club": "FENERBAHÇE A.Ş.",
-      "age": 27,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1427164",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "2b3a2bca2380",
-      "title": "Beşiktaş için çılgın iddia: Phil Foden!",
-      "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T14:29:12+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "BEDİRHAN YILDIZ",
-      "normalized": "BEDIRHAN YILDIZ",
-      "current_club": "KOCAELİSPOR",
-      "age": 21,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1833760",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "2b3a2bca2380",
-      "title": "Beşiktaş için çılgın iddia: Phil Foden!",
-      "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/26/besiktasta-phil-foden-surprizi",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T14:29:12+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "MECİT SERCAN DENİZ",
-      "normalized": "MECIT SERCAN DENIZ",
-      "current_club": "KASIMPAŞA A.Ş.",
-      "age": 19,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2075029",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "499ff09a5266",
-      "title": "Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'",
-      "link": "https://www.hurriyet.com.tr/sporarena/sarunas-jasikevicius-ortaya-koydugumuz-performanstan-dolayi-cok-mutluyuz-43428002",
-      "source": "Hürriyet Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:23:09+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "GABRIEL DAVI GOMES SARA",
-      "normalized": "GABRIEL DAVI GOMES SARA",
-      "current_club": "GALATASARAY A.Ş.",
-      "age": 27,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2685640",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "d84f10cc90db",
-      "title": "Galatasaray'dan haber bekliyor! Mert Müldür adım adım Cimbom'a",
-      "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/26/galatasarayin-transfer-listesinde-mert-muldur-var",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:20:58+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "MERT MÜLDÜR",
-      "normalized": "MERT MULDUR",
-      "current_club": "FENERBAHÇE A.Ş.",
-      "age": 27,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2552335",
-      "confidence": "HIGH",
-      "matched_in_title": true,
-      "article_id": "d84f10cc90db",
-      "title": "Galatasaray'dan haber bekliyor! Mert Müldür adım adım Cimbom'a",
-      "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/26/galatasarayin-transfer-listesinde-mert-muldur-var",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:20:58+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "VEYSEL SARI",
-      "normalized": "VEYSEL SARI",
-      "current_club": "ANTALYASPOR A.Ş.",
-      "age": 38,
-      "tm_market_value_eur": null,
-      "tff_external_id": "683521",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "d84f10cc90db",
-      "title": "Galatasaray'dan haber bekliyor! Mert Müldür adım adım Cimbom'a",
-      "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/26/galatasarayin-transfer-listesinde-mert-muldur-var",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:20:58+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "YUSUF SARI",
-      "normalized": "YUSUF SARI",
-      "current_club": "İSTANBUL BAŞAKŞEHİR FK",
-      "age": 28,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2089857",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "d84f10cc90db",
-      "title": "Galatasaray'dan haber bekliyor! Mert Müldür adım adım Cimbom'a",
-      "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/26/galatasarayin-transfer-listesinde-mert-muldur-var",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:20:58+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "BİLAL SARI",
-      "normalized": "BILAL SARI",
-      "current_club": "GENÇLERBİRLİĞİ",
-      "age": 18,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2114189",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "d84f10cc90db",
-      "title": "Galatasaray'dan haber bekliyor! Mert Müldür adım adım Cimbom'a",
-      "link": "https://www.takvim.com.tr/spor/galatasaray/2026/12/26/galatasarayin-transfer-listesinde-mert-muldur-var",
-      "source": "Takvim Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:20:58+03:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "GABRIEL DAVI GOMES SARA",
-      "normalized": "GABRIEL DAVI GOMES SARA",
-      "current_club": "GALATASARAY A.Ş.",
-      "age": 27,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2685640",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "ff04ca6d103c",
-      "title": "Memnun ve Çakı'dan kupa sözleri!",
-      "link": "https://www.haberturk.com/spor/derbi-finali-oncesi-ekrem-memnun-ve-ahmet-caki-dan-kupa-sozleri-3938031",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:19:33+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "HASAN YAĞIZ DÖNE",
-      "normalized": "HASAN YAGIZ DONE",
-      "current_club": "ÇAYKUR RİZESPOR A.Ş.",
-      "age": 16,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2345877",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "d3f56a29169b",
-      "title": "F.Bahçe'nin teklifinin belgesi ortaya çıktı!",
-      "link": "https://www.haberturk.com/spor/foto/fenerbahce-nin-yuri-alberto-icin-yaptigi-teklifin-belgesi-ortaya-cikti-3938033",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:15:27+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "GABRIEL DAVI GOMES SARA",
-      "normalized": "GABRIEL DAVI GOMES SARA",
-      "current_club": "GALATASARAY A.Ş.",
-      "age": 27,
-      "tm_market_value_eur": null,
-      "tff_external_id": "2685640",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "6a0d0fd5dd8c",
-      "title": "BUGÜN HANGİ MAÇLAR VAR? 26 Aralık Cumartesi Günün Maç Programı",
-      "link": "https://www.cnnturk.com/spor/bugun-hangi-maclar-var-26-aralik-cumartesi-gunun-mac-programi-3513940",
-      "source": "CNN Türk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:10:00+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
-    },
-    {
-      "name": "TAŞKIN İLTER",
-      "normalized": "TASKIN ILTER",
-      "current_club": "EYÜPSPOR",
-      "age": 32,
-      "tm_market_value_eur": null,
-      "tff_external_id": "1928722",
-      "confidence": "MEDIUM",
-      "matched_in_title": false,
-      "article_id": "6a0d0fd5dd8c",
-      "title": "BUGÜN HANGİ MAÇLAR VAR? 26 Aralık Cumartesi Günün Maç Programı",
-      "link": "https://www.cnnturk.com/spor/bugun-hangi-maclar-var-26-aralik-cumartesi-gunun-mac-programi-3513940",
-      "source": "CNN Türk Spor",
-      "source_type": "rss",
-      "account_type": null,
-      "query": null,
-      "source_tier": "MEDIA",
-      "published_at": "2026-12-26T13:10:00+00:00",
-      "first_observed_at": null,
-      "summary_tr": ""
     }
   ],
   "recent_articles": [
@@ -4171,6 +4181,221 @@
       "source": "CNN Türk Spor",
       "source_type": "rss",
       "published_at": "2026-12-27T10:48:56+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray"
+      ]
+    },
+    {
+      "article_id": "b47221e24cf8",
+      "title": "Galatasaraydan Trabzonspora Paul Onuachu hamlesi! Transfer iddiası gundemde - Karadeniz Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGFkUnJsMjJGUWRjLVN1ZDdOMWxKQThXeWlUNGlrRVEzdlI3V1FfX3lIVDJmN1k5TDVYc3dSbjl5RUNlNkZzRWMxaU5XOUxDa3JMaHZXLUZSWi1ZN0lOWGpLT1Q3ZEZDajVWM2w3ZG1acTRxQ04wdmxXRXBvMGtFUDBTemExYWN4SlhCWXNvSkRrbkRZbVZBNEkyNnVFdmU0eDI5d3AyZWpDYTBjNEtQUXAzY3lCalNIODZVQ294WHpFUQ?oc=5",
+      "source": "Karadeniz Gazetesi",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:48:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "Trabzonspor",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray",
+        "Trabzonspor"
+      ]
+    },
+    {
+      "article_id": "b731bd8a422c",
+      "title": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+      "link": "https://www.haberturk.com/spor/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-3938166",
+      "source": "Haberturk Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T10:42:33+00:00",
+      "categories": [
+        "lineup"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Trabzonspor",
+        "lineup"
+      ],
+      "mentioned_clubs": [
+        "Trabzonspor"
+      ]
+    },
+    {
+      "article_id": "598ecaf5b490",
+      "title": "Göztepe, Brezilyalı golcü Oliveira'yı transfer listesine aldı! - Sporx.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWm5TT3RvSlloanFzTlVZMUJVT045WXBnTThGaGMxeVI5MEpCOWFtc3c2dkNZeDJDQlhpS1lvcWhDSTc5TFVneWVMT1ZiN0FncDRSY0NpNmdYZzJrUmtsYzdxRDZEa3V4Z3RPWURxZUJ4UE5WVzc3YnlGb2tENy1Cc3VsbmtLX0xvTUQyaldaVF9teVluZHJFS2dsakVDSmPSAaIBQVVfeXFMUGU0d20wQ0dJVW03RWFYLU13emNQWnJpektMbHA5clI1UENzdzdIVllDQjRjQUxXQjlscjVIbEg0b3IxMEZqd1p2WWpuNjRSVWh0NnB4UDVvMUxkZlJEY2VqWXFIdmlhVTRvN18zZHJ0RUg0REhEQVZmZXd5ZTBWMjZvSFRyeTZlckwwVXRmWFRqVXhCcVA3UE9QMGNxaHB4TjZ3?oc=5",
+      "source": "Sporx.com",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:37:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Göztepe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Göztepe"
+      ]
+    },
+    {
+      "article_id": "2650892802c7",
+      "title": "Fenerbahçe ile anılan Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!' - Fanatik",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGZvcnJaaUYtUVRKTEp6R2JlQTE5NHBVMlg5Qmd4Z3gwV29SRXN0NkVpSzVSaERhU3dvaEZ0MWtncjM3NWdPbjkwRmluaTRGZzhhdS1vaG1kb19TQnpCYUc2c3RJb0p4SVdIZDRmeS04ZzFZNGhyT2tjYXEwcXlMVVFmQTBRVjJQRzV3czZQRzd2ZkQ5NWFkOUNmQk9QVUphaXdINlFtSmZyNnBfSS0xZzBvWFMtS0R6VzNJdzlPR3RoZw?oc=5",
+      "source": "Fanatik",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:35:45+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "fbb73ef89962",
+      "title": "Mithat Pala'dan transfer sinyali: \"Görüşme gerçekleşecek\" - Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2l4UU5NNEN2WnloeUJYTFhxeERaUkxTbTc3NlJhWkg2YkVCbUpkdjROaTBmbjYxWVpUZDZDLUFPLVA4ZUZvbXpyUEliUGVpRnRnUVhPSmdvV29sUUVNdnRhMFM3MGJPc3kwbE04UmVPWWlXNDVpcjM0d1c0N2RoUlcxRmpkSzRpMDFtcGx1cmkxRGdSWGNOVWlNVEJSVERw?oc=5",
+      "source": "Yeni Şafak",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:31:24+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "e6766fa16787",
+      "title": "Göztepe'de Ahmet Kandemir dönemi başladı",
+      "link": "https://www.hurriyet.com.tr/sporarena/goztepede-ahmet-kandemir-donemi-basladi-43428650",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Göztepe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Göztepe"
+      ]
+    },
+    {
+      "article_id": "89ba6c9940d0",
+      "title": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!' - Hürriyet",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPXzc4UUtWTzRmeTR4SGlVYUxjQXd2X0JaaG9xNmFGR2c0MzhjVGlUSEhMdGxNT2wxQVhCWmZKZFRQNnVxM1ZaSnVuT2JlWlRCdk5JZm9RamYxN1FqQ0JqNzVoQnZzeDNyZVl0ZjFjd0NmZE5hYllleE8tUGhPSmhyYXllanppMW1BUHg2dEQyUkdYVnFhTEtBT1M0Mi1TN0FGZzJXcG53?oc=5",
+      "source": "Hürriyet",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:27:29+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "44d8c2b94c8a",
+      "title": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!'",
+      "link": "https://www.hurriyet.com.tr/sporarena/mithat-paladan-transfer-aciklamasi-gorusme-gerceklesecek-43428635",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T10:27:00+00:00",
+      "categories": [
+        "transfer",
+        "lineup"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Rizespor",
+        "transfer",
+        "lineup"
+      ],
+      "mentioned_clubs": [
+        "Rizespor"
+      ]
+    },
+    {
+      "article_id": "583374d6f880",
+      "title": "Napoli'den Sara'ya kanca: Transfer planını ve takas ihtimalini duyurdular - T24",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnpDMkxONmtSVTBDaDAxckFTY19OTnlUVXd3Z2hsT2VOQjVRaTRLZGtOQmRZQ0VFcnotSTZtMy1UWThTOVFVQ01NWUVHQkdZdkc2b1pHNDZIdmdxYmJoaG5KTVlWOFM3dzk3Ums2VENFeG5VcUhwbDU1WEJFdjRac3gxUV92ZEJkV1hkc3pxb3V5QV9jeVZMUXl4TE1yd2tDOUVkSA?oc=5",
+      "source": "T24",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:17:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "a624d1696b40",
+      "title": "Beşiktaş'ın en hırçını Orkun Kökçü",
+      "link": "https://www.aksam.com.tr/spor/besiktasin-en-hircini-orkun-kokcu/haber-1725742",
+      "source": "Aksam Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T13:16:00+03:00",
+      "categories": [
+        "general"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "general"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş"
+      ]
+    },
+    {
+      "article_id": "de4cd3823ea3",
+      "title": "Paul Onuachu Galatasaray'a mı gidiyor? Transferde günün bombası! - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmR3dnJTV1hnN3RTU0NkX2RaUkhXVi1nZElSUkU5VDB6Qzc5V21SVjl3ZVBnelZNZ015NnR4V0hKSjBfUXYtbGtFd1NBTjBSTzZ4WlBfSzFlMXlUSlVwNldoZEN5ZmpGVTFQYXJsOVpGMkRfbEMwOTJMajZsbHVWSWc5RUhxY1ZoNmh5b05NYUNZWkZOZF9tODVQNG5LeE10b1NoYS1mV0RkSDdobFHSAbMBQVVfeXFMT0ZaeWFwMUY3VzNvcEtLS3FIeGNWX3otV282Wi00VVJKUG9nbWVGMlNNZzE1RTJ4Q2ZZMU4wVUJMVzV2Z2pnS2trNGtZNVN1NG5qanRUSDBvVWFsZHU1d1AyaDBtQ2FQY1ZrRFN1ZDRqSnJzb2hHanl2ZEQyLXhlNHpUOHk5THVSanFXel9fNjA5OUE3ZzBIOUtiMFZ1bTFUbUttODVBVzItZ3Q2bzFnN2R2elU?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T10:15:09+00:00",
       "categories": [
         "transfer"
       ],
@@ -4207,6 +4432,160 @@
       ]
     },
     {
+      "article_id": "ba10b9cbaaec",
+      "title": "Trabzonspor İçin Flaş Kovacic İddiası! Transfer Gerçekleşecek Mi? - A Spor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEZkMUJPYlJhY2drMFhnWFZ0VmJKWGxraDE0RHA3ZHRWaUJpM04wbjg1YmZ1SFZSZEhDaDlXTnZTcUFhUDVueEZJdlVDU0U4ZUFWSkVSTnAwN2xKNE8wVjRzVzdkWlR0bXVNV1ZIcF9MSDZCVVR2MEZZT0lKZUNfQUpTeGd2VnB2WmpuR0lmTFJIYWkyRFlveEV5MDlxcDVRR0taVEdHMXpjV2UtOWtTM2hn0gG3AUFVX3lxTFBKS0J2VnBvWTZLaEFSdG5JdzMwUC1PYmRJQ0ZjUFVUQk53TDhSNVpIOHNucktoX0ltc1EzZjFQUklYcXRyaWRVVnJHWWhYcEtvZnQteXNWTmxNNk5BM3p4U2c4S2RGUUpJMF9JdHY4RUxzZS1zVFNxSDZpZ2d0QU9VWWxFSmYxdVlSaGlFM1phdmJ2MEUyWndrLU1lSXlvSEI4cTlIZHNua3FZWUdNM2pIYThvZ3NSSQ?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:58:27+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Trabzonspor",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Trabzonspor"
+      ]
+    },
+    {
+      "article_id": "680f27976f22",
+      "title": "Kislyak Galatasaray İçin Gerekli Bir Oyuncu Mu? | Galatasaray’da Orta Saha Transferi Ne Durumda? - A Spor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ2FQalF2amVKLUxfN0tnSC1vb2U0TElQUjZTcTlSS0p2bGNCcHR6NzVWcENUclVoODd4OGlsSmx3NHBDXzNIT1RqMVBCdk5VandRb25KNXctZUsyYS15SnppTW0yUFI0Y2VMa3FLVUtxTnZja0YzTXljTzB2UXdXRUxQRGJ1cGsxZ0VQQnJSRjBDVWdhaGl4bW9yTS1mSC1QVV9RSmV6Rkx6aGQwY0o2MkhFTnYwU2FVaVhyU1R2QlFzQVdqQ3FMWC1KVzk4Tjdma1hQZkhfdzluQdIB3wFBVV95cUxOZFowdGxhYnpyVzE5TlJqOUc3T2ZHT1pxUUxlVktKVDF2Y2hDalZIbE5BTXRNR1QzVnNNMFl3VWhqOTlXQ2xsNm9uUnZqbllXbnN3dzdJYjE2TkdYQTJJUVhKUC11aFY0aE9zX2Nrc3ppOFNjRHhMUDloaEpJYVRuM1J3enU4SEZsTkZYSUpnN3ozSkQwNHYzYUxxZmxMdVpVQ3JmcF9YTXFGdmhlSUhHVFVRdk5Kc2tVMmh3Y19OTGp2TWZSUkR5SFNOOXptUTJnZXJPNnlpeUtZODZUSV9N?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:58:11+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray"
+      ]
+    },
+    {
+      "article_id": "6600a50ba6ba",
+      "title": "4 büyükler ile anılan Mithat Pala, transfere açık kapı bıraktı: Oynamak istiyorum! - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTE93NFdva3RaZFVVTXVnTXk1X1hDSXZWMXlhcDlmU1M5YzZVbS1nYzA5ZlVXNWxKa2F3OUNZelNzRmhBYWtnXy1haFNVYnQtLXhkb2pUZEZEckV0dWwtSlpsRXMwd1R0YUt4eUJ0R2dvSGdNM0hqWHVDTEhfWXF0SnB1NXZPb1lEaC1IRjY1aDN4ZHRGMEZseVBXcDBIS3ExVHNlbmhqc2dTeFRLbzNabXZ4V09BblhqNWZqY1hsVWZDZjZyX1HSAcwBQVVfeXFMUGNmazlqS1dsQWFfanAtdWJabXJuU0E1eHl0c0RCYzRkVzRCWGstX3JjSFhnOV91RXRSV1pWWmVvNjlnM1RZc0dyYUdHWVg5VHFTVi1sOU1VR0poTF9DUEJSMXM4c2lQa2lfRjFBS2pXcnZqQTV1VTJWbk1fdVNSM0RWd1RVcjVSbFhHWGNBUWQ5c2pWNU9FbjVQMXJ6Y1ZfbkJmZlZYdi1nSVBodjRNQ2lHX0NxVm9NVy12Q2R6VzFXMkFraE5uc3NjWDl2?oc=5",
+      "source": "Haber 7",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:53:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "e164335f27ea",
+      "title": "Amedspor Yasin Özcan iddiası: Yasin Özcan Amedspor'a transfer olacak mı? | Futbol Haberleri - GZT",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlNZYUYwZ0xBVUVIWk9ydHBKNWJxMlViU1pPUjdtbU1FNV96a3g4WFZ3NWJOR0xpRDFGSmFySnNmUHQ4d3RlVExJX1FacG1LdFZXVGh2YXJ1Q000OFFtdFFEZmJmWjN4Q09Wd3U0Zmo4dE5OdUIyQk1WSmxFSXIySDh0WnVjei1DMkRTYzRKeFhPUElXdnRfTXNxTjBRSlNFRWwtZw?oc=5",
+      "source": "GZT",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:44:52+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "b9c8daa7b343",
+      "title": "Konyaspor aradığı on numarayı buldu! Transferde önemli mesafe katedildi - Ajansspor",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakRyMk9Lb1dRVFZiZFVBTWFBYm9ad0E0R2ZzYWdXQWFwMlRrS3A5ZVduLXBDaDlVZ0xWTjM5bG9ubjY5Y2ZRcUZVSHRSU2dNaWVmQW1yek9lR0h4SFFEZW5KdDJIZGpZbWZBNTlERlpSQi1ZbC1GMl9Xd1RXZmIxaVZrWFZIZXF6dFd3VjBTNVdBbUxZV3JPRXJ2Z3JoaldWdl9tOGE4bGY?oc=5",
+      "source": "Ajansspor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:42:45+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Konyaspor",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Konyaspor"
+      ]
+    },
+    {
+      "article_id": "7ffa1c774b7f",
+      "title": "Kocaelispor yönetimi toplanıyor! - Ses Kocaeli Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NNVRCcXRjTEhvLTA0Uzdvbm5VQnVkM0hKSVd1NXRZOHRDS1dEYm1VVHFzemFCMFFmckhYZGlzSHZqcHR4VnNQbnUwSjdEdUpCY3Z4TXlNZDRnd2xwanRXcTRNeWg3N1hNTHhsQjRlY3loTFp2YXFXQ2NuRjJRd9IBgwFBVV95cUxPSEt5UmRFeElUOWhnNUVUN0E2T0swdHpMZVdDT2tIY0pmYkdPVkQxcXJPUmw1eVQzN0dMNm5QdXBaUzJURk9pZWFFY2ZFTzJuWFk1MHdMYVdRX1M4eGhDSVRNSWJhMEt2bHN3WVpPc2M4aW16NlJQOXMzLUlPbXEtOXNYVQ?oc=5",
+      "source": "Ses Kocaeli Gazetesi",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:40:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Kocaelispor",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Kocaelispor"
+      ]
+    },
+    {
+      "article_id": "aa706c9e1fbd",
+      "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T12:36:10+03:00",
+      "categories": [
+        "lineup"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Trabzonspor",
+        "lineup"
+      ],
+      "mentioned_clubs": [
+        "Trabzonspor"
+      ]
+    },
+    {
+      "article_id": "35e15dd69023",
+      "title": "Galatasaray'a piyango vurdu! Gabriel Sara için dev teklifi duyurdular",
+      "link": "https://www.aksam.com.tr/spor/galatasaraya-piyango-vurdu-gabriel-sara-icin-dev-teklifi-duyurdular/haber-1725731",
+      "source": "Aksam Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T12:33:00+03:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray"
+      ]
+    },
+    {
       "article_id": "a89e323df669",
       "title": "Fenerbahçe'de Guirassy yeniden gündemde! Lukaku'ya İspanya'dan talip var",
       "link": "https://www.cnnturk.com/spor/futbol/fenerbahcede-guirassy-yeniden-gundemde-lukakuya-ispanyadan-talip-var-3514049",
@@ -4227,23 +4606,443 @@
       ]
     },
     {
-      "article_id": "9653fcbbed08",
-      "title": "Kasımpaşa ilk yarıyı 7. sırada bitirdi",
-      "link": "https://www.aksam.com.tr/spor/kasimpasa-ilk-yariyi-7-sirada-bitirdi/haber-1725719",
-      "source": "Aksam Spor",
+      "article_id": "2a23d13a3689",
+      "title": "Galatasaray, Fenerbahçe'den transfer yapıyor! Bedava sürprizi - Hürriyet",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzdtMGZjLXJab3A3bm5KZnVWUVNwZ3dBUXZQbmVsSUJqdDJXT0hPcVQ5ZWFMQlZlRE80MnZIVHFkdXkzUVFPaEtLUkNEZkRRaURvRlBRcHh6X2ppcEo4OGxTRWp2SVRpeWRIZ2d2bjNRMG5TLU5KUDVocnpYamFIVlRPS1FGMkF4WExCdi13Uk1OcHI1UXZfNUpxSGVuVHpSSlJLZWVqQWk?oc=5",
+      "source": "Hürriyet",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:26:59+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray",
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "860e4ee45235",
+      "title": "Trabzonspor, Ada'da yıldız avında! - Sporx.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwV3Nvd09fdC12SThhaG9yQ1JpQl9lMklrdzZ6R09jU2dWVkU1Y1NWcUhEblN5VEVCcDVkX2FJbnQzbEVtTWRPQkZDTnFKeFNZVkh1a2xuR0EteWtidm9ra2xaajFnNEJrQnloVjlfTDM0SVdpTWNMTmx30gF8QVVfeXFMTjJ3Ni1kRTVzVkI2Qjh3QjEtTmtIRUhIdklpWWJYWHBBNWNWZUVhWmQ4TWE3Z3JwMlpQSVZSMnlkZ0lQZ292YmdhaS1zQUh0V1NqcXBNM2NmaG5pZU9qZFRTMzdvN2w4U0tuYnpCRjBxTnRtTmxMR2c2WnBoUg?oc=5",
+      "source": "Sporx.com",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:22:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Trabzonspor",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Trabzonspor"
+      ]
+    },
+    {
+      "article_id": "13aba45abbf6",
+      "title": "Recep Durul'dan TFF'ye övgü: Transferde sinyal! - Ses Kocaeli Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHcwbmRuS0NHSkJrVUNiMUtyREZMVlhYMzJyTzJsbllOQTJ5cmRocHJOSElfU0Z2clZZNXZxYmNsMGg0akRoS2VlSGdWMHFWVGs1ZjZTdTNwcndxY3psTFVsdU1lZmlEWnlFWUxxR2VScGFPWkVZQk04bHNmZmVpMER1YkZBT2VkZC1xb0tB0gGTAUFVX3lxTE9wdmxjWUpPOC1PLTNlR0Y5cWdGRVJXM25BeXY3S09NdXRKY3B2MXM1aTUxVWRpMjF2blJDbnNtU2dZdG5DSW9fRHJfY2NfM0UwNTZ1SExZYkFoUUZWWTVkVnFBZVRwMkREU2ZaVzA4c3U2Skl3OGYwd3k1aEFQQWxZR0c3U0JyYWFuN3ZmczJUREotcw?oc=5",
+      "source": "Ses Kocaeli Gazetesi",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:19:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "dc0d5c5fb374",
+      "title": "Fenerbahçe'yi reddetti, Galatasaray devreye girdi! Transferde büyük sürpriz - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnV2MDFXSXJnd3k3T3RLVFI0dHIyVF9ibkJxY0Y4eWoyMExWZzZQLTJnTjZzQUFJUExZaGRTSk9saVlCUWg0dFpYR0p0ci1fRGpEMDM1WWZrTnVNd3FXaUZKV0ZaVUR4LUZYRTIyeDRqVlpKRTVMQ2QzUUREZUpGS0ctd0ZYS1NUYlMyVC1HdjFfQmhNaUlQZUNaQnNISjI1UTlzc0dQLW5FeUVDTTNMcHYxa3c5elZKX1p0TNIBwgFBVV95cUxNa1ZEWHJxRlNRQVY0WVk4MFVhNW5HOFNBekJ6WmhsYWt0bGRqWVFwd0thU0N6UkVnQ3ZrNmYxMkZueDBfbW1BZGFTLVpHTDZVWmloZ0JMajFtbnZfQWVJZFRnTWlHU085THV5TGR5eUc3OEE4YnZfZTRjWjhiTGt3a1VGandZeF9fcHJlWjRkeGhlOENqbWc2VmEwRUw4d3NwMlNxWlVwNzgwdC1TWUo3Xy05X3NmRkJOdGQyQlU0Mjl1Zw?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:15:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray",
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "6b680706355a",
+      "title": "Türk futbol tarihini değiştirecek teklif! Transfer için 100 milyon euro masada - Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUF9ZYWhhVkJEQnp3S195a252NkNnTUtseW5DNFFrREtJOGRrVWhEY3ItY1lGMkRDUmJpVlBoVnpwRnFDYW12VTBLZndMNWhRN1hycUpKYW5uVUhjRnpPME5GLXBzdndLaG4wcGthM0VPQzZqeHA0Rjd4NE4xTHZQS2dhZmQzNzVMbkVUZy1CSi1rX3dGYXZucEthU0V5aHRGNllSRkg5aVdKV2dzZDVoRmxuSThqS2xGZmJzd1FKalg?oc=5",
+      "source": "Yeni Şafak",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:10:46+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "fcafae1f4d94",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+      "source": "Sabah Spor",
       "source_type": "rss",
-      "published_at": "2026-12-27T11:26:00+03:00",
+      "published_at": "2026-12-27T12:09:17+03:00",
+      "categories": [
+        "suspension"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "suspension"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray"
+      ]
+    },
+    {
+      "article_id": "c0e1c490bde0",
+      "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T12:07:22+03:00",
       "categories": [
         "general"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Kasımpaşa",
+        "Fenerbahçe",
         "general"
       ],
       "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "4a729b52f550",
+      "title": "Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım",
+      "link": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-fenerbahce-itirafi-elimden-ne-geliyorsa-yaparim-43428543",
+      "source": "Hürriyet Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T09:06:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "01a58688f9d7",
+      "title": "PSG'nin gündemindeydi: Kenan Yıldız, Türk futbol tarihine geçebilir - Cumhuriyet",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEp6UnNiZWZQMjdHX3lSeGt2T0x2QU1JeUZud1dGWXpRd0p4WnBuZ2NhOHpzNUFSNVBaV25TVFg4cHotYWRSdHhCMEhIekszSG1VS1RkSmNLNF9qbU5QNHMta1VFSU5zdnpRaXZxWHllTnlTUktDV2hlejRmMXczd3lfNVIwcVhyM1ZGWERGMGNmMTVFOUVTQmlDcFBabm5MdVJneUJjR1NXUDd2?oc=5",
+      "source": "Cumhuriyet",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:03:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "7050d1544bde",
+      "title": "Fenerbahçe'de hedef Asensio yerine millİ yıldız! Transfer planı belli oldu - Fenerbahçe - Spor Haberleri - Milliyet",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMkhJdkpGOXpaMVBJZjVqb3RDZEJ4Y3JLUnQwTEEtc0dMamlWV1FRZkFPbUxHdkpIMjVxLW5MbzY1RWVlVk5TWkx4TEg5dU80cXExM0gxdXlTVGFfVDR2UDMwWWJFMHlzZnExOWNoZ2pWSTh5Q3V1S0xZUVVCUEZqcG8xZmFOcFA1LWNNS2hxLWd6UGFlMTdqdHJ0d05zVUJacGRrSU9uZkh3c1JfUnZua01IcnRKUQ?oc=5",
+      "source": "Milliyet",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T09:01:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "ee1576eababe",
+      "title": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T11:59:24+03:00",
+      "categories": [
+        "general"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "general"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş"
+      ]
+    },
+    {
+      "article_id": "7b16a621edfa",
+      "title": "Fenerbahçe’nin Transfer Gündeminde Kimler Var? | Beşiktaş’ta Hedef Sağ Kanat Transferi | Son Sayfa - A Spor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdFVPNFM5MTRZczlsR3FHV3h3Y0RMRVltcEJiSW1GRENYZHNKdEFwaG15NURkdVd2dC0xV0g2eG52bDlndUZNaGJrTTFScVBEQWN5bTRDUU1HeC1aRFZLS0lDUGtabVZpcmkwYzU2Zzl3ZThoR1k5LXAzaFFtSk5VRlBFWGlVdDNobzBpZEZlRmxBLV9KUmhadGN2cFZUTUNtcUZ6Uld2QVNod3ZmMk5GazN2ZVZRS2U1aXoyYXRtZGpMM0JnejNEUU5jc1YtaWotZWpuUkFlZ9IB3AFBVV95cUxPR0R3Z2gtNkZLS2ljMm5NRTlLMm4zT09SVzV2Z01ZblA0REZSS3lYdTdLeVZlVU9lX2JxYnNzY29aUWtIZFZVNmozRnNYaW1LVlF3RTMxdG9jOVlBZlRRVTJhTzJzazlVYXVZaFNfbmoxRnNreFJObC1XYXBZcS00WkJZV3NnMUhCZ1h5XzJOc3loTUszMGZyc2RHUklCaWxkeG1IVjdtWUw5Nk1hYnI1WVFjdktKb1k5a1BjcEUtTEJ5MzFzQzctUGx6RHU3SGJxSzBUcE1BdkVBTFZL?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T08:58:43+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş",
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "b78af6a594c5",
+      "title": "Kasımpaşa son 11 sezonun en iyi 16 maçlık performansına imza attı",
+      "link": "https://www.aa.com.tr/tr/spor/kasimpasa-son-11-sezonun-en-iyi-16-maclik-performansina-imza-atti/4172301",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T11:58:26+03:00",
+      "categories": [
+        "transfer",
+        "lineup"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Kasımpaşa",
+        "transfer",
+        "lineup"
+      ],
+      "mentioned_clubs": [
         "Kasımpaşa"
+      ]
+    },
+    {
+      "article_id": "265141887e65",
+      "title": "Kasımpaşa'nın Süper Lig performansı",
+      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/kasimpasanin-super-lig-performansi",
+      "source": "Sabah Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T11:56:46+03:00",
+      "categories": [
+        "lineup"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Kasımpaşa",
+        "lineup"
+      ],
+      "mentioned_clubs": [
+        "Kasımpaşa"
+      ]
+    },
+    {
+      "article_id": "7159e5512374",
+      "title": "Melissa Vargas yılın kadın voleybolcusu seçildi",
+      "link": "https://www.aa.com.tr/tr/spor/melissa-vargas-yilin-kadin-voleybolcusu-secildi/4172297",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T11:54:24+03:00",
+      "categories": [
+        "general"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "general"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "deb24abf30ae",
+      "title": "Süper Lig'de ilk yarının kart bilançosu: '4 Büyükler'den o takım kırmızı görmedi - Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOTB0bzM0cnVJbGdVcUlTOWdoQ3NzeEdlM1VzVFk2LS00VkNPd0hzdmltazdKci1DbGRaUlRzNDlEd1l1LW1fMEtJYzc2a3Nua1BpN2lpTFhLZEREWlkwV056T0lIWkdpWm8tM1hMMjU0dmItbFdIT01ta0cwemlzdGlSaTU4MzZLa182Q29hZlVYZzM0T3Q1OEg5RHNGNlN5cEdQQ2tGMEJ3cnRpN2FSYmFuZ0RsWlV2NnA5M0tPcw?oc=5",
+      "source": "Yeni Şafak",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T08:53:15+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
+    },
+    {
+      "article_id": "bf1a6f87abb8",
+      "title": "Beşiktaş'tan sessiz operasyon! Galatasaray ve Fenerbahçe takipte - Fotospor",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGxQcjlFZmN2cHNnMDdfcFQ4cW8xN05pWXdqcThreGxZcFJmX0syNGliVGNiQVdXei1YcDZPQWFndFMzT2YwUTdlZHlqTzM1cUtzUFl6RDk3S2Y0OFYyZUlGLVY4bEQ1SzZNWXYtdUxKVDBjVjViMnY1QjhKSUVjWmNZX1ROS3RiQzRWaTdhT1NtS3YzWEx6dEU1WG1YazQxa05PVWNUSUxxZw?oc=5",
+      "source": "Fotospor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T08:53:05+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "Galatasaray",
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş",
+        "Galatasaray",
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "c75d684e29a6",
+      "title": "Beşiktaş'ın gündeminde Carlos Forbs var - BirGün Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWN6MEJXWjNEVXREcW5ZaENyM19Nc3YwbmpsVmZWNEZ3OVF1aVl0TFlxQWRXU0dCSmJSQUJKLTF1bTl0eHJqZ2dIVk13enZmZllVeU5aajh5QlBIaVF4MUdwMDE3NTNpTElhT2dTSDVKWW05OFhPMzN6SDhWSHhvMg?oc=5",
+      "source": "BirGün Gazetesi",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T08:51:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş"
+      ]
+    },
+    {
+      "article_id": "8cedcf79c72f",
+      "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+      "link": "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T11:50:05+03:00",
+      "categories": [
+        "general"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "general"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "c45f161d18b3",
+      "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
+      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
+      "source": "Anadolu Ajansı Spor",
+      "source_type": "rss",
+      "published_at": "2026-12-27T11:45:42+03:00",
+      "categories": [
+        "suspension"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "suspension"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray"
+      ]
+    },
+    {
+      "article_id": "368bca9fbc4c",
+      "title": "Beşiktaş'a transferde müjdeli haber: Genç yıldız transfere yeşil ışık yaktı - GZT",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYXJZaktXMjhjRkhxUEtVZVlJR2o5TzhxYnFtUWhEQTh6SGRKT1RZdmxzTGxwVmJCVlo2VTZiWEF5dXQ4N29VZGFQUURsd29RNk1QLXgyc04zX3NBeWNWa2M3amI1Rk94SEc3b0lvbXNRVExkTmdwc2U2N2JFRHZ3RGxpZ1ZFTEktSDc4UVZ5Snc3cVp1NDhJaGhYc1VWVGxFT2ItUlJCYTVZRUVKVDQ0eXRSWHJiX3NFR2t2cFFPcFFYdkxoaGJNT3pMa2F6NXdFVHI5YXlsOC1UNWxTeGQ4ZGo1UQ?oc=5",
+      "source": "GZT",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T08:23:53+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş"
+      ]
+    },
+    {
+      "article_id": "622fbced988d",
+      "title": "Fenerbahçe'ye Garnacho müjdesi! Hocası resmen açıkladı - Fotomaç",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT092cWRDRkQ4NjhsWFFoRW9qQnVEMTJ2R25iZXUxRmJrSGJVaUVHYnlUb1JOR25QbjlvLXFIOVVxU05ESkVlbmN0U3BnOGM1Q1k3QzdYYjU5MEV6SnFnSVdvRnRocHY1TkRrTE8tRzNRZTRkdWFYR3pUWFIySlI3ejVGOHBVYXl6dnVycUcwVjkwU2xkVU5rZU1QRm1jQWhZ0gGmAUFVX3lxTE5QTlRyUFAxX3haV215UUk2SXlGTkZodkxCRG9XRHc0dVFFYjFFNjhpT245UmxSTnlKM1htNnBlcUZaWnpOb3o3SlA2TnFvZzZ0SFNsRnoyMFQ0N0lDY1UzWF9XckQyMDlpbjEzaXdScjBmYXZRZFp3ajdIaE1IZDJBTkg3VG5RM3luT05UbWVNbWY0NVJPLVIxRm13TlFDV05xQVo0Q1E?oc=5",
+      "source": "Fotomaç",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T08:18:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
       ]
     },
     {
@@ -4289,23 +5088,6 @@
       ]
     },
     {
-      "article_id": "3d6ccc6a2ec2",
-      "title": "Kartal'da şampiyonluk zirvesi: Adalı'dan ara transfer garantisi! - Duhuliye",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ00ybHFsNklFRGlCVnRrVnBjaUpxYk8yb3pya2c4cmJFYjk4NENxbVdRMWlqcDl2ekI4U1NxUC0yODFZdi1fdGYya3A1QkZpV1FSTElOVnlGOU9qQl9iQmd0TDBZNWQyTnBKOXE2WkdlbHhneVJJQmF0eTQ1d1c3bzRxakIxSGRkVFI5VG81NGZjQXFMWTlUdlpwSnZod9IBowFBVV95cUxQdTA0WlJEcmhrR2pUYzlmVFRHYTgtcHkyUnEtVURaWDZySHp5a2ZaazB0RGlzc1MxVFZWWnEzbjRicEpOVHN2WWtEbU1sUTVfTlo5YXFEMVNvUWNlS0tjUk9jb2VRUGdUX0ZSbWswbElDOFVXZmNDSl9wLUZ0TlVPUzlGV0JQa0JPLWRqNUhHRkNaNU50U29mX1JOWEhiX2tybFE0?oc=5",
-      "source": "Duhuliye",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T08:06:32+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
       "article_id": "1030d288e7e1",
       "title": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
       "link": "https://www.aa.com.tr/tr/spor/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu/4172244",
@@ -4326,50 +5108,30 @@
       ]
     },
     {
-      "article_id": "6646f2169c72",
-      "title": "Yeniden Ademola Lookman! Süper Lig devi harekete geçti: İspanyollar duyurdu",
-      "link": "https://www.aksam.com.tr/spor/yeniden-ademola-lookman-super-lig-devi-harekete-gecti-ispanyollar-duyurdu/haber-1725710",
-      "source": "Aksam Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-27T11:06:00+03:00",
-      "categories": [
-        "general"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "general"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "b45f850f64e4",
-      "title": "Acun Ilıcalı'dan bomba transfer açıklaması! '100 milyon Euro'luk potansiyeli var' | 'Fenerbahçe için her şeyi yaparım' | Talisca sözleri - Fanatik",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlBCYW1QQ1M4LUlrcDBCRG4wMW1qRlpPbHFNY0Eyd0dvQl8zMXBSTi10aGhXeXZvUDdwc1Z5UklPWXRPUy1aU2tqSnNGdXktRjJhRzlzUjZjNno2SXpUNXh2SWpFV0xxX2N1WUpoZGFwZ0ZkT0l1d094MzVQc1RBdGIySDNpUDBOV3dZRTNJYnB1UDJiRzRwSWM0Z2xBWDJFNDhXQ1ZMbHM5TDh1c1BManJRZWY2bzhkck5oeldRLUNXYm5wLTZlSmJpRDhvZTI5Y29Nb2V6V0ZCeVBPYjJ3?oc=5",
-      "source": "Fanatik",
+      "article_id": "c44747b39741",
+      "title": "Beşiktaş transferde büyük oynuyor! Kartal'dan Phil Foden operasyonu - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjFDbVc2aldZRUppODNHTjByOWhTemUyRG1qa3FKRlo5bGVJRWJpWkllb0czX1AtZ0VQR0tOUHRpZjlMaDcwZjNYYUszc2V3N05xaE03NE9CeE9VbmRhYjNlYWJmWlFiLVh4X2J3eU1NZXFvcW81dXo4cjFOUjhSVUowb1FKbXA0djRKclBJOWVXSGhEaHhOUEcxdnUyVEh5eDY4QnlKNmZ6QjdEbE1F0gG0AUFVX3lxTE1vUE8xVkdXNVhpMGNGdzNZOFdua3RoQ0VJa1JLbkN5VVctZGlVRWJVNEV1YUdsXzVFWFZXcTNmWWI5Vkt0eVVrZ0FkbTE1NVBiMjllUm5USlY3di1wNjdzQkxGVW5STTU0S29pZi1yaVlKWkR3eWoyTFZtY3Q5YWxxeV9ZeUFLaVFWbkxjX0Z5al9OTkVtY1gtVVZYMHVjb0NHc0ppbFgtQXBDYUd2NmVmbU13Mg?oc=5",
+      "source": "A Spor",
       "source_type": "google_news",
-      "published_at": "2026-12-27T08:03:51+00:00",
+      "published_at": "2026-12-27T07:56:17+00:00",
       "categories": [
         "transfer"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Fenerbahçe",
+        "Beşiktaş",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Fenerbahçe"
+        "Beşiktaş"
       ]
     },
     {
-      "article_id": "b6f6d5cafb4a",
-      "title": "Galatasaray'da 2027'nin ilk imzası iç transferde atılıyor! Okan Buruk çok sevinecek - Haber 7",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWtiQk55QkpSdk5iRGNxdzNHYXVJN1dkeEVuOXFLQV8yOTE1N1p2dV9ST2wzVXZMUzBFSFV5MFdsQkQxNy1fdGxoMWl4ajBmMmFXUk9lN1NnNWI4aHVEVVFpLXNBd0c2dEp1c0RILUhjRW1jYnM1bXJpbWR3TVpBMmhwTHJhdHd5cl9ITVNiaTJmUGt5LUJCeGNFNTZ4N0ptdGFyUGptVk9FUkhQeVVHNXVmUm5KNGVmQkdlSUY0OVhVV2VPUlVRZ21R0gHQAUFVX3lxTE9BNXBlS2FKUFpRb2gwOF9Eb0JTRzA3bi14dm1rWWo1dFNuU2s3Y3dZVFN1RzFOQ0tsOUdjbUh4S1g1bDg3eGRsSW1CVFNwVDEwN3hRc2RZS0dMNnVJZTQ5V1VROVRhdjE3YlhxUkhWMzZzYUtFTTh6VDlGcElBUUp0Yk50TjRta2F5LWhWbjB4cV9JOFdKRzNoamRVN1U0ZTZyRGRVYk1QQjkyNWQ1dDljMjMzN3pHcWJiaUhnSXBhX2U2bVpFRTAwWTB0VkROUC0?oc=5",
-      "source": "Haber 7",
+      "article_id": "e7c6479bd5c6",
+      "title": "Emre Belözoğlu kararı Aziz Yıldırım'a bildirdi: Fenerbahçe'de 8 futbolcuyla yol ayrımı - Cumhuriyet",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZThEZVJGS1h3d2lsZ3pZbEtsYnRPT2lVcVZGSVpobnlxZ3dMY2FlNkEwYTVucmplODJxWU4wVFhiMzhnZGxYb1JnNVZMdjlpZUdoU293UHR0TXJXRFdwRGpFOERBcHk2Q0E5UkJHS0tTdnhRZGpKcExfUkQ1NUNOQ1JFT0FOYXlYVDFnNS1RYnZNQ0JXWUNjZlZtVlZWaDNrYjVOd09lQmkwWHFsUUcwU0lFSVZXYjVYWjVTVUNJRlI0TDJsV1c0?oc=5",
+      "source": "Cumhuriyet",
       "source_type": "google_news",
       "published_at": "2026-12-27T07:54:00+00:00",
       "categories": [
@@ -4378,11 +5140,31 @@
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Galatasaray",
+        "Fenerbahçe",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Galatasaray"
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "5c54e44b066c",
+      "title": "Arda Okan Kurtulan'ın tercihi Beşiktaş! - Sporx.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHc4UVJzcmI4MDI4WV84MjlhVXh5OTJWVy1XdWtRQTZOMko4YkY0b1BWemJoSVNmS1VLaFRZU1A2bTIxbEt1cnBFdHNVZDFXeHhVMjF2YTZOWWZrZllFdDBXR2lPLV95ODZtTVZoV0xiekZFTU9hQko5b2VGemxIV2pB0gGEAUFVX3lxTE1SblNtRUpQbjd2b01jLWlJdWNKT1J3UG1KTXNUX0F2dWpfbmhTclktX3BkbUFTSHlPcXFuMGwzMjhobzNpNUxmaktHQUxDX2lzV3ZKUUtXUTFMMmt4RjFacG56NXh4RXVlNGJ5Nk01WVhxSHhBZ1d2eXllaGYxU1V5Qm9CUw?oc=5",
+      "source": "Sporx.com",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T07:51:00+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Beşiktaş",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Beşiktaş"
       ]
     },
     {
@@ -4406,61 +5188,44 @@
       ]
     },
     {
-      "article_id": "f021601bdbe6",
-      "title": "TRANSFER HABERİ: Galatasaray ile Aston Villa arasında flaş takas! Tammy Abaham'a karşılık... - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0t6VHFJd3EwbWlMN0pIQ1BPRGxicUYzWFU1ejJmOWhOLVEtbHY2aVliR0FJazdlTjMwa2JhTTJpdlFHMHZoQ2ZDLUpqa3FEVVh1QmJFSWVmZzB2NldyVDJkMlRUcmM5ZXFzOElxS0J6T0JGNExVY0pyT29BaG82VE5Id3NXaG1NYWs5bDJKNEZwOTFqWFNpOVRpdENJNllSdjhlLWdXT25TVmI2SUxncFJIOUxVMmlITmp0cjliWFB3ekVwZzJiR1ZaRGtZaVHSAdQBQVVfeXFMUHZvUHFfQkFwZEZTN0xheUNnMW91OXFaT3F3alZhM1E3NmVLaXgyams2dHhXd1pjYXpRNllJV25pWHhYSnYtZXpseFpPdHFOcG4zVzhrUnl6RUlSQy1NMDd5cXBaUkVvakVuRjNjbnN2Qjh0ZS0zT1JnYkM4YlhSeUxDMWY5elVUV01iSVhrNWpzay1FVkRyc2p3UkprSzlNX0RnOGZZeGZzdlpkY29PU0JtVTZPUm5oNWM5LXBpclc0NG5xTmI3ZEg1dFhGVjhXaUo0OU0?oc=5",
-      "source": "A Spor",
+      "article_id": "39770f2bef1d",
+      "title": "Danilo Trabzonspor için son kararını verdi - Fotospor",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVlNM0sxOEpzNlJtNXFTd3BuSlRlWUIxaHlQMklnNklCc2dCNlJ2NHN5blBzZHZmZWI0T21yelZhSnZFRjZ4R3V5Mk9CT2FRTkswQzF1VTd3SFNVcjVyMUgxTWlnLVpudnNWU2ZCS0gtVE5QVmFiUFFaZVVjNkxLb3QzVVFlbFBmREZ2amFOb3JpeWM?oc=5",
+      "source": "Fotospor",
       "source_type": "google_news",
-      "published_at": "2026-12-27T07:33:24+00:00",
+      "published_at": "2026-12-27T07:33:47+00:00",
       "categories": [
         "transfer"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Galatasaray",
+        "Trabzonspor",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Galatasaray"
+        "Trabzonspor"
       ]
     },
     {
-      "article_id": "bcd2a0b10948",
-      "title": "İtalyanlardan flaş Leao iddiası! Galatasaray’dan ayrılıyor mu? - Fotomaç",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRk1ucWRzb1dTQkM5NjBDTGQ3alNkcVpyNVFLekxnYzA0a2RDYW5YV2loQUxNOFZEMHBSTkZGX1dZVHBCczlkcGtpWWpQWXBwYmwtcHJtWWdHTF8tYjhkU0xHX190RlRpQUZVRDVoUDFEaFpTZHZGZEJvbnpQOWdtYzJyRGZTbm91b3hVMTVtTHV6UTRNMXpVbkpvNkdkMlREYm1sSklMQTRIa2o4aXc?oc=5",
-      "source": "Fotomaç",
+      "article_id": "57bcb926d0cb",
+      "title": "Samsunspor’dan rekor bonservisle transfer oldu! Yeni takımında işler istediği gibi gitmiyor - Gazete Gerçek",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOW8wSUtfRTFxai1mU2ZNVzB4YUhOTXZyTTNMaVViT2dLRFJpMjBZME9XNDZsZlVPNTJpRzV0bXlhbDdPR01sRWkzNmhnR3RRdE80bWVXWENPZ3pxSHVKUzF2c0N3RjNsZkpsVDQ3eDJ3NW9LLW16RXRhRWl6RHZ6Mm5zdGY0SERVZWFKWS1uNHplUWl4TWdDWldmSXRSdXY3SF9yRTNTbDNZVzNiZ1lWNmJYQjYwcDlYdW5ETWVJN3hYQjd5MFhF?oc=5",
+      "source": "Gazete Gerçek",
       "source_type": "google_news",
-      "published_at": "2026-12-27T07:33:21+00:00",
+      "published_at": "2026-12-27T07:23:28+00:00",
       "categories": [
         "transfer"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Galatasaray",
+        "Samsunspor",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Galatasaray"
+        "Samsunspor"
       ]
-    },
-    {
-      "article_id": "2f45be56ca18",
-      "title": "Bursaspor'da Lincoln Henrique'den transfer itirafı! 'Süper Lig'den 3 teklif vardı' - Futbol - Spor Haberleri - Milliyet",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONk51S3lLWEI4cUlvaWdzV0d4dHBMRXJ4aU1hRzNKS1NvMEJScF9yTTFiWDA5QjBRM2xvOGZaMzJ3QnhUU20zamhwM21sYmRvVXFHTW5wQ0E2WnJWeFotM1BoVEpWVTN4V2lkSWYwM2V6bGRuS3QxVnZidjE2ZjVDNDVjYjlFQVpCV3ktMFhNRkpYMWhMOWxmd3VaR0F3anBlZGpYZm1ZLVVFblVCdFJkMzVnRG9Jei1YLUNV?oc=5",
-      "source": "Milliyet",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T07:24:43+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
     },
     {
       "article_id": "2905f00c4b1b",
@@ -4505,7 +5270,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHpVM2kxRzZGd1FuTEpOVTZVUkhWd1E0NHJKWnNGRk5VeF9OMGtPcm9yMWFLTXMxM1JPQ0NIX1ZIVlBHblo5NEREbkRDYmJzY3JjSHlGOGFFYldQTWlldG1pRzhheG5PNUVIcDhvVjVqV3djUzZ2aEJ3cGZVY2hHODZjS1RiZjBQTlNIRVRB0gGTAUFVX3lxTE9rZ3FMN21OTDFXUG9CRTFCSUtYVGl4UGFYcjVXQ2FLeTQ1TG0xQmkyZjNWU25DcURpTUNuclVXUGxWN0p6Q1dGaXExNDZSUXduWmJJUjQwV3plby00eDY1djhPXzRpSDYwUjQzcC1ZNHA3LS1GVmtqZkRwX29uTmNxb3FONlZjNWJaMUJRRXVjOTdpUQ?oc=5",
       "source": "Fotomaç",
       "source_type": "google_news",
-      "published_at": "2026-12-27T07:14:44+00:00",
+      "published_at": "2026-12-27T07:14:56+00:00",
       "categories": [
         "transfer"
       ],
@@ -4520,24 +5285,81 @@
       ]
     },
     {
-      "article_id": "9021617dc724",
-      "title": "Beşiktaş'ta dev zirve: Transfer mesajı! - Sporx.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdENmbzNJakpSV0NTVTVlOWFUUldYTG1udDJKakZia1p3bGZvMlpxb3VmMUFlTndlZ21SaXBGREk3dWYwaklsbnA5WGwtSEhDMG9SanAyeGZFelMtTlFURzNNdTRXaTUyZVpzazNzbTRyMmUtcUdQeDI0QWUtV0xTQjRXOTJNUjFlMFFDZk1vMjE?oc=5",
-      "source": "Sporx.com",
+      "article_id": "6f241d78b526",
+      "title": "Konyaspor’da transfer harekâtı! 5 mevkiye takviye geliyor - Yeni Konya Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUlPdUdraC1YSTJIZVU4cGF2dGx5dy11Sy0tendOeFRvUE03T3R2S0hwV2xKYnFxZW9vQXRUdDktMEFBZWtvY0ZhOWtzTEdMMnBqR1lvV054SjNrLWlqdEFQbTJCN3ZfLTZLZHk5RXZCMlNFUkVvNjAtQmVEWDBPb0ljek9yd3g4c2xhY0t0R05Ba1hWZkVISjl3dVVZTkU?oc=5",
+      "source": "Yeni Konya Gazetesi",
       "source_type": "google_news",
-      "published_at": "2026-12-27T06:57:35+00:00",
+      "published_at": "2026-12-27T07:13:00+00:00",
       "categories": [
         "transfer"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Beşiktaş",
+        "Konyaspor",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Beşiktaş"
+        "Konyaspor"
       ]
+    },
+    {
+      "article_id": "9896b73ac4dd",
+      "title": "Galatasaray'ın yerli yıldızına Süper Lig'den 4 talip! - Fotomaç",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObV9pd2JBUUptYkNrSlZtRDBBWEFWcjlyV3YzcFFkb2VVWXh1VmQwZG96M2lOeklHOFExN1J4ZHNmXzFpLUkyR0x1ZlhlZ19ERUZua0RCMDlCY1l2UGhwOGRQaUtKWU9nOTJTdFdDTXRYSWYzZ0hyYnB5a3BVVU9ESkwzeGRVeFVHLWdtbDNlcGt6ZnNrNHfSAZsBQVVfeXFMUDNReXlyZHdva3RYc3p5RHFMZ3pLN2g0QkYyVmpwT2NBNjF6My14dVRlaHgwNC0wWTJ3WUFkYmU1aURJNDF4dmloeXNkRkNiY25FUHBBcFFJQmFQQ1ZTalhKWnAtVG9TSEhEcFZJRHlHTkhPNU15NVNxN1VUZ3J3blVUYlRab01sQzNodXFUdDZKX2hReVNSNmhLZTg?oc=5",
+      "source": "Fotomaç",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T07:01:24+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Galatasaray",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Galatasaray"
+      ]
+    },
+    {
+      "article_id": "f34a416c6d9c",
+      "title": "TRANSFER HABERİ: Ve Fenerbahçe'de ayrılacaklar listesi belli oldu! Tam 8 futbolcu gidiyor - A Spor",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWpRSmNrZ0ZseUJLLXpFODZfOUNQQnNUMF90MlFSNUZxdTdWSll0UTN0TDJvUXFFQ3doSEN5ODhKUFVWcTFKUzdPcTg2TkRheWYyMVNiOGFGVkZnYXBsMm5VdDExNFFPNHNWcFFYUFI3akg2Wk9NU0dxNV95MzNiX2FrUzRDTkRqQzRMUW11UWtwdWF1NlRnTEM4S0ZOZk9uNDNBWDVhUzVwZExYRzg0MzFCVVlLbzlPbHBtbGJhLUpUQnpnSHV5ZGVnc2ZWZ9IB0wFBVV95cUxQUFFWeXRDcG9ZVVhDZElPajMzbF9DYlMtNFNTd3lGdm5VSFZnby1nQVV5Mk9jeVQ3eER4TXhNM0NLaDhua2VVeksydGdSQ3doamxDZ1dvNVdDY29qUkxrdU5oR3laTHVXaTJoal9QcElmLW53V0hiYjV2TzNWNEgtQm9JV3BJbVg1LTYzOXA1Vjk0T2c1M05BblFNX0dEdmFqMTJyQlBjMWJvTlZRajdtVEN5YTNlZThacXBRbVl0dmlvTjMwdTVic01Ma2ptSF9jUEd3?oc=5",
+      "source": "A Spor",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T06:56:36+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Fenerbahçe",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Fenerbahçe"
+      ]
+    },
+    {
+      "article_id": "ed6a191896e8",
+      "title": "Süper Lig devleri transfer yarışında: İki takım da İspanyol stoper için düğmeye bastı - GZT",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM09pREJCSmtlb2g5U3BZamgteHN1b1ZyRzd6bVotbFhhSGZDd3cweWp5elRKcVNCQ1BKX2RfY2M4eTFubk9zYk12T1B0LTVEdDFFTzRHbDIteWdsUS1UVHhha1JzeHB5OGowWlNRcVlQME9SNFJWbDJWNDZ4T2lRZ0o5MUU3ZzhJbm8wYi1DUENNTUNadTZfYnhGRUFCVm42cWRpczk4XzJzaFEwc1RvZ3d4U283dHVWb2VLdE9qREphbWlxWGFYdVMwZ19kSDlmOWx3M2RadDZpUjhrcjBwd0VkQUczZUdWSmptcWFYZVA?oc=5",
+      "source": "GZT",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T06:54:55+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "transfer"
+      ],
+      "mentioned_clubs": []
     },
     {
       "article_id": "302ba3d04abd",
@@ -4677,26 +5499,6 @@
       ]
     },
     {
-      "article_id": "3c4e17f726ee",
-      "title": "Trabzonspor’a Danilo’dan kötü haber! - Ajansspor",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMDRtUTJNMnRKVWtmTWQtN2NWWVYtZFVEV1RMdTl5RUFVaUstNGZheHEwVkJnUi1hbUZBU0RmQm14aXRqOTlpYm5veXJwaHBBcUFhNTA0WXY5emZZRFZxMHhpeUxlN2lrdERuR0FpeVM0Z2xCR1lv?oc=5",
-      "source": "Ajansspor",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T06:35:13+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Trabzonspor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Trabzonspor"
-      ]
-    },
-    {
       "article_id": "0a579b16a786",
       "title": "Trabzonspor’da Danilo Transferinde Kritik Viraj! Selim Manav Son Gelişmeyi Açıkladı - Taka Gazete",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVhxZUgtTldUVUxlVWItWWNHVWV3N3lndHVZSUR3blphMmh6N2Q4U0dMR25ET2J1eXVYN0I2d1dPTnBWbm5xVVZGM3JrU2FzVWQ5Nnh0LXBNMDBaX1k4RmNXY28tUkM5SkkyU2k4bXkyQjRrdHI3bmpHM2tGLW8xc2h1Q2ZtN2gyMVc3ZHV2djlYYTBDT3VPd1U1X0pCUXhXM05sSi1ZZ2JUU0FyeU1JOQ?oc=5",
@@ -4737,12 +5539,12 @@
       ]
     },
     {
-      "article_id": "6e23b73a7674",
-      "title": "Fenerbahçe'den forvete Kaio Jorge bombası! Rakam belli oldu, Cruzeiro kararını çoktan vermiş - NTVSpor",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUnZRQUQ1SnBMd1g2Ui1BN0w2b3ZYVGw3bHdKRVJ5SGxSTmQ2V3pSX21qaVRVN1RUck5GODIzRDJyblFtcTluTG5paXlyT0VheHhEU1BpczVlYi1jN0daVEhfNU9fbkJlUUtCNTZmdXJFc0NseFk5SHhNQVNUeWFlVV9EcXBYcXZWNEUybnNKcDFHUXpXaVdDTG5XRVlVdEJNaG5HdzhpbEI0UnhSMzRzWjlPR2hnMzBLb2p5MTc5YmVzYWZBS1c1MGVQeFQtRlXSAdQBQVVfeXFMUEk2TTdBR2d3Mmd1NERyekQyOUNBSzk0UU5idWE4MXUzbDVuR2NoYjVDaFVWejNleVNkNlZJbnB0ZUpKQUphTVBCQlZpVXRXZUJ4aDN6Qmp3NzRqRGNvdzZieklaLXhBRHRyYlBWblRMbjlMNThBdVExVTktaVhNX0Z1WWdmZzJDbmc0T1FySmRaTXJod2QxZlk2NnBzVHRBY1ZRSFVTbGEyQ0dIZklMc3pDcGpHdDhZOGlRd3pKSm0zZEFQenZCV3NTdGlFQkpUR0hqN1A?oc=5",
-      "source": "NTVSpor",
+      "article_id": "26086b58bb7e",
+      "title": "Fenerbahçe'nin gündemindeki Jorge'nin maliyeti el yakıyor: Transferde rakipler de güçlü - GZT",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLURmMTJYWGY4eGhPNnkyclg1U2tseloyR1h3aC1zVV91YzdYcDk1d0p4ZHNMZGZubmN5b2tiNGVZbUxzMDBsaWZIMVY1dkdQNllodlN0Skw1WXVvNXBZRFVmcVVnWXpiaXhwTGxSa1JveVNoVU8wWFpra01uRXFfYk4zOS1lemY1eENBMTNBVGVyQlFETlR1eTltN1FLczYtUUptaTAxdXpWdkljUU84Nm54ZUhQVUhqYkVQT2M1Q3RTcUlaNUY5RlBNS0NyLW12ekVTbWtsX3plX2EwQVgw?oc=5",
+      "source": "GZT",
       "source_type": "google_news",
-      "published_at": "2026-12-27T06:06:33+00:00",
+      "published_at": "2026-12-27T06:07:35+00:00",
       "categories": [
         "transfer"
       ],
@@ -4757,23 +5559,43 @@
       ]
     },
     {
-      "article_id": "f558e93a6e10",
-      "title": "Beşiktaş, Hadj Moussa transferi için Feyenoord'la görüşmelere başlıyor: İşte Cezayirli yıldız için istenen rakam - Haber Global",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNnlPVTYxNGp5WnVOYlVkX216RWFWVlVhMzJOeW1kTkR2ZUdoLVBMWUFXdjY2N2VLOEdJY0x0YnpPczZYbDRNbDhIM1FLM0dSck9RYWptZm9LMTVqSjU4SGhaTy1RNXA0QUs4c0xyMEVPbXVJcGNia21NZW5PdnQ3VXpJak5yZmtYNXZvM0FtNE9uQmNCb0VVQ0xZWkNhdGFDSnkyc3FscUgxOTluZE85WjliWmlKVC1ZS1doMTJaMDFoMGgzU0EwQjZoRG9BYWt0d2x5dmRqUHJNQ05qR2c?oc=5",
-      "source": "Haber Global",
+      "article_id": "f36fcd45388a",
+      "title": "Matvey Kislyak, Galatasaray'ı istiyor! - Sporx.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SLVhscWhJSEtYQUF1ZE15SzJVTFBQQ2tCVm4tTkxnRzdLakNJZUpNM2czSF9YTkhFZS1GczJWMUtVano4UTl2UXBVZU5ldGFMbkNaN0xPOGJxUDJEc0Z4OUd4VFFycDhoZ2ZuMDktNmRzSlV2azMxMDFqQ3lBWFHSAYIBQVVfeXFMTTBncVJ2NlNyaGxJSTdmMTM3Q1k2TTZibzZoUVpmM1dER05nZmh3LU1OT3lWT0tLMHhleldpeFpkRldtNHpPbUlLZDNiOEtiSmdvUEFNS0xyV2ppTzE2ZHJfYy0zZzVaTHItZW9ZZHNVSDNZYzFrM1pFRlhNWV9kbXFaZw?oc=5",
+      "source": "Sporx.com",
       "source_type": "google_news",
-      "published_at": "2026-12-27T06:00:00+00:00",
+      "published_at": "2026-12-27T06:07:00+00:00",
       "categories": [
         "transfer"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Beşiktaş",
+        "Galatasaray",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Beşiktaş"
+        "Galatasaray"
+      ]
+    },
+    {
+      "article_id": "609e64663271",
+      "title": "Trabzonspor'un uzun süredir takip ettiği orta saha Süper Lig yolunda! - Haber61",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3dITWxVUUx5NWFYem1KYlhjM0diQWEtLTNaTm1nTDdMek1WRHdQdnRtcUVBeHZMZDVValFjQmJUSU1ydC1wSWhEejJKaVRTZjdaVWE1Wm44T3UxVFFJSktQaUpiel9xRFY0NDJHS3ViXzhtaFJwS3U0c00zTEFxYk9BNzc2dmhaSE5KUWs3UWdyMzlXS0lSNUYzaWdzcEE4LWxfR3MwYzJicDNvQUZYcw?oc=5",
+      "source": "Haber61",
+      "source_type": "google_news",
+      "published_at": "2026-12-27T05:56:51+00:00",
+      "categories": [
+        "transfer"
+      ],
+      "super_lig_relevant": true,
+      "summary_tr": "",
+      "tags": [
+        "Trabzonspor",
+        "transfer"
+      ],
+      "mentioned_clubs": [
+        "Trabzonspor"
       ]
     },
     {
@@ -4861,24 +5683,22 @@
       ]
     },
     {
-      "article_id": "2a23d13a3689",
-      "title": "Galatasaray, Fenerbahçe'den transfer yapıyor! Bedava sürprizi - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzdtMGZjLXJab3A3bm5KZnVWUVNwZ3dBUXZQbmVsSUJqdDJXT0hPcVQ5ZWFMQlZlRE80MnZIVHFkdXkzUVFPaEtLUkNEZkRRaURvRlBRcHh6X2ppcEo4OGxTRWp2SVRpeWRIZ2d2bjNRMG5TLU5KUDVocnpYamFIVlRPS1FGMkF4WExCdi13Uk1OcHI1UXZfNUpxSGVuVHpSSlJLZWVqQWk?oc=5",
-      "source": "Hürriyet",
+      "article_id": "82b4b768c1be",
+      "title": "Fenerbahçe'de tam 8 yolcu: İsim isim ortaya çıktı - Sözcü Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1hfZkVxdkVFZzM5MGFHZ2x4TGJ2WHhjd3FSMUF2X1ppeUZLempxbXJVdWViRWdQQ2ZpdEFDbk5Cb1JJZW1saGVic3AtblZlb2JnNklWNFN3Sl85LWlTM2pOdGZGZkVGcTBYV2NQOGZKMGtkZlRiS3NZRkxNTkZoQnJWeHp1LS0x?oc=5",
+      "source": "Sözcü Gazetesi",
       "source_type": "google_news",
-      "published_at": "2026-12-27T05:05:22+00:00",
+      "published_at": "2026-12-27T05:19:27+00:00",
       "categories": [
         "transfer"
       ],
       "super_lig_relevant": true,
       "summary_tr": "",
       "tags": [
-        "Galatasaray",
         "Fenerbahçe",
         "transfer"
       ],
       "mentioned_clubs": [
-        "Galatasaray",
         "Fenerbahçe"
       ]
     },
@@ -4903,23 +5723,6 @@
         "Galatasaray",
         "Fenerbahçe"
       ]
-    },
-    {
-      "article_id": "ff81a32fd885",
-      "title": "Yeni transferler ligi sırtladı! - Duhuliye",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vZUdqM254R09ja05PU0YwODBaal84WnNDMzAxZktBWXluZTF3ZXkxbW0tSkxQZnB5LThzUFBMdmdGazU2VUdIaHdTaWRlZGJseFMzUThEUUZGQVItbUFQNElvOEhGcUlUTGNzN25mdVJ2SDNINFdB0gF8QVVfeXFMTzJQeHctUG9fLVZCUVlVR3hpalZjWkhpbEQzeUNIUV9pb1d0YkZKZjZacl9aRjI5WlRIRGlEYm5TTTItT2hONG1sNHJUXzJ6TnBnQUdiNVh3V0dPeGpVdndjTERRZUdGQnItRS1tendmbGRaMHlkdmpZaXZJZA?oc=5",
-      "source": "Duhuliye",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T04:42:18+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
     },
     {
       "article_id": "5806bac9890d",
@@ -4956,794 +5759,6 @@
       "tags": [
         "Fenerbahçe",
         "general"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "8136158c2a78",
-      "title": "Beşiktaş'ta Milenkovic için bonservis engeli! - Beşiktaş - Spor Haberleri - Milliyet",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmVNS2h2VjNuRl9NMFBTVVljRjM0TU1ld2luZXFhUFFpLW5BLUhqT1JDTGR4bVQ5QVc5bUx0RmJmZWdqSTUwVmJkNllleUJBV0lQUHdJRkRwMDFkLXJlYnpzc1dIa0hyVE4xT0l1ZDExSFRJTlQ0QlJvMkxhV05UOEFob2swSVRGamtuV2FhVQ?oc=5",
-      "source": "Milliyet",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T04:00:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş"
-      ]
-    },
-    {
-      "article_id": "66983eda28f8",
-      "title": "Galatasaray'ın Kislyak transferi için kozu Batrakov! - Galatasaray - Spor Haberleri - Milliyet",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW9fOTM2bGlGRFVVcExVSlRDUndMMjZtTHRMT3ZVblZ2S2hKQzdwYWZkaVlCY2R4aFRCT1E4Y2F4MzFNMUdlcTZVcWRBLVdpR0NGN3dJWC0zVmhGZ2Q4a2E5eEVjcE04dl9lUUpmN1F3SHk3c3h5RHVnaFdfSFI2OXhBLTRFamZsaWNuaUxvRWlKSXM1bFRIaA?oc=5",
-      "source": "Milliyet",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T04:00:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "3271efa5a38f",
-      "title": "Fenerbahçe'de 1 numara Sörloth! Ödeme planları masada - Fanatik",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0E3cERGUWhFTkhxSndEelNjdVlNck95RjZDS3l6T1FBTVd2MzNtT3JMdTFNQ1NlWWhuUHFMSm1wS0dzNWpTUWN1MmltWGlIZGhRUmhJTjhuNklVTGFSaXR4ajZqMk1Md24xQ0hMS0N3Q0RxOWQ5ejRwMTJCeGpwdTVZbEtlNzBwX3FNQ19FTUZwVXJPUDN3djNTb0JRc0tweWJXc1NUcw?oc=5",
-      "source": "Fanatik",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:59:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "c4a71dbcac6c",
-      "title": "Trabzonspor'da transferde sıcak gelişme! Scott McTominay... - Fotomaç",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sQnN4b0pScjN0Sk1tQTNPQUJYLVFCU21PUENlTkF3dG9XcnMyZ2NhV29vcUtyLUhXOHN6NHNMbVJLMjZBZWVNX3JOWHpVSmVjb0VRUkhWZG9SNWZ1QVUzbHdKZXZEaGZGN1RpLXhkX2ViaWpqOXk3RNIBfkFVX3lxTE8teVdQeG1IVVd6Rkl5S1JVV21RSnk1dmoxUmowWktHYTdGNzNMckYyNFFoRjhEODdnTW83SXB0Si1YMC05b25rUFMzSkx1cWtXcXNabmZjazFFUjMtaHpHOVctT2ZGcjUwVF9JSEhPS2RxTF93MVZVQXBBcW5NZw?oc=5",
-      "source": "Fotomaç",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:50:27+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Trabzonspor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Trabzonspor"
-      ]
-    },
-    {
-      "article_id": "54b67b84dde0",
-      "title": "Bünyamin Samsunspor’a - Fotomaç",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vT3pZejIxRmpqcWkxN3lWejVhR1pOancxTk1NMmYwcmZXRXhsZ1RRS01pSzlZVmZ4NVIzNUp0MFA2RlJyVnplY2N5OFNSYzVsTzNSOFFrd3QtU3pvNjZSMzZXTEhRRkxpeHhCZEdnVWtiRzR2VGhjVNIBfkFVX3lxTE5BWGR0LUpvb3R5cV9RaTljZlBIUE1LM0NUTGNqQVkyQTNNWDA4VmF6dFlzeVN0UDFxZnJiQlR1OVg1TTE0VGtGSXJQZ2h5R2tuSkJMUWhUTlEtSHFvTHZwRTdubTJ4cTFYRVdkaHlCa2NCRVZ2Q282UVdBYnptZw?oc=5",
-      "source": "Fotomaç",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:50:27+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Samsunspor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Samsunspor"
-      ]
-    },
-    {
-      "article_id": "45d231498dde",
-      "title": "Kozlowski atağı - Fotomaç",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01SUpLa0dwM3JFNTZBWENOOVF0MFRxVFZnbWl0MS1PMmxTUjh6eUl5OUJKZDFKZmJnOFRiVnFTdzkzVjFQQkRPdFdCMzN3dHFnQWk3SnlrVnFDS0tFUC11aHc1bm5oNUZHZEpGZXdvcFV1Z9IBd0FVX3lxTE11S3VBUWY4eTFvV1ZabjRBQ0hjc0laWUZ3YnJTNmkwb0hseVczc0w1UHhBTXFZaUNhMm8zSmp5ekVCcWFva2lyZXd1NmgxZi02X2Y2cEZsUENkWGlFakhad0NVRmpVcU5DOTZKelRtNG1CNmw5X2gw?oc=5",
-      "source": "Fotomaç",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:50:27+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "c2c7671c7978",
-      "title": "Göztepe’de ayrılık rüzgarı esecek - Yeni Asır",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGdES0FHTFltUzcxWDUyd3R1VnJyZDE3NkZvYUZtM0ZWcGhQaGZpd05rUEUtYlhoamlzdkNPQ2hKV084eDBXaGc3QWQxRjVGRHdnaXZSdF9wMDdvLW5xZ2RObHA0T2hRdjg5cXhhaDJ6LWhrUEF0QzdmeTNwZXVWeXpR?oc=5",
-      "source": "Yeni Asır",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:50:18+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Göztepe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Göztepe"
-      ]
-    },
-    {
-      "article_id": "cb9ffb0ecc12",
-      "title": "Beşiktaş'ın sağ kanat hedefi Carlos Forbs! Guardiola ona hayran kalmıştı - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHowZENyRGZpbzczZW1pU2lfY054LThRb1FxdjhCSDlQYnJDR3pVekFSZjBFR0kxOE1VT0NMdUh0VlpjT3huSU11eWZabVhxUWFDNzJLNXlBRThrZi0ta2tZanpqMXZRb09fN2lNMHhHOHd2dWk0dXRnZ0t2c1VjVms1TFpkaDRIUy04S3ZjdWh1NmVxQ3hENVlQY0ViSWdvRGx1RTRYbW1pcXpzRXFBZzVRb3FVd9IBuwFBVV95cUxNeEVkcnBiMHhGXzRBVGI1OWVrNHE5ekREa1VnRWNZZ181SHVpTUY3bXdjNXItRDRHTVZwUmNoNEpKVlcxT08zbDhYd1dZMXpwZlRQRTRDejdYLU9STU13NGdjdUNOUU16b1M4YTdaZUFNXzFLN1lUTHdQeEUyV3JOdFBNVUpWbjl6STJvSGRtMTJyZTZuODdkLVdJTFpQRFRrblFhSHNmTWVsRXFrcHlVTmpGZkdxRlR3ZGNV?oc=5",
-      "source": "A Spor",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:40:52+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş"
-      ]
-    },
-    {
-      "article_id": "64d6de6ae180",
-      "title": "Fenerbahçe yeni golcüsünü Norveç'te buldu! Bonservisi dudak uçuklattı - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa25wLXVNWC02OWE5LWEtOXVudE9sNWxUQTdWc05WNHJpaTFTdGJYMTJxLWdnLWF5QzFXcE1weTdjNEJXYmsyby13NUZRcXl5LUlLNG1vSmtMbUhIR0dTZlRLVVlfemNteHljTWRqOUptWGJaREVyQmpnNTBaSU0wZVFLSEpHR3A2NW85WnFMem4zWU1tSE01STRTaGxjRnAzZDVMbzVNc0I1akg0TGZHZkt6NE7SAboBQVVfeXFMTndDMGpOalA1d3U5OGUyRFpFdnJIWHliN3JEVnRndVBCaXJMQm9OaXJvb2doLWZRekJmSW8wOWE0MXN1T2JobTlaQ0cxUGYtYm54bTg0UlQ2eUVFd3BEcVNlLTBaMDRQN0RnNjM0U0ZNaFlUbnctdmJldGhrWkl0WjdRRzdDT2FoVjZjQWx3cmVmOHNuSlJjbWRJQnozc080WTBJLUN4LUVUeUF1cFZ3VjdiU3RYSGowSnJB?oc=5",
-      "source": "A Spor",
-      "source_type": "google_news",
-      "published_at": "2026-12-27T03:40:52+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "d3d815976a4a",
-      "title": "Hoca kovmakta Avrupa’da üstümüze yok! Teknik direktör değirmeniyiz - Türkiye Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2RmZkNrNzBBNm1lb1Q3YllNNFZMUnRLZ1BnSVNfMU5zVXN1NjQtWTNiTkJ3WGt5X3VxeHpfeE00UXkwQ05DSW4zMjJ3MjdReDJhOWROaElPMkhxSzdKQzkzcDctX255X1IyUnU3RTdLTHZjVzIyU19famlDYXVFTkJnX0lTeXBySTF4MEwteWZoMjRTUElZLUhRQVpITkp1TXpicWFUM2VwZWJDWGcxdTRR?oc=5",
-      "source": "Türkiye Gazetesi",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T23:01:10+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "26b23657ae78",
-      "title": "Pazarspor'da ikinci yarı hazırlıkları başladı! 4 ayrılık, 3 transfer geliyor - Çay Haber",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFBWaHNlY2NlUUp2dWtGWnNWSm1xUHp2LWhkSV94amdsVmRDVUw2WmlNNW81WmZqclBVTkx4eHo1NU03ODdEamR0d1hQX0lUVGlNSG1MNzhpUXg3b2pnRnNfWU1PTVJFUURsNjYzeW9uVjhITlRZTUlWdDZGbWFVT0dQRmxhWGpUdmZHMWZ3bHZoVGZUVkt6dWlXWmdBUjA?oc=5",
-      "source": "Çay Haber",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T22:15:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "bda16b64a48d",
-      "title": "Beşiktaş Fuzul evinde galip geldi!",
-      "link": "https://www.haberturk.com/spor/besiktas-fuzul-101-biotekno-korfez-basket-87-mac-sonucu-3938070",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T22:07:39+00:00",
-      "categories": [
-        "general"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "general"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş"
-      ]
-    },
-    {
-      "article_id": "da7addba2459",
-      "title": "Amedspor’da muhteşem üçlü harekete geçti - Amida Haber",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVFVIY21EWnVCNGhCLUx1QndwbDBqRVlZYzRXMzNZYjNLcXRwSUY0RlRxeWZBVzB2ZVdKVFR1UzIwZDVLV3Q4QVpHSWFtOUFORWlJQU5sZGlLemxuOFp4MFpLOWRmbUhmUHAyTnRWYkE2Y3BGeHFoT183ZjJURkFtZ2FkOFRhUQ?oc=5",
-      "source": "Amida Haber",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T21:33:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "5dd9c164142f",
-      "title": "Beşiktaş'tan Politano hamlesi!",
-      "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T20:47:51+00:00",
-      "categories": [
-        "transfer",
-        "lineup"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "transfer",
-        "lineup"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş"
-      ]
-    },
-    {
-      "article_id": "3f886465f729",
-      "title": "Eyüpspor, Lille’in genç yeteneği Ramses Imbondo ile anlaştı - Eyüpsultan Haber",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRXZ0UnRiOWJCTzRfNks3QkJuR1VNbmE5R3k1dTkwellTaHRIdGg1bEwtWmR1ZklBa1hBR0Ewakw3SjhldWJJaVV1QjhMLTVaeWxhQnFOc2JsVHRWYWlJSkxVQTBFVEF3dm1wUWtISjlKdVBmNHdvSnFNbTRxUnhxNkxxVlpkWk5LVEpWTGthaHJaN0tJeVZ0aWJJaw?oc=5",
-      "source": "Eyüpsultan Haber",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T20:27:57+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Eyüpspor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Eyüpspor"
-      ]
-    },
-    {
-      "article_id": "aa7758bd8362",
-      "title": "Paul Onuachu Galatasaray transferi: Yönetim Onuachu'yu takip ediyor | GS transfer listesi | Futbol Haberleri - GZT",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeS1Ea3ZmYWQtN2gxZkVyeF95X3ZOQ2tOZDljc09lY20tMFRkbmU5RFptUEFIVFJtS2UxanNjMWs5TUlHaVVkaHBnbVFqU1BOaFFNcUJaNFQtUnFYY0ZRUm4tVzBxOVpyLXNPTFJtNGpockdhUnVuVWVtemNDbmNnTmpVUi1IT3Z4SGg2VENrbklma0U0aU1rSktSLWVjc0hQU3Z4Q1NmS3pCM2kwcXIyeVBjLTBiQnBnMGc?oc=5",
-      "source": "GZT",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T20:06:16+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "4c4117a32ecb",
-      "title": "Fenerbahçe Romulo'yu alacak mı, Brezilyalı golcünün Leipzig performansı nasıl, transfer bedeli ne kadar? - Güneydoğu Ekspres",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNHVuRnJoM1A3dTZNNlRtOUFrdXdKRUJjcXhrMGJNR1N3VkQ4VFpESWkzakREMnNWVW9hRHRZTkUtMXNJMW43Vi1MZzZnM1pmREZDN2hWTGZJcDlkcXM1TERxYV82V0FhWlVMb0x6Rkx6TGFEb21jUFFiQ0d2Znc2TzJjaVFZa1kwWHltZXRCdEVwcVRobk1xNmcxSU9RUXU3dmRMVkF4Sno0VTg0N1dxV25LOW9WV0JZSTcxX2FsN05Ja2JVRmp3LUtsOEtaZw?oc=5",
-      "source": "Güneydoğu Ekspres",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T19:59:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "55257cb348e7",
-      "title": "Ara transfer dönemi kaç gün sürecek? 2027 kış transfer takvimi nasıl? Süper Lig'de transferler ne zaman yapılacak? - Güneydoğu Ekspres",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcXM4V0tMUE1tTFRNNVdtTzJwNm82VUNNWExRd3BfRzEtaXp3d25ZMlNURFluTWtXZ0F6ajRvenFFMGY2N1ZiSjU5a2hnNDlMT3FKbXA4emhCanBSRWNyR1U2YnJPT3AzeUtoZktscnJPSy1YWVpPZTM5bTRTa2FYVHVybTUxVm93cG1vc3VQek14bUdmcmJHVlpqb3Y3ekxlZzJnVXVaUGVMU2xSM1hGZFFlRkdZbjRKcWRaMGZ1aFVlcHNCNVlqRkhPQUExZVpnQnJLV0VpZXY3Vnc?oc=5",
-      "source": "Güneydoğu Ekspres",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T19:47:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "5b85ccc85496",
-      "title": "Galatasaray Madeş Mobilya, Spor Toto'ya takılmadı!",
-      "link": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/galatasaray-mades-mobilya-spor-totoya-takilmadi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T22:29:18+03:00",
-      "categories": [
-        "general"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "general"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "9b07e62e0beb",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.haberturk.com/spor/kayserispor-teknik-direktor-omer-erdogan-ile-prensipte-anlasti-3938082",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T19:06:56+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Kayserispor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Kayserispor"
-      ]
-    },
-    {
-      "article_id": "ace9fbc85d58",
-      "title": "Trabzonspor’un Transfer Listesinde Kimler Var? İşte Fırtına’nın Transfer Listesi... - A Spor - A Spor",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXVPYm5Cckx3ZVFFa1JIRGxhdHJQZ3pZdmQ0TkIzZVhvNGNscU1wSVZlblJXX1dhWU5pY0xvbUdwbmREbE5JbDBENkpNSnJoT3dGQ1dHRndaTjhDSHpidkZwWFZKcTFEMlFDM1ZGSjlIT3l0czJIRktIQ2pJLWlVVUhzMkNwZmctNkhYQU9XWXFJSU4yWG9pMnlGQ19Ra2tOSmU0SW1XVnRwSTJQN3VwSFVWeUU3RmNHNlJKVjNfZFhVTEMxREQ3QtIBzgFBVV95cUxOX2kxOE5fMDR6cnVwVWRaTEdzVmhNRUF3YzRzNjByQXlnRV9iSmc2OTh0cEN4S3k4RmJGSUpKYTZ6Wm52QmhzTkJyempEWmFXTU04MXRDVVdnWjNhN3RzZ0FYSk5PUkw3ZXFYejA2bmp2aVpuckg0WHRGaEFaajRiLXBBQml5TWU3VmNCWkp0UUM5ZDdNWXA5VUtqSHlNSGMyTUs4TmRzbkxhLThIbUhKSUpUQXVqX1BRLXlmbks2UjlFSEN6SG9GdHFpaWdfQQ?oc=5",
-      "source": "A Spor",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T18:58:26+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Trabzonspor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Trabzonspor"
-      ]
-    },
-    {
-      "article_id": "f3389c3c90e5",
-      "title": "Göztepe ISONEM, Ahmet Kandemir ile anlaştı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/goztepe-isonem-ahmet-kandemir-ile-anlasti",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T21:42:07+03:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Göztepe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Göztepe"
-      ]
-    },
-    {
-      "article_id": "afc09dcbd237",
-      "title": "Süper Lig'in 16 haftasında 9 takım teknik direktör değiştirdi - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Yd3NlNUF6OE1vMzJJYXZQclVmeUpxTDJkUFJCRTZQVHFkTTF0VmdqcGE5V2V6TDN6WlF4N3JCUk1OamhsNE8wRXIyNUVDaTVzZFYydGF6OA?oc=5",
-      "source": "懂球帝",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T18:19:11+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "014610398fe9",
-      "title": "Kayserispor Ömer Erdoğan ile anlaştı!",
-      "link": "https://www.hurriyet.com.tr/sporarena/kayserispor-omer-erdogan-ile-anlasti-43428203",
-      "source": "Hürriyet Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T18:12:38+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Kayserispor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Kayserispor"
-      ]
-    },
-    {
-      "article_id": "c723236125e5",
-      "title": "Fenerbahçe Lukaku'nun yerine Süper Lig'in eski yıldız golcüsünü alıyor - Nefes Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9vd2Q4dk82UjFLMldlZkZIWmFsZm9KNDlmeXJoMEJIeUQwb1RsYmE3Z1YzaHBkbXZBVWk2SEhIVng3djdQR01SWkstVGp1YklqR1RuN3JoWWNGX1l3dENMSHNCV1dnNkpLeVdKclZVY0hBUGhieXlDdUhHajIwQTNlOTRNWWNCWjdxZW5kNWs4UV91Z1p2eGw4SDJ4OEhlT0E?oc=5",
-      "source": "Nefes Gazetesi",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T18:07:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "024addbdf06d",
-      "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T21:01:52+03:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Kayserispor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Kayserispor"
-      ]
-    },
-    {
-      "article_id": "a2db6c2b811f",
-      "title": "Galatasaray için Paul Onuachu iddiası!",
-      "link": "https://www.hurriyet.com.tr/sporarena/galatasaray-icin-paul-onuachu-iddiasi-43428193",
-      "source": "Hürriyet Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T17:54:44+00:00",
-      "categories": [
-        "lineup"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "Trabzonspor",
-        "lineup"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray",
-        "Trabzonspor"
-      ]
-    },
-    {
-      "article_id": "6415c6adb955",
-      "title": "Galatasaray için Paul Onuachu iddiası! - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0JQaDIyUzdkUVBITHJ5OHdEdUozbElwVGZhcG5hampjTzlib2hSTlVwOGFLOEpGcjBjOWh6NnVpUDMzRkotWTkzOXQ1SWh6bV9vQVdZR0hSWjZBODdlSXVkZC1BLUlhYlFmcDlHNDJhU1NiSlRtTFJnRlQ1NE5YbENiZFUzem92cTc0Qw?oc=5",
-      "source": "Hürriyet",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T17:54:44+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "5c9ca898c2fd",
-      "title": "Taraftar transfer sandı: 3 kulüpten benzer paylaşım - Odatv",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUJDeXQ2Qm5BYW5qMEdQeWg3bHdCS2lSWkZxdjRSNVA2bzNvdnhYSU43Rk1Ld1duYnRqeFJlY3M1YTdKeE5HUU9jTFQxZDdjRzhNWnlkakIzc3BHemxrNWNmeXV1NU1vOG5IbHVWRi1NUXB2eDdBTVhpenNMOW1LWWljcUlSMXVKRENrMURJZDE?oc=5",
-      "source": "Odatv",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T17:51:48+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "f83f7bac71fa",
-      "title": "Fenerbahçe’nin radarına Uğur Kaan Yıldız girdi! Transferde 2 milyon avro iddiası - Çağdaş Kocaeli Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmZRUUJ4Z0x2TXJJYTNNRUZfRm1tMjN0VUQ2eGM2eVNvRl9VNFUwZ3V4ZzBZOHNhREktVWVwVkxTY2R5WWliOEpYdHJPckhmOEI4dThKeEEyR0R2bkxNd0hBanc0dUIwcV9hRUhaTnNULWZKcm5XTTJxc2FJODlWUkZSS0FiLUdpY29WMDRKMEdRY1BsYko5LVh1MUUxVmFGUDM2cUc0ONIBrAFBVV95cUxQVTM5VHQwMUpaTVoyWmpfM2xWYXFaYXQ2eGN3cWZxYzgxQ3I2a05tYkhhQkFCN2h5dUVEX1p6YjBRYk56eDc2Rlh3ZmdfbnZMZFFERThSSGFIR3pnZko4VDAzYzZieVNHamI1M21BNlFJY3RuNXJER045X0xacTZVYmtsa0NodmNndjNSbVhhbmc4MkdiaWZxMVhMWWRSRXl2VDBNalRhaS1GVXRI?oc=5",
-      "source": "Çağdaş Kocaeli Gazetesi",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T17:48:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "90cb6af974c2",
-      "title": "3 büyüklerden peş peşe paylaşımlar! Beşiktaş, Galatasaray ve Fenerbahçe'nin mesajı ortaya çıktı",
-      "link": "https://www.hurriyet.com.tr/sporarena/3-buyuklerden-pes-pese-paylasimlar-besiktas-galatasaray-ve-fenerbahcenin-mesaji-ortaya-cikti-43428184",
-      "source": "Hürriyet Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T17:36:34+00:00",
-      "categories": [
-        "general"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "Galatasaray",
-        "Fenerbahçe",
-        "general"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş",
-        "Galatasaray",
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "fb83e6272b54",
-      "title": "Beşiktaş ile G.Saray, Salas için yarışta!",
-      "link": "https://www.haberturk.com/spor/foto/besiktas-ve-galatasaray-kike-salas-i-istiyor-3938066",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T17:26:03+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "Galatasaray",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş",
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "e42b7554cf77",
-      "title": "Beşiktaş Fuzul evinde 101 sayı atarak kazandı!",
-      "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/26/besiktas-fuzul-evinde-101-sayi-atarak-kazandi",
-      "source": "Sabah Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T20:25:06+03:00",
-      "categories": [
-        "general"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Beşiktaş",
-        "general"
-      ],
-      "mentioned_clubs": [
-        "Beşiktaş"
-      ]
-    },
-    {
-      "article_id": "613836bd02fe",
-      "title": "Süper Lig'in en istikrarlı teknik direktörleri: Görev süresi 1 yılı geçen 6 isim var - Yeniçağ Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFhiSkhQNTBZaWQtMU5hNm9pVmR3TFk1X1JGMU43MGt2RUlQMmpnYXdlaVlmRE5ROElNSlBGVlhOcWk0bDE0ZUJfZlk3WEt5YlBPLU1YOXZYLXlhblpMT3QtMnZWWktKWWF0emVFNmNKb3hMXzJlY0h0T0RyekMtUkVUQzY3SVVqMDdneFM2eXBZVC1ZSXE1cEZxdzR2UkN1Vkp2MjRRWG5UeXZzSHd0TW5LNHZ5bFdxdzJ2LWlieVU5V01oS2c?oc=5",
-      "source": "Yeniçağ Gazetesi",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T16:56:45+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "transfer"
-      ],
-      "mentioned_clubs": []
-    },
-    {
-      "article_id": "65c460777828",
-      "title": "Galatasaray dan sürpriz transfer hamlesi Rota Arjantin - beinsports.com.tr",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONFZlMjd2RUY3NVBKamM5Q2ZnRHJhanVpZnhyNU9WYUxmXy05ZDJCVVIzcXJ1WElDb0tkS3dId3hnVko5U21FLVVTNGtoeHRFc2duLXQ0SkRtR21QV2ZMMmNnb1U2QjBWaFpzZ0ItZ1FhZklXNEtFaWpaRUU4MVJIRXBTOHdDNFI1N1FUd1pR0gGWAUFVX3lxTE81OWg2dlczaFlfREFlU0l3RDloUEZ5NVhWWE5rZ1ZDUlpvRTd4Zl8wN1JaNENJZXJpbWsxaFdpLXpsWlpia2NFVThKSDlzRWNKcUJaX0tQV0xfWTYyeDlLTG9IbUVGMG93OGJObHNQaHhXQ1NfSDQ1YmxFNDhJM1A3RF9GWU1FdjVRRmQ5VG9vQ1ZoMHRXdw?oc=5",
-      "source": "beinsports.com.tr",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T16:29:41+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "9ff82ae6b50d",
-      "title": "Kocaelispor transfer dönemi: Durul “bir iki transfer olabilir” - İşte Kocaeli",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hOG56aVpJQmQ1ZUpiMTNHOWpqSlQwMG5reUUyV3Z3M0YzaGZvdDRMaG5MWUdoMV9XbzBmUXVycER6X3BzWTFBanExYzFNZ25QS3JscEljRWpGZlRuSklsQnkwUFJoQXdBcm5KSzB1UW40Tm03eHl6M2ZhY9IBgwFBVV95cUxQSGIwNEhXRFR6QUpEZ3lkaVFoTnlYSEE2Mk9mYkVCOGVnNHBsUC1kNTNCZ2ZXQjlYLVBiRkF4NkloY2FOcExqbXY1dWZlMXhUTXJwZEs5QUhhVGt6bWtlaGhoRHBSbzJEOEREOGxNZ0pTNlJQdzZ3VHcwVU1fMEhBXzN3MA?oc=5",
-      "source": "İşte Kocaeli",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T16:27:09+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Kocaelispor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Kocaelispor"
-      ]
-    },
-    {
-      "article_id": "83ec0bbb72f0",
-      "title": "Samsunspor'un Transfer Teklifi Sonrası Mendy'nin Kararı - HaberTS",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOak1HdDJuX2tmQS1JTkQ5ZXhJUjhXYkNZeHQzVUVJZVJCMnByZ0Fvakh6ZEF4bG9CNE5zRUpqUVJfTnhsV29aMlJxa0poc21CcTV2UWRNMFRzenNlZ1UzaXpWX25BWmd2ZkJGai02emdpMWJucXhDSG9KSFZCckY3RzVfVQ?oc=5",
-      "source": "HaberTS",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T16:15:00+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Samsunspor",
-        "transfer"
-      ],
-      "mentioned_clubs": [
-        "Samsunspor"
-      ]
-    },
-    {
-      "article_id": "f19dafe4c877",
-      "title": "Galatasaray, Türk Telekom'a geçit vermedi!",
-      "link": "https://www.haberturk.com/spor/galatasaray-mct-technic-87-turk-telekom-75-mac-sonucu-3938057",
-      "source": "Haberturk Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T15:56:08+00:00",
-      "categories": [
-        "general"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Galatasaray",
-        "general"
-      ],
-      "mentioned_clubs": [
-        "Galatasaray"
-      ]
-    },
-    {
-      "article_id": "0ee28f3e5379",
-      "title": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti",
-      "link": "https://www.hurriyet.com.tr/sporarena/lukaku-fenerbahceden-ayrilmayi-planliyor-ispanyol-kulubu-harekete-gecti-43428104",
-      "source": "Hürriyet Spor",
-      "source_type": "rss",
-      "published_at": "2026-12-26T15:38:08+00:00",
-      "categories": [
-        "transfer",
-        "lineup"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer",
-        "lineup"
-      ],
-      "mentioned_clubs": [
-        "Fenerbahçe"
-      ]
-    },
-    {
-      "article_id": "5053a5678293",
-      "title": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGhxVGJGVVhHVk11X2NuRDZ1WGk2VjFHekNsZHV3YUpCSXVpNVlpdDlvd3pxSDdaekZJaFBNcXN2TExxWGpuM0xvQnNLTkpVakFodnItZzdVeHo2R1RzdlRKNmVFdDhvcmJaeTM4MkhybUNaUUhTM2hwbUxvTHNmbi1nWWVmVkNxVU12bFJaMXZsNUF1THRVYlJQeldKdFhhWi02TVhjNGlSZ1lGald3aHY3c2NEeFFkRlE?oc=5",
-      "source": "Hürriyet",
-      "source_type": "google_news",
-      "published_at": "2026-12-26T15:38:08+00:00",
-      "categories": [
-        "transfer"
-      ],
-      "super_lig_relevant": true,
-      "summary_tr": "",
-      "tags": [
-        "Fenerbahçe",
-        "transfer"
       ],
       "mentioned_clubs": [
         "Fenerbahçe"
