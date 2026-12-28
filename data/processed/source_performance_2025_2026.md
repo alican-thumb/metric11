@@ -1,6 +1,6 @@
 # Erken Haber Kaynak Performansı
 
-- Transfer sinyali: 44
+- Transfer sinyali: 41
 - Resmi olaya dönüşen transfer: 16
 - Yayın zamanı bulunan resmi teyit: 5/16
 - İlk görülme zamanı bulunan resmi teyit: 16/16
@@ -8,11 +8,11 @@
 - Hesaplanabilir erken haber süresi: 0
 - İlk görülmeye göre üst-sınır süre: 11
 - X verisi bekleyen izlenen kaynak: 20
-- Defterde korunan ilk iddia gözlemi: 5594
+- Defterde korunan ilk iddia gözlemi: 5596
 
 ## Kanal Kapsamı
 
-- Google News: 254 haber, 30/30 başarılı sorgu.
+- Google News: 205 haber, 25/30 başarılı sorgu.
 - Telegram: 6 mesaj, 8/8 erişilebilir kanal.
 - X: durum=MISSING_CREDENTIALS, gönderi=0, yapılandırılmış hesap=45.
 
@@ -20,7 +20,7 @@
 
 | Kanal | Gözlem | Ölçülebilir İddia | Resmiye Dönüşen | Ort. Erken Saat | İlk Görülme Üst-Sınırı | Vekil Yanlış Alarm | Skor | Durum |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Google News / medya | 5591 | 1617 | 13 | — | 910.9 | %99.2 | 0.7 | FIRST_SEEN_BOUND |
+| Google News / medya | 5593 | 1617 | 13 | — | 910.9 | %99.2 | 0.7 | FIRST_SEEN_BOUND |
 | Muhabire atıflı medya | 1 | 1 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | Telegram | 2 | 1 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | X | 0 | 0 | 0 | — | — | — | — | X_DATA_UNAVAILABLE |
@@ -32,7 +32,7 @@
 | Muhabir / Ağ | Google Arama Bulgusu | Atıflı Gözlem | Ölçülebilir İddia | Skor Durumu |
 |---|---:|---:|---:|---|
 | Yağız Sabuncuoğlu | 1 | 1 | 1 | PARTIAL_MEASUREMENT |
-| Ertan Süzgün | 3 | 0 | 0 | ATTRIBUTION_PENDING |
+| Ertan Süzgün | 0 | 0 | 0 | ATTRIBUTION_PENDING |
 | Sports Digitale | 2 | 0 | 0 | ATTRIBUTION_PENDING |
 | Yusuf Günaydın | 0 | 0 | 0 | ATTRIBUTION_PENDING |
 | Ekrem Konur | 4 | 0 | 0 | ATTRIBUTION_PENDING |
@@ -56,7 +56,7 @@
 | sondakika.com | MEDIA | 32 | 25 | 1 | — | 1251.4 | %96.0 | 3.2 | FIRST_SEEN_BOUND |
 | Transfermarkt | MEDIA | 70 | 29 | 1 | — | — | %96.4 | 2.9 | PARTIAL_MEASUREMENT |
 | CNN Türk Spor | MEDIA | 197 | 39 | 1 | — | — | %97.1 | 2.3 | PARTIAL_MEASUREMENT |
-| Ajansspor | MEDIA | 107 | 43 | 1 | — | 1255.5 | %97.6 | 2.0 | FIRST_SEEN_BOUND |
+| Ajansspor | MEDIA | 108 | 43 | 1 | — | 1255.5 | %97.6 | 2.0 | FIRST_SEEN_BOUND |
 | Habertürk | MEDIA | 80 | 46 | 1 | — | 1251.6 | %97.7 | 1.9 | FIRST_SEEN_BOUND |
 | Son Dakika | MEDIA | 109 | 68 | 1 | — | 1251.4 | %98.5 | 1.2 | FIRST_SEEN_BOUND |
 | Fotomaç | MEDIA | 540 | 98 | 1 | — | 1251.1 | %99.0 | 0.8 | FIRST_SEEN_BOUND |
@@ -87,8 +87,8 @@
 | T24 | MEDIA | 33 | 16 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | Yeniçağ Gazetesi | MEDIA | 31 | 10 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | Yeni Şafak | MEDIA | 29 | 2 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
+| Haber61 | MEDIA | 27 | 2 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | A Haber | MEDIA | 26 | 8 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
-| Haber61 | MEDIA | 26 | 2 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | Fotospor | MEDIA | 23 | 12 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | SuperHaber | MEDIA | 23 | 3 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |
 | CNN Türk | MEDIA | 22 | 13 | 0 | — | — | %100.0 | 0.0 | PARTIAL_MEASUREMENT |

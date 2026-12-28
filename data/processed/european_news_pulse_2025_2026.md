@@ -1,7 +1,7 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-27T22:13:21.627666+00:00
-Toplam ilgili haber: 8
+Üretim zamanı: 2026-12-28T02:09:06.142281+00:00
+Toplam ilgili haber: 9
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
@@ -14,3 +14,4 @@ gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kay
 - [Kartal'ın Rashica'sı yetti! Beşiktaş Eskişehirspor'u ZTK'da 5 golle eledi](https://www.takvim.com.tr/turkiye-kupasi/2026/12/24/besiktas-eskisehirspor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-24T09:47:56+03:00 · turnuva=— · kulüp=Beşiktaş
 - [Trabzonspor 4 golle işi bitirdi! Fırtına ZTK'da Sebat Spor'u eleyip son 16'ya kaldı](https://www.takvim.com.tr/turkiye-kupasi/2026/12/24/trabzonspor-sebat-spor-ziraat-turkiye-kupasi-maci) — Takvim Spor · 2026-12-24T08:35:22+03:00 · turnuva=— · kulüp=Trabzonspor
 - [Spor yazarlarından Galatasaraylı yıldıza sert eleştiri: "Gecenin kaybedeni"](https://www.takvim.com.tr/galeri/spor/spor-yazarlari-galatasaray-musspor-macini-degerlendirdi) — Takvim Spor · 2026-12-24T07:49:34+03:00 · turnuva=— · kulüp=Galatasaray
+- [Miguel Cardoso ve Elisha Owusu ile resmî sözleşme imzaladık.](https://erzurumsporfk.org/2026/08/19/miguel-cardoso-ve-elisha-owusu-ile-resmi-sozlesme-imzaladik/) — Erzurumspor FK Resmi Web · 2026-08-19T20:45:50+03:00 · turnuva=EL · kulüp=Kayserispor
