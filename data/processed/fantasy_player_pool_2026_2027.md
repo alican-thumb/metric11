@@ -1,6 +1,6 @@
 # Kadro Kur — Oyuncu Havuzu
 
-- Toplam oyuncu: 524
-- TFF (gerçek maç verisi) ile eşleşen: 297
-- Pozisyon dağılımı: {'GK': 68, 'DEF': 165, 'MID': 134, 'FWD': 157}
+- Toplam oyuncu: 520
+- TFF (gerçek maç verisi) ile eşleşen: 294
+- Pozisyon dağılımı: {'GK': 66, 'DEF': 168, 'MID': 132, 'FWD': 154}
 - Varsayılan bütçe: 100.0

@@ -3,16 +3,16 @@
 - TFF profil: 904
 - Transfermarkt snapshot: 18/18 kulüp, 817 oyuncu
 - Snapshot kapsamındaki TFF profil: 606
-- Doğrulanmış snapshot eşleşmesi: 622
+- Doğrulanmış snapshot eşleşmesi: 620
 - Manuel eşleme ile kullanılan profil: 4
 - Ağ teyidi bekleyen manuel eşleme: 4
-- Çözülmemiş profil: 278
-- Doğrulanmış genel eşleşme oranı: %68.8
-- Doğrulanmış snapshot içi eşleşme oranı: %90.3
-- Manuel eşleme dahil kullanılabilir snapshot içi kapsama: %90.9
+- Çözülmemiş profil: 280
+- Doğrulanmış genel eşleşme oranı: %68.6
+- Doğrulanmış snapshot içi eşleşme oranı: %90.1
+- Manuel eşleme dahil kullanılabilir snapshot içi kapsama: %90.8
 - Scout incelemesini bloke eden eşleşmeyen oyuncu: 0
-- Sınıf dağılımı: {'NO_RELIABLE_CANDIDATE_IN_SNAPSHOT': 53, 'SAME_CLUB_NAME_REVIEW': 1, 'POSSIBLE_TRANSFER_OR_CLUB_MISMATCH': 1, 'OUT_OF_SNAPSHOT_CLUB': 223}
-- Kullanım önceliği dağılımı: {'HIGH_USAGE_UNRESOLVED': 17, 'ROTATION_USAGE_UNRESOLVED': 9, 'OUT_OF_SNAPSHOT': 223, 'NO_MATCH_ACTIVITY': 29}
+- Sınıf dağılımı: {'NO_RELIABLE_CANDIDATE_IN_SNAPSHOT': 54, 'SAME_CLUB_NAME_REVIEW': 1, 'POSSIBLE_TRANSFER_OR_CLUB_MISMATCH': 1, 'OUT_OF_SNAPSHOT_CLUB': 224}
+- Kullanım önceliği dağılımı: {'HIGH_USAGE_UNRESOLVED': 17, 'ROTATION_USAGE_UNRESOLVED': 9, 'OUT_OF_SNAPSHOT': 224, 'NO_MATCH_ACTIVITY': 30}
 - Kural: Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz.
 
 ## Scout Bloke Eden Kuyruk
@@ -46,7 +46,7 @@
 | TÜMOSAN KONYASPOR | 42 | 48 | 40 | 0 | 2 | %95.2 | %95.2 |
 | ZECORNER KAYSERİSPOR | 0 | 51 | 0 | 0 | 0 | %0 | %0 |
 | ÇAYKUR RİZESPOR A.Ş. | 37 | 35 | 36 | 0 | 1 | %97.3 | %97.3 |
-| İKAS EYÜPSPOR | 42 | 62 | 40 | 0 | 2 | %95.2 | %95.2 |
+| İKAS EYÜPSPOR | 42 | 62 | 39 | 0 | 3 | %92.9 | %92.9 |
 
 ## Tüm Eşleşmeyen Kayıtlar (Takım Bazında)
 
@@ -215,6 +215,10 @@
 
 - MELİH BOSTAN (EMİNEVİM ÜMRANİYESPOR): sınıf=OUT_OF_SNAPSHOT_CLUB, öncelik=OUT_OF_SNAPSHOT, ilk11=0, gol=0, scout_blok=False, aday=-. TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı.
 - MUHAMMET TUNAHAN TAŞCI (EMİNEVİM ÜMRANİYESPOR): sınıf=OUT_OF_SNAPSHOT_CLUB, öncelik=OUT_OF_SNAPSHOT, ilk11=0, gol=1, scout_blok=False, aday=-. TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı.
+
+### ERZURUMSPOR FK
+
+- NARIMAN AKHUNDZADA (ERZURUMSPOR FK): sınıf=OUT_OF_SNAPSHOT_CLUB, öncelik=OUT_OF_SNAPSHOT, ilk11=0, gol=0, scout_blok=False, aday=-. TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı.
 
 ### ERZİNCAN FUTBOL YATIRIMLARI A.Ş.
 
@@ -531,6 +535,7 @@
 
 - LUCAS FELIPE CALEGARI (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=HIGH_USAGE_UNRESOLVED, ilk11=19, gol=1, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 - SAMUEL SAIZ ALONSO (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=ROTATION_USAGE_UNRESOLVED, ilk11=0, gol=0, scout_blok=False, aday=Samu Saiz (İKAS EYÜPSPOR, skor=0.667, ortak=SAIZ). Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
+- JAWAD EL YAMIQ (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 
 ### İSTANBULSPOR A.Ş.
 

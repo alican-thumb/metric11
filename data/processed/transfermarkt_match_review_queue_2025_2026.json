@@ -4,30 +4,30 @@
     "tm_clubs": 18,
     "tm_players": 817,
     "snapshot_in_scope_tff_profiles": 606,
-    "matched_profiles": 622,
-    "verified_matched_profiles": 622,
-    "in_scope_verified_matched_profiles": 547,
+    "matched_profiles": 620,
+    "verified_matched_profiles": 620,
+    "in_scope_verified_matched_profiles": 546,
     "manual_alias_mapped_profiles": 4,
     "manual_alias_pending_network_verification": 4,
-    "operationally_mapped_profiles": 626,
-    "operational_in_scope_mapped_profiles": 551,
-    "unmatched_profiles": 278,
-    "overall_match_rate": 0.688,
-    "in_scope_match_rate": 0.903,
-    "operational_mapping_rate": 0.692,
-    "operational_in_scope_mapping_rate": 0.909,
+    "operationally_mapped_profiles": 624,
+    "operational_in_scope_mapped_profiles": 550,
+    "unmatched_profiles": 280,
+    "overall_match_rate": 0.686,
+    "in_scope_match_rate": 0.901,
+    "operational_mapping_rate": 0.69,
+    "operational_in_scope_mapping_rate": 0.908,
     "scout_blocking_unmatched": 0,
     "category_counts": {
-      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 53,
+      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 54,
       "SAME_CLUB_NAME_REVIEW": 1,
       "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 1,
-      "OUT_OF_SNAPSHOT_CLUB": 223
+      "OUT_OF_SNAPSHOT_CLUB": 224
     },
     "review_tier_counts": {
       "HIGH_USAGE_UNRESOLVED": 17,
       "ROTATION_USAGE_UNRESOLVED": 9,
-      "OUT_OF_SNAPSHOT": 223,
-      "NO_MATCH_ACTIVITY": 29
+      "OUT_OF_SNAPSHOT": 224,
+      "NO_MATCH_ACTIVITY": 30
     },
     "rule": "Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz."
   },
@@ -253,13 +253,13 @@
       "team": "İKAS EYÜPSPOR",
       "tff_profiles": 42,
       "tm_players": 62,
-      "matched_profiles": 40,
+      "matched_profiles": 39,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 2,
-      "match_rate": 0.952,
-      "operational_mapping_rate": 0.952,
+      "unmatched_profiles": 3,
+      "match_rate": 0.929,
+      "operational_mapping_rate": 0.929,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 2
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 3
       }
     }
   ],
@@ -3350,6 +3350,22 @@
       "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
     },
     {
+      "player_id": "2935226",
+      "tff_name": "NARIMAN AKHUNDZADA",
+      "tff_club": "ERZURUMSPOR FK",
+      "category": "OUT_OF_SNAPSHOT_CLUB",
+      "priority_rank": 5,
+      "blocks_scout_review": false,
+      "review_tier": "OUT_OF_SNAPSHOT",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "TFF kulübü mevcut 18 kulüp Transfermarkt snapshot'ında yok; önce transfer/kulüp kapsamı doğrulanmalı."
+    },
+    {
       "player_id": "1933579",
       "tff_name": "ENES İLYAS SEVEN",
       "tff_club": "KARAMAN FUTBOL KULÜBÜ",
@@ -4805,6 +4821,22 @@
       "player_id": "1943739",
       "tff_name": "MUSTAFA ARAT",
       "tff_club": "ÇAYKUR RİZESPOR A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2935151",
+      "tff_name": "JAWAD EL YAMIQ",
+      "tff_club": "İKAS EYÜPSPOR",
       "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
       "priority_rank": 4,
       "blocks_scout_review": false,

@@ -4,10 +4,10 @@
 - Lisans durumu: VERIFY_TERMS_BEFORE_COMMERCIAL_USE
 - Toplanan kulüp: 18
 - Atlanan kulüp: 0
-- Oyuncu: 524
+- Oyuncu: 520
 - Toplam piyasa değeri: €0
 - Ortalama piyasa değeri: Yok
-- Pozisyon grupları: {'GK': 68, 'DEF': 165, 'MID': 134, 'FWD': 157, 'UNKNOWN': 0}
+- Pozisyon grupları: {'GK': 66, 'DEF': 168, 'MID': 132, 'FWD': 154, 'UNKNOWN': 0}
 
 ## Kulüpler
 
@@ -21,18 +21,14 @@
 - GÖZTEPE A.Ş.: oyuncu=26, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/goztepe/kader/verein/1467/saison_id/2026
 - TÜMOSAN KONYASPOR: oyuncu=28, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/konyaspor/kader/verein/2293/saison_id/2026
 - ÇAYKUR RİZESPOR A.Ş.: oyuncu=29, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/caykur-rizespor/kader/verein/126/saison_id/2026
-- GAZİANTEP FUTBOL KULÜBÜ A.Ş.: oyuncu=31, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/gaziantep-fk/kader/verein/2832/saison_id/2026
+- GAZİANTEP FUTBOL KULÜBÜ A.Ş.: oyuncu=30, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/gaziantep-fk/kader/verein/2832/saison_id/2026
 - KASIMPAŞA A.Ş.: oyuncu=32, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/kasimpasa/kader/verein/10484/saison_id/2026
-- KOCAELİSPOR: oyuncu=29, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/kocaelispor/kader/verein/120/saison_id/2026
-- İKAS EYÜPSPOR: oyuncu=29, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/eyupspor/kader/verein/7160/saison_id/2026
+- KOCAELİSPOR: oyuncu=28, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/kocaelispor/kader/verein/120/saison_id/2026
+- İKAS EYÜPSPOR: oyuncu=28, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/eyupspor/kader/verein/7160/saison_id/2026
 - GENÇLERBİRLİĞİ: oyuncu=29, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/genclerbirligi-ankara/kader/verein/820/saison_id/2026
 - ÇORUM FK: oyuncu=29, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/corum-fk/kader/verein/37951/saison_id/2026
 - ERZURUMSPOR FK: oyuncu=27, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/erzurumspor-fk/kader/verein/39722/saison_id/2026
-- AMED SFK: oyuncu=27, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/amed-sk/kader/verein/12382/saison_id/2026
-
-## Stale Koruma
-
-- Sebep: collector_produced_no_nonempty_clubs
+- AMED SFK: oyuncu=26, değer=€0, verified=True, mode=live, url=https://www.transfermarkt.com/amed-sk/kader/verein/12382/saison_id/2026
 
 ## Beşiktaş Tekil Rapor Formatı
 
@@ -50,31 +46,31 @@
 - Alexander Nübel: Goalkeeper (GK), yaş=30, sözleşme=30/06/2029, değer=€10.00M
 - Doğan Alemdar: Goalkeeper (GK), yaş=24, sözleşme=30/06/2030, değer=€2.00M
 - Emir Yaşar: Goalkeeper (GK), yaş=20, sözleşme=30/06/2029, değer=€100.0K
-- Emmanuel Agbadou: Centre-Back (DEF), yaş=29, sözleşme=30/06/2030, değer=€14.00M
-- Emirhan Topçu: Centre-Back (DEF), yaş=26, sözleşme=30/06/2028, değer=€9.00M
-- Tiago Djaló: Centre-Back (DEF), yaş=26, sözleşme=30/06/2028, değer=€8.00M
-- Ümit Akdağ: Centre-Back (DEF), yaş=23, sözleşme=30/06/2030, değer=€8.00M
-- Yasin Özcan: Centre-Back (DEF), yaş=20, sözleşme=27/01/2027, değer=€5.00M
+- Emmanuel Agbadou: Centre-Back (DEF), yaş=29, sözleşme=30/06/2030, değer=€12.00M
+- Emirhan Topçu: Centre-Back (DEF), yaş=26, sözleşme=30/06/2028, değer=€10.00M
+- Tiago Djaló: Centre-Back (DEF), yaş=26, sözleşme=30/06/2028, değer=€7.00M
+- Ümit Akdağ: Centre-Back (DEF), yaş=23, sözleşme=30/06/2030, değer=€7.00M
+- Yasin Özcan: Centre-Back (DEF), yaş=20, sözleşme=27/01/2027, değer=€4.00M
 - Azem Yortaç: Centre-Back (DEF), yaş=18, sözleşme=30/06/2028, değer=-
 - Kassoum Ouattara: Left-Back (DEF), yaş=22, sözleşme=30/06/2030, değer=€12.00M
 - Rıdvan Yılmaz: Left-Back (DEF), yaş=25, sözleşme=30/06/2028, değer=€7.00M
 - Amir Murillo: Right-Back (DEF), yaş=30, sözleşme=30/06/2028, değer=€7.00M
-- Taylan Bulut: Right-Back (DEF), yaş=20, sözleşme=30/06/2030, değer=€5.00M
-- Wilfred Ndidi: Defensive Midfield (MID), yaş=29, sözleşme=30/06/2028, değer=€6.00M
-- Salih Özcan: Defensive Midfield (MID), yaş=28, sözleşme=30/06/2029, değer=€6.00M
-- Kartal Yılmaz: Defensive Midfield (MID), yaş=26, sözleşme=30/06/2028, değer=€2.00M
-- Orkun Kökçü: Central Midfield (MID), yaş=25, sözleşme=30/06/2030, değer=€28.00M
-- Fabio Miretti: Central Midfield (MID), yaş=23, sözleşme=30/06/2027, değer=€15.00M
-- Junior Olaitan: Central Midfield (MID), yaş=24, sözleşme=30/06/2029, değer=€12.00M
-- Leandro Trossard: Left Winger (FWD), yaş=31, sözleşme=30/06/2029, değer=€18.00M
+- Taylan Bulut: Right-Back (DEF), yaş=20, sözleşme=30/06/2030, değer=€4.00M
+- Salih Özcan: Defensive Midfield (MID), yaş=28, sözleşme=30/06/2029, değer=€7.00M
+- Wilfred Ndidi: Defensive Midfield (MID), yaş=30, sözleşme=30/06/2028, değer=€5.00M
+- Kartal Yılmaz: Defensive Midfield (MID), yaş=26, sözleşme=30/06/2028, değer=€1.50M
+- Orkun Kökçü: Central Midfield (MID), yaş=26, sözleşme=30/06/2030, değer=€28.00M
+- Junior Olaitan: Central Midfield (MID), yaş=24, sözleşme=30/06/2029, değer=€17.00M
+- Fabio Miretti: Central Midfield (MID), yaş=23, sözleşme=30/06/2027, değer=€14.00M
+- Leandro Trossard: Left Winger (FWD), yaş=32, sözleşme=30/06/2029, değer=€15.00M
 - İlhan Fakılı: Left Winger (FWD), yaş=20, sözleşme=30/06/2030, değer=€7.00M
 - Ozan Sevim: Left Winger (FWD), yaş=19, sözleşme=30/06/2028, değer=-
-- Ernest Poku: Right Winger (FWD), yaş=22, sözleşme=30/06/2027, değer=€22.00M
-- Vaclav Cerny: Right Winger (FWD), yaş=29, sözleşme=30/06/2028, değer=€7.00M
-- Milot Rashica: Right Winger (FWD), yaş=30, sözleşme=30/06/2027, değer=€2.50M
-- Can Keles: Right Winger (FWD), yaş=25, sözleşme=30/06/2028, değer=€800.0K
+- Ernest Poku: Right Winger (FWD), yaş=22, sözleşme=30/06/2027, değer=€20.00M
+- Václav Černý: Right Winger (FWD), yaş=29, sözleşme=30/06/2028, değer=€6.00M
+- Milot Rashica: Right Winger (FWD), yaş=30, sözleşme=30/06/2027, değer=€1.50M
+- Can Keles: Right Winger (FWD), yaş=25, sözleşme=30/06/2028, değer=€700.0K
 - Dušan Vlahović: Centre-Forward (FWD), yaş=26, sözleşme=30/06/2029, değer=€32.00M
 - Hyeon-gyu Oh: Centre-Forward (FWD), yaş=25, sözleşme=30/06/2029, değer=€15.00M
-- Semih Kılıçsoy: Centre-Forward (FWD), yaş=21, sözleşme=30/06/2028, değer=€8.00M
-- Mustafa Hekimoğlu: Centre-Forward (FWD), yaş=19, sözleşme=30/06/2028, değer=€5.00M
+- Semih Kılıçsoy: Centre-Forward (FWD), yaş=21, sözleşme=30/06/2028, değer=€5.00M
+- Mustafa Hekimoğlu: Centre-Forward (FWD), yaş=19, sözleşme=30/06/2028, değer=€4.00M
 - Ahmet Sami Bircan: Centre-Forward (FWD), yaş=19, sözleşme=30/06/2028, değer=€100.0K
