@@ -1,7 +1,7 @@
 # metric11 Haftalık Dağıtım Paketi
 
 - Hafta: 17
-- Üretim: 2026-12-30T23:34:33.264626+00:00
+- Üretim: 2026-12-31T06:09:42.492690+00:00
 - Yayın modu: Editör kontrolünden sonra manuel paylaşım
 
 ## Kazanırsa şampiyonluk ihtimali ne oluyor?
