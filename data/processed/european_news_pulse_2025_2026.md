@@ -1,12 +1,11 @@
 # Avrupa Kupası Ön Eleme Haber Nabzı
 
-Üretim zamanı: 2026-12-31T14:25:16.780834+00:00
-Toplam ilgili haber: 7
+Üretim zamanı: 2026-12-31T17:54:53.906028+00:00
+Toplam ilgili haber: 6
 
 Not: football-data.org UEFA nitelendirme fikstürlerini kapsamadığı için bu liste
 gerçek fikstür yerine toplanan haber kaynaklarından çıkarılan gerçek, kaynaklı sinyaldir.
 
-- [A Milli Futbol Takımı 2026 yılını yeni bir sayfayla kapattı!](https://www.sabah.com.tr/spor/futbol/2026/12/31/a-milli-futbol-takimi-2026-yilini-yeni-bir-sayfayla-kapatti) — Sabah Spor · 2026-12-31T11:21:56+03:00 · turnuva=— · kulüp=—
 - [A Milli Futbol Takımı'nın 2026 yılı performansı](https://www.aa.com.tr/tr/spor/a-milli-futbol-takiminin-2026-yili-performansi/4176559) — Anadolu Ajansı Spor · 2026-12-31T11:04:15+03:00 · turnuva=— · kulüp=—
 - [Beşiktaş 2027'ye umutlu giriyor](https://www.haberturk.com/spor/besiktas-2027-ye-umutlu-giriyor-3939162) — Haberturk Spor · 2026-12-31T09:02:46+00:00 · turnuva=EL · kulüp=Beşiktaş
 - [2026'da 52 maçta 33 galibiyet!](https://www.haberturk.com/spor/galatasaray-2026-da-52-macin-33-unu-kazandi-3939156) — Haberturk Spor · 2026-12-31T08:42:53+00:00 · turnuva=CL · kulüp=Galatasaray
