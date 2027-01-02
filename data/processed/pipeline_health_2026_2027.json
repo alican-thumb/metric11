@@ -1,13 +1,15 @@
 {
-  "generated_at": "2027-01-02T06:00:14.396954+00:00",
-  "status": "SUCCESS",
-  "run_kind": "DERIVED_REFRESH",
-  "include_network": false,
-  "command_count": 66,
-  "ok_count": 66,
-  "failed_count": 0,
+  "generated_at": "2027-01-02T08:15:23.273180+00:00",
+  "status": "FAILED",
+  "run_kind": "HEAVY_NETWORK",
+  "include_network": true,
+  "command_count": 73,
+  "ok_count": 72,
+  "failed_count": 1,
   "last_success_at": "2027-01-02T06:00:14.396954+00:00",
   "last_network_success_at": "2027-01-01T12:12:35.742287+00:00",
   "last_derived_success_at": "2027-01-02T06:00:14.396954+00:00",
-  "failing_commands": []
+  "failing_commands": [
+    "python -m src.collect_transfermarkt_squad"
+  ]
 }

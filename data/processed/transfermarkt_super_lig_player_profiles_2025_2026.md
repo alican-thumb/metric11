@@ -5,7 +5,7 @@
 - Bu koşuda istenen profil: 817
 - Toplanan profil: 854
 - Tam ad bulunan profil: 21
-- Başarısız profil: 0
+- Başarısız profil: 817
 - Risk: HIGH
 - Lisans durumu: VERIFY_TERMS_BEFORE_COMMERCIAL_USE
 
