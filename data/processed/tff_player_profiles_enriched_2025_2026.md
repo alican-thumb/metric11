@@ -2,14 +2,14 @@
 
 - Toplam TFF oyuncu: 904
 - Lig snapshot kapsamında TFF oyuncu: 687
-- Kulüp içi canonical eşleşme: 400
+- Kulüp içi canonical eşleşme: 398
 - Kulüp içi profil tam-ad eşleşme: 2
-- Kulüp içi token eşleşme: 218
+- Kulüp içi token eşleşme: 217
 - Manuel eşleme (ağ teyidi bekleyen): 4
-- Eşleşmedi: 280
-- Doğrulanmış tüm profil kapsamı: %68.6
-- Doğrulanmış lig snapshot içi kapsama: %90.2
-- Manuel eşleme dahil kullanılabilir lig snapshot içi kapsama: %90.8
+- Eşleşmedi: 283
+- Doğrulanmış tüm profil kapsamı: %68.3
+- Doğrulanmış lig snapshot içi kapsama: %89.8
+- Manuel eşleme dahil kullanılabilir lig snapshot içi kapsama: %90.4
 
 ## En Yüksek Piyasa Değeri (Eşleşen Oyuncular)
 

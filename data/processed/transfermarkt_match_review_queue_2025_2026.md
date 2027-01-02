@@ -3,16 +3,16 @@
 - TFF profil: 904
 - Transfermarkt snapshot: 18/18 kulüp, 817 oyuncu
 - Snapshot kapsamındaki TFF profil: 606
-- Doğrulanmış snapshot eşleşmesi: 620
+- Doğrulanmış snapshot eşleşmesi: 617
 - Manuel eşleme ile kullanılan profil: 4
 - Ağ teyidi bekleyen manuel eşleme: 4
-- Çözülmemiş profil: 280
-- Doğrulanmış genel eşleşme oranı: %68.6
-- Doğrulanmış snapshot içi eşleşme oranı: %90.1
-- Manuel eşleme dahil kullanılabilir snapshot içi kapsama: %90.8
+- Çözülmemiş profil: 283
+- Doğrulanmış genel eşleşme oranı: %68.3
+- Doğrulanmış snapshot içi eşleşme oranı: %89.6
+- Manuel eşleme dahil kullanılabilir snapshot içi kapsama: %90.3
 - Scout incelemesini bloke eden eşleşmeyen oyuncu: 0
-- Sınıf dağılımı: {'NO_RELIABLE_CANDIDATE_IN_SNAPSHOT': 54, 'SAME_CLUB_NAME_REVIEW': 1, 'POSSIBLE_TRANSFER_OR_CLUB_MISMATCH': 1, 'OUT_OF_SNAPSHOT_CLUB': 224}
-- Kullanım önceliği dağılımı: {'HIGH_USAGE_UNRESOLVED': 17, 'ROTATION_USAGE_UNRESOLVED': 9, 'OUT_OF_SNAPSHOT': 224, 'NO_MATCH_ACTIVITY': 30}
+- Sınıf dağılımı: {'POSSIBLE_TRANSFER_OR_CLUB_MISMATCH': 2, 'NO_RELIABLE_CANDIDATE_IN_SNAPSHOT': 56, 'SAME_CLUB_NAME_REVIEW': 1, 'OUT_OF_SNAPSHOT_CLUB': 224}
+- Kullanım önceliği dağılımı: {'HIGH_USAGE_UNRESOLVED': 18, 'ROTATION_USAGE_UNRESOLVED': 9, 'OUT_OF_SNAPSHOT': 224, 'NO_MATCH_ACTIVITY': 32}
 - Kural: Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz.
 
 ## Scout Bloke Eden Kuyruk
@@ -42,11 +42,11 @@
 | MISIRLI.COM.TR FATİH KARAGÜMRÜK | 0 | 46 | 0 | 0 | 0 | %0 | %0 |
 | RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ | 33 | 32 | 29 | 0 | 4 | %87.9 | %87.9 |
 | SAMSUNSPOR A.Ş. | 41 | 44 | 36 | 0 | 5 | %87.8 | %87.8 |
-| TRABZONSPOR A.Ş. | 44 | 42 | 39 | 1 | 4 | %88.6 | %90.9 |
+| TRABZONSPOR A.Ş. | 44 | 42 | 38 | 1 | 5 | %86.4 | %88.6 |
 | TÜMOSAN KONYASPOR | 42 | 48 | 40 | 0 | 2 | %95.2 | %95.2 |
 | ZECORNER KAYSERİSPOR | 0 | 51 | 0 | 0 | 0 | %0 | %0 |
 | ÇAYKUR RİZESPOR A.Ş. | 37 | 35 | 36 | 0 | 1 | %97.3 | %97.3 |
-| İKAS EYÜPSPOR | 42 | 62 | 39 | 0 | 3 | %92.9 | %92.9 |
+| İKAS EYÜPSPOR | 42 | 62 | 37 | 0 | 5 | %88.1 | %88.1 |
 
 ## Tüm Eşleşmeyen Kayıtlar (Takım Bazında)
 
@@ -469,6 +469,7 @@
 
 ### TRABZONSPOR A.Ş.
 
+- METEHAN MİMAROĞLU (TRABZONSPOR A.Ş.): sınıf=POSSIBLE_TRANSFER_OR_CLUB_MISMATCH, öncelik=HIGH_USAGE_UNRESOLVED, ilk11=21, gol=6, scout_blok=False, aday=Metehan Mimaroğlu (GENÇLERBİRLİĞİ, skor=1.0, ortak=METEHAN,MIMAROGLU). Oyuncu adı başka snapshot kulübünde güçlü eşleşiyor; transfer doğrulanmadan otomatik bağlanmamalı.
 - FABIO HENRIQUE TAVARES (TRABZONSPOR A.Ş.): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 - FRANCULINO GLUDA DJU (TRABZONSPOR A.Ş.): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 - MUSTAFA KUZEY AKÇAY (TRABZONSPOR A.Ş.): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=Mustafa Eskihellaç (TRABZONSPOR A.Ş., skor=0.649, ortak=MUSTAFA). Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
@@ -535,6 +536,8 @@
 
 - LUCAS FELIPE CALEGARI (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=HIGH_USAGE_UNRESOLVED, ilk11=19, gol=1, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 - SAMUEL SAIZ ALONSO (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=ROTATION_USAGE_UNRESOLVED, ilk11=0, gol=0, scout_blok=False, aday=Samu Saiz (İKAS EYÜPSPOR, skor=0.667, ortak=SAIZ). Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
+- ABDELHAMID SABIRI (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
+- HORATIU ALEXANDRU MOLDOVAN (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 - JAWAD EL YAMIQ (İKAS EYÜPSPOR): sınıf=NO_RELIABLE_CANDIDATE_IN_SNAPSHOT, öncelik=NO_MATCH_ACTIVITY, ilk11=0, gol=0, scout_blok=False, aday=-. Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir.
 
 ### İSTANBULSPOR A.Ş.

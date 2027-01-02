@@ -10,7 +10,7 @@
 
 ## Karşılaştırmalar
 
-- league_tff_vs_transfermarkt: 620/904 eşleşme (%69)
+- league_tff_vs_transfermarkt: 617/904 eşleşme (%68)
   - Manuel eşleme: 4 (ağ teyidi bekleyen=4); kullanılabilir eşleme %69
 - besiktas_tff_vs_transfermarkt: 0/46 eşleşme (%0)
   - Ham tekil kaynak karşılaştırmasıdır; operasyonel manuel eşlemeler lig karşılaştırmasında izlenir.

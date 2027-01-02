@@ -4,30 +4,30 @@
     "tm_clubs": 18,
     "tm_players": 817,
     "snapshot_in_scope_tff_profiles": 606,
-    "matched_profiles": 620,
-    "verified_matched_profiles": 620,
-    "in_scope_verified_matched_profiles": 546,
+    "matched_profiles": 617,
+    "verified_matched_profiles": 617,
+    "in_scope_verified_matched_profiles": 543,
     "manual_alias_mapped_profiles": 4,
     "manual_alias_pending_network_verification": 4,
-    "operationally_mapped_profiles": 624,
-    "operational_in_scope_mapped_profiles": 550,
-    "unmatched_profiles": 280,
-    "overall_match_rate": 0.686,
-    "in_scope_match_rate": 0.901,
-    "operational_mapping_rate": 0.69,
-    "operational_in_scope_mapping_rate": 0.908,
+    "operationally_mapped_profiles": 621,
+    "operational_in_scope_mapped_profiles": 547,
+    "unmatched_profiles": 283,
+    "overall_match_rate": 0.683,
+    "in_scope_match_rate": 0.896,
+    "operational_mapping_rate": 0.687,
+    "operational_in_scope_mapping_rate": 0.903,
     "scout_blocking_unmatched": 0,
     "category_counts": {
-      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 54,
+      "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 2,
+      "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 56,
       "SAME_CLUB_NAME_REVIEW": 1,
-      "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 1,
       "OUT_OF_SNAPSHOT_CLUB": 224
     },
     "review_tier_counts": {
-      "HIGH_USAGE_UNRESOLVED": 17,
+      "HIGH_USAGE_UNRESOLVED": 18,
       "ROTATION_USAGE_UNRESOLVED": 9,
       "OUT_OF_SNAPSHOT": 224,
-      "NO_MATCH_ACTIVITY": 30
+      "NO_MATCH_ACTIVITY": 32
     },
     "rule": "Doğrulanmış kapsama yalnız snapshot eşleşmesi girer; manuel alias kullanımı ayrı izlenir ve ağ teyidi tamamlanana kadar doğrulanmış sayılmaz."
   },
@@ -203,12 +203,13 @@
       "team": "TRABZONSPOR A.Ş.",
       "tff_profiles": 44,
       "tm_players": 42,
-      "matched_profiles": 39,
+      "matched_profiles": 38,
       "manual_alias_mapped_profiles": 1,
-      "unmatched_profiles": 4,
-      "match_rate": 0.886,
-      "operational_mapping_rate": 0.909,
+      "unmatched_profiles": 5,
+      "match_rate": 0.864,
+      "operational_mapping_rate": 0.886,
       "categories": {
+        "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH": 1,
         "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 4
       }
     },
@@ -253,17 +254,44 @@
       "team": "İKAS EYÜPSPOR",
       "tff_profiles": 42,
       "tm_players": 62,
-      "matched_profiles": 39,
+      "matched_profiles": 37,
       "manual_alias_mapped_profiles": 0,
-      "unmatched_profiles": 3,
-      "match_rate": 0.929,
-      "operational_mapping_rate": 0.929,
+      "unmatched_profiles": 5,
+      "match_rate": 0.881,
+      "operational_mapping_rate": 0.881,
       "categories": {
-        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 3
+        "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT": 5
       }
     }
   ],
   "priority_queue": [
+    {
+      "player_id": "913017",
+      "tff_name": "METEHAN MİMAROĞLU",
+      "tff_club": "TRABZONSPOR A.Ş.",
+      "category": "POSSIBLE_TRANSFER_OR_CLUB_MISMATCH",
+      "priority_rank": 3,
+      "blocks_scout_review": false,
+      "review_tier": "HIGH_USAGE_UNRESOLVED",
+      "season_activity": {
+        "starts": 21,
+        "squad_inclusions": 33,
+        "goals": 6
+      },
+      "candidate": {
+        "tm_name": "Metehan Mimaroğlu",
+        "tm_team_name": "GENÇLERBİRLİĞİ",
+        "tm_id": "294100",
+        "tm_position": "Left Winger",
+        "tm_market_value_eur": 400000,
+        "score": 1.0,
+        "common_tokens": [
+          "METEHAN",
+          "MIMAROGLU"
+        ]
+      },
+      "action": "Oyuncu adı başka snapshot kulübünde güçlü eşleşiyor; transfer doğrulanmadan otomatik bağlanmamalı."
+    },
     {
       "player_id": "2685880",
       "tff_name": "JUAN SANTOS DA SILVA",
@@ -4821,6 +4849,38 @@
       "player_id": "1943739",
       "tff_name": "MUSTAFA ARAT",
       "tff_club": "ÇAYKUR RİZESPOR A.Ş.",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2935190",
+      "tff_name": "ABDELHAMID SABIRI",
+      "tff_club": "İKAS EYÜPSPOR",
+      "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
+      "priority_rank": 4,
+      "blocks_scout_review": false,
+      "review_tier": "NO_MATCH_ACTIVITY",
+      "season_activity": {
+        "starts": 0,
+        "squad_inclusions": 0,
+        "goals": 0
+      },
+      "candidate": null,
+      "action": "Mevcut snapshot içinde güvenilir isim adayı yok; kaynak/alias incelemesi gerekir."
+    },
+    {
+      "player_id": "2935150",
+      "tff_name": "HORATIU ALEXANDRU MOLDOVAN",
+      "tff_club": "İKAS EYÜPSPOR",
       "category": "NO_RELIABLE_CANDIDATE_IN_SNAPSHOT",
       "priority_rank": 4,
       "blocks_scout_review": false,
